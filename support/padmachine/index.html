@@ -126,23 +126,22 @@ og_description: "Turn everyday input devices into a customizable macro controlle
       <h2>Download PAD Machine</h2>
       <div class="pm-download">
         <div class="titleRow" style="justify-content:space-between">
-          <strong id="pm-download-version">PAD Machine 0.9.6 (build 1)</strong>
+          <strong id="pm-download-version">PAD Machine 0.9.7 (build 1)</strong>
           <span class="badge">macOS · Apple Silicon</span>
         </div>
         <p class="pm-note">Requires macOS 13 or later. Direct-distribution DMG for M-series Macs.</p>
-        <p class="pm-download-ready" id="pm-release-link"><a class="btn pm-primary" id="pm-download-button" href="{{ '/download/padmachine/macos/' | relative_url }}">Download PAD Machine 0.9.6 (DMG)</a></p>
+        <p class="pm-download-ready" id="pm-release-link"><a class="btn pm-primary" id="pm-download-button" href="{{ '/download/padmachine/macos/' | relative_url }}">Download PAD Machine 0.9.7 (DMG)</a></p>
         <p class="pm-note">To install, open the DMG and drag PAD Machine into Applications. Some features require macOS <strong>Accessibility</strong> and <strong>Input Monitoring</strong> permissions.</p>
       </div>
     </section>
 
     <section class="section" id="release-notes">
       <h2>Release notes</h2>
-      <h3>PAD Machine 0.9.6 (build 1)</h3>
-      <p><strong>Preset restoration and export improvements.</strong> Restore saved PAD configurations and use consistent product branding for new exports.</p>
+      <h3>PAD Machine 0.9.7 (build 1)</h3>
+      <p><strong>Input editing and localization improvements.</strong> Improved input draft handling when creating macros, with clearer labels in all supported languages.</p>
       <ul>
-        <li><strong>Named preset restoration:</strong> Fixed an issue where edited presets containing legacy Pro Tools preset IDs could be rejected when loading. Named presets restore their saved PAD layout, input bindings and macro contents into the selected bank and persist that bank.</li>
-        <li><strong>Export filenames:</strong> Default filenames for full backups and JSON preset exports now use PADMachine instead of EasyPT.</li>
-        <li><strong>Compatibility:</strong> Existing backup and preset formats remain supported. Internal storage identifiers and explicit protected preset import validation are unchanged.</li>
+        <li><strong>Input draft autosave:</strong> Prevent an already saved input draft from being registered again when adding a macro action. Genuine duplicate input conditions remain protected.</li>
+        <li><strong>Localization:</strong> Numeric keypad labels and duplicate-input messages are localized across all ten supported languages.</li>
       </ul>
     </section>
 

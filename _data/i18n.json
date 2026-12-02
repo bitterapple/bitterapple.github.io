@@ -131,7 +131,7 @@
     },
     "padmachine": {
       "summary": "Customizable macro controller for Mac with trackpad gestures, on-demand trackpad numpad, visual macro editor, and a browser-based 16-pad iPhone or iPad controller.",
-      "update": "PAD Machine 0.9.3 improves keyboard input, common PAD macro execution, timed mouse capture and pixel-based scrolling."
+      "update": "PAD Machine 0.9.7 improves input draft autosave when adding macro actions and localizes numeric keypad labels and duplicate-input messages."
     }
   },
   "locales": {
@@ -231,7 +231,7 @@
         "scoreshelf": "v1.2。他のiOSデバイスからの遠隔ページめくりに対応。",
         "copyskipper": "v2.0。Finderタグ同期を追加。Appleの制約によりFinderコメントの同期には非対応。",
         "audiofolderinspector": "Mac版v8公開。Finderから音声フォルダを品質分類、波形再生、CSV出力、7言語のレポートで確認。",
-        "padmachine": "PAD Machine 0.9.3：キーボード入力、共通PADマクロ実行、時間指定マウス位置取得、ピクセル単位スクロールを改善。"
+        "padmachine": "PAD Machine 0.9.7：マクロ追加時の入力自動保存を改善し、テンキー名と入力重複メッセージを翻訳しました。"
       }
     },
     "de": {
@@ -302,7 +302,7 @@
         "scoreshelf": "v1.2: Ferngesteuertes Umblättern von einem anderen iOS-Gerät.",
         "copyskipper": "v2.0: Finder-Tag-Synchronisierung; Finder-Kommentare sind wegen Apple-Einschränkungen nicht unterstützt.",
         "audiofolderinspector": "Mac v8: Audioordner im Finder prüfen, Qualitätskategorien, Wellenform-Wiedergabe, CSV-Export und Berichte in sieben Sprachen.",
-        "padmachine": "PAD Machine 0.9.3 verbessert Tastatureingabe, gemeinsame PAD-Makroausführung, zeitgesteuerte Mauspositionserfassung und pixelbasiertes Scrollen."
+        "padmachine": "PAD Machine 0.9.7 verbessert das automatische Speichern von Eingabeentwürfen beim Hinzufügen von Makroaktionen und lokalisiert Ziffernblockbeschriftungen und Meldungen zu doppelten Eingaben."
       }
     },
     "fr": {
@@ -373,7 +373,7 @@
         "scoreshelf": "v1.2 : changement de page à distance depuis un autre appareil iOS.",
         "copyskipper": "v2.0 : synchronisation des tags Finder ; commentaires Finder non pris en charge en raison des restrictions Apple.",
         "audiofolderinspector": "Mac v8 : inspection des dossiers audio dans Finder, catégories de qualité, écoute des formes d’onde, export CSV et rapports en sept langues.",
-        "padmachine": "PAD Machine 0.9.3 améliore la saisie clavier, l’exécution commune des macros PAD, la capture temporisée de la souris et le défilement en pixels."
+        "padmachine": "PAD Machine 0.9.7 améliore l’enregistrement automatique des brouillons de saisie lors de l’ajout d’actions et traduit les libellés du pavé numérique et les messages de doublons."
       }
     },
     "es": {
@@ -444,7 +444,7 @@
         "scoreshelf": "v1.2: paso de página remoto desde otro dispositivo iOS.",
         "copyskipper": "v2.0: sincronización de etiquetas Finder; los comentarios Finder no se admiten por limitaciones de Apple.",
         "audiofolderinspector": "Mac v8: inspección de carpetas de audio desde Finder, categorías de calidad, reproducción de formas de onda, exportación CSV e informes en siete idiomas.",
-        "padmachine": "PAD Machine 0.9.3 mejora la entrada de teclado, la ejecución común de macros PAD, la captura temporizada del ratón y el desplazamiento en píxeles."
+        "padmachine": "PAD Machine 0.9.7 mejora el guardado automático de borradores al añadir acciones y traduce las etiquetas del teclado numérico y los mensajes de entradas duplicadas."
       }
     },
     "pt": {
@@ -515,7 +515,7 @@
         "scoreshelf": "v1.2: virada de página remota por outro dispositivo iOS.",
         "copyskipper": "v2.0: sincronização de etiquetas do Finder; comentários do Finder não são suportados devido a limitações da Apple.",
         "audiofolderinspector": "Mac v8: inspeção de pastas de áudio no Finder, categorias de qualidade, reprodução de formas de onda, exportação CSV e relatórios em sete idiomas.",
-        "padmachine": "PAD Machine 0.9.3 melhora a entrada do teclado, execução comum de macros PAD, captura temporizada do mouse e rolagem em pixels."
+        "padmachine": "O PAD Machine 0.9.7 melhora o salvamento automático de rascunhos ao adicionar ações e traduz os rótulos do teclado numérico e as mensagens de entradas duplicadas."
       }
     },
     "ru": {
@@ -586,7 +586,7 @@
         "scoreshelf": "v1.2: дистанционное перелистывание с другого устройства iOS.",
         "copyskipper": "v2.0: синхронизация тегов Finder; комментарии Finder не поддерживаются из-за ограничений Apple.",
         "audiofolderinspector": "Mac v8: анализ аудиопапок в Finder, категории качества, прослушивание по осциллограмме, экспорт CSV и отчёты на семи языках.",
-        "padmachine": "PAD Machine 0.9.3 улучшает ввод с клавиатуры, общий запуск PAD-макросов, отложенное определение позиции мыши и попиксельную прокрутку."
+        "padmachine": "PAD Machine 0.9.7 улучшает автосохранение черновиков при добавлении действий и локализует подписи цифровой клавиатуры и сообщения о дублирующемся вводе."
       }
     },
     "ko": {
@@ -657,7 +657,7 @@
         "scoreshelf": "v1.2: 다른 iOS 기기에서 원격 페이지 넘기기 지원.",
         "copyskipper": "v2.0: Finder 태그 동기화 추가. Apple 제한으로 Finder 주석 동기화는 지원하지 않음.",
         "audiofolderinspector": "Mac v8: Finder에서 오디오 폴더 검사, 품질 분류, 파형 재생, CSV 내보내기, 7개 언어 보고서.",
-        "padmachine": "PAD Machine 0.9.3: 키보드 입력, 공통 PAD 매크로 실행, 시간 지정 마우스 위치 캡처, 픽셀 기반 스크롤 개선."
+        "padmachine": "PAD Machine 0.9.7은 매크로 동작 추가 시 입력 초안 자동 저장을 개선하고 숫자 키패드 이름과 중복 입력 메시지를 현지화합니다."
       }
     },
     "zh-Hans": {
@@ -728,7 +728,7 @@
         "scoreshelf": "v1.2：支持其他 iOS 设备远程翻页。",
         "copyskipper": "v2.0：新增 Finder 标签同步。受 Apple 限制，暂不支持 Finder 注释同步。",
         "audiofolderinspector": "Mac v8：在 Finder 检查音频文件夹、质量分类、波形播放、CSV 导出与七种语言的报告。",
-        "padmachine": "PAD Machine 0.9.3：改进键盘输入、通用 PAD 宏执行、定时鼠标位置获取和像素级滚动。"
+        "padmachine": "PAD Machine 0.9.7 改善添加宏操作时的输入草稿自动保存，并翻译数字键盘标签和重复输入消息。"
       }
     },
     "zh-Hant": {
@@ -799,7 +799,7 @@
         "scoreshelf": "v1.2：支援其他 iOS 裝置遠端翻頁。",
         "copyskipper": "v2.0：新增 Finder 標籤同步。受 Apple 限制，不支援 Finder 註解同步。",
         "audiofolderinspector": "Mac v8：在 Finder 檢查音訊資料夾、品質分類、波形播放、CSV 匯出及七種語言的報告。",
-        "padmachine": "PAD Machine 0.9.3：改善鍵盤輸入、共用 PAD 巨集執行、定時滑鼠位置擷取及像素級捲動。"
+        "padmachine": "PAD Machine 0.9.7 改善新增巨集動作時的輸入草稿自動儲存，並翻譯數字鍵盤標籤與重複輸入訊息。"
       }
     }
   }
