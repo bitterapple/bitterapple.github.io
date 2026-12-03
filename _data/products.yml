@@ -62,9 +62,9 @@
   summary: Free dialogue cleanup plug-in for voice and post-production, with separate sibilance and residual processing for more consistent speech.
   icon: /support/dialoguedoctor/img/icon.jpg
   url: /support/dialoguedoctor/
-  latest_order: 12
-  latest_date: "2026-08-28"
-  latest_summary: Development is continuing and the release has been postponed. Dialogue Doctor has not been cancelled, and we remain committed to releasing it.
+  latest_order: -101
+  latest_date: "2026-12-03"
+  latest_summary: Dialogue Doctor is being rebuilt, with a new release planned by the end of 2026. Thank you for your interest and patience!
 
 - slug: texturematch
   title: TextureMatch
