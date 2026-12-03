@@ -126,22 +126,22 @@ og_description: "Turn everyday input devices into a customizable macro controlle
       <h2>Download PAD Machine</h2>
       <div class="pm-download">
         <div class="titleRow" style="justify-content:space-between">
-          <strong id="pm-download-version">PAD Machine 0.9.7 (build 1)</strong>
+          <strong id="pm-download-version">PAD Machine 0.9.8 (build 1)</strong>
           <span class="badge">macOS · Apple Silicon</span>
         </div>
         <p class="pm-note">Requires macOS 13 or later. Direct-distribution DMG for M-series Macs.</p>
-        <p class="pm-download-ready" id="pm-release-link"><a class="btn pm-primary" id="pm-download-button" href="{{ '/download/padmachine/macos/' | relative_url }}">Download PAD Machine 0.9.7 (DMG)</a></p>
+        <p class="pm-download-ready" id="pm-release-link"><a class="btn pm-primary" id="pm-download-button" href="{{ '/download/padmachine/macos/' | relative_url }}">Download PAD Machine 0.9.8 (DMG)</a></p>
         <p class="pm-note">To install, open the DMG and drag PAD Machine into Applications. Some features require macOS <strong>Accessibility</strong> and <strong>Input Monitoring</strong> permissions.</p>
       </div>
     </section>
 
     <section class="section" id="release-notes">
       <h2>Release notes</h2>
-      <h3>PAD Machine 0.9.7 (build 1)</h3>
-      <p><strong>Input editing and localization improvements.</strong> Improved input draft handling when creating macros, with clearer labels in all supported languages.</p>
+      <h3>PAD Machine 0.9.8 (build 1)</h3>
+      <p><strong>Trackpad gesture editing improvements.</strong> Changes to existing trackpad gestures are saved immediately, with the PAD display reflecting the saved input.</p>
       <ul>
-        <li><strong>Input draft autosave:</strong> Prevent an already saved input draft from being registered again when adding a macro action. Genuine duplicate input conditions remain protected.</li>
-        <li><strong>Localization:</strong> Numeric keypad labels and duplicate-input messages are localized across all ten supported languages.</li>
+        <li><strong>Immediate gesture saving:</strong> Changing an existing gesture now updates the saved input immediately, without switching PADs or tabs.</li>
+        <li><strong>Input compatibility:</strong> Existing input IDs, modifier conditions and macros are preserved. Failed saves retain the previous registration.</li>
       </ul>
     </section>
 
