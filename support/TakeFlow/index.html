@@ -25,14 +25,10 @@ favicon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='
     place-items: center;
     width: 64px;
     height: 64px;
-    border-radius: 14px;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    background: linear-gradient(
-      135deg,
-      rgba(47, 115, 255, 0.95),
-      rgba(127, 179, 255, 0.6)
-    );
-    color: #fff;
+    border-radius: 0;
+    border: 1px solid var(--border);
+    background: var(--text);
+    color: var(--bg);
     flex: 0 0 auto;
     font-size: 22px;
     font-weight: 800;
@@ -51,8 +47,8 @@ favicon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='
     min-width: 190px;
     padding: 10px;
     border: 1px solid var(--border);
-    border-radius: 14px;
-    background: rgba(255, 255, 255, 0.045);
+    border-radius: 0;
+    background: var(--panel);
   }
 
   .locale-panel label {
@@ -66,8 +62,8 @@ favicon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='
     min-height: 36px;
     padding: 0 10px;
     border: 1px solid var(--border);
-    border-radius: 10px;
-    background: rgba(10, 12, 18, 0.92);
+    border-radius: 0;
+    background: var(--bg);
     color: var(--text);
     font: inherit;
     font-size: 13px;
@@ -109,8 +105,8 @@ favicon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='
   .handoff-card,
   .limit-card {
     border: 1px solid var(--border);
-    border-radius: 14px;
-    background: rgba(255, 255, 255, 0.045);
+    border-radius: 0;
+    background: var(--panel);
   }
 
   .mini-card {
@@ -171,12 +167,8 @@ favicon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='
     min-width: 0;
     padding: 18px;
     border: 1px solid var(--border);
-    border-radius: 16px;
-    background: linear-gradient(
-      180deg,
-      rgba(255, 255, 255, 0.06),
-      rgba(255, 255, 255, 0.045)
-    );
+    border-radius: 0;
+    background: var(--panel);
   }
 
   .workflow-column .section-intro {
@@ -210,8 +202,8 @@ favicon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='
   .requester-limit-card {
     padding: 12px;
     border: 1px solid var(--border);
-    border-radius: 12px;
-    background: rgba(47, 115, 255, 0.07);
+    border-radius: 0;
+    background: var(--panel);
   }
 
   .requester-limit-card h3 {
@@ -239,9 +231,9 @@ favicon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='
     aspect-ratio: 368 / 800;
     max-height: 520px;
     object-fit: contain;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 12px;
-    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid var(--border);
+    border-radius: 0;
+    background: var(--panel);
   }
 
   .step-number {
@@ -249,9 +241,9 @@ favicon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='
     place-items: center;
     width: 34px;
     height: 34px;
-    border-radius: 10px;
-    background: var(--accent);
-    color: #fff;
+    border-radius: 0;
+    background: var(--text);
+    color: var(--bg);
     font-weight: 800;
     font-size: 13px;
   }
@@ -282,14 +274,14 @@ favicon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='
   .takeflow-table th,
   .takeflow-table td {
     padding: 10px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid var(--border);
     text-align: left;
     vertical-align: top;
   }
 
   .takeflow-table th {
     color: var(--text);
-    border-bottom-color: rgba(255, 255, 255, 0.16);
+    border-bottom-color: var(--text);
   }
 
   .rule-list {
@@ -328,8 +320,8 @@ favicon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='
     gap: 10px;
     padding: 12px;
     border: 1px solid var(--border);
-    border-radius: 14px;
-    background: rgba(255, 255, 255, 0.045);
+    border-radius: 0;
+    background: var(--panel);
   }
 
   .download-card h4 {
@@ -349,17 +341,17 @@ favicon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='
     min-height: 32px;
     padding: 0 10px;
     border: 1px solid var(--border);
-    border-radius: 10px;
+    border-radius: 0;
     color: var(--text);
-    background: rgba(255, 255, 255, 0.05);
+    background: var(--panel);
     font-size: 12px;
     font-weight: 700;
     text-decoration: none;
   }
 
   .download-actions a:hover {
-    border-color: rgba(255, 255, 255, 0.24);
-    background: rgba(255, 255, 255, 0.08);
+    border-color: var(--text);
+    background: var(--panel);
   }
 
   @media (max-width: 820px) {
@@ -393,7 +385,7 @@ favicon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='
     .takeflow-mark {
       width: 54px;
       height: 54px;
-      border-radius: 12px;
+      border-radius: 0;
       font-size: 19px;
     }
   }

@@ -46,7 +46,7 @@
     {% endfor %}
     <link rel="alternate" hreflang="x-default" href="{{ i18n_suffix | absolute_url }}" />
     <meta property="og:url" content="{{ canonical_target | absolute_url }}" />
-    <link rel="stylesheet" href="{{ '/i18n.css' | relative_url }}" />
+    <link rel="stylesheet" href="{{ '/i18n.css' | relative_url }}?v=20261205-solid1" />
     <script defer src="{{ '/i18n.js' | relative_url }}" data-site-root="{{ '/' | relative_url }}"></script>
     {% endunless %}
 
@@ -64,7 +64,7 @@
     {% endif %}
     {% endif %}
 
-    <link rel="stylesheet" href="{{ '/style.css?v=20260106-1' | relative_url }}" />
+    <link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v=20261205-solid1" />
   </head>
 
   <body>

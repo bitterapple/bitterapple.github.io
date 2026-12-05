@@ -1,0 +1,12 @@
+{% assign masthead_locale = page.lang | default: 'en' %}
+{% assign masthead_t = site.data.i18n.locales[masthead_locale] %}
+{% assign masthead_language = site.data.i18n.languages | where: 'code', masthead_locale | first %}
+{% assign masthead_prefix = masthead_language.prefix | default: '' %}
+{%- capture masthead_route -%}{%- include i18n-route.html -%}{%- endcapture -%}{%- assign masthead_route = masthead_route | strip -%}
+<div class="siteMasthead">
+  <a class="siteWordmark" href="{{ masthead_prefix | append: '/' | relative_url }}">bitterapple</a>
+  <div class="siteMastheadRight">
+    <a href="{{ masthead_prefix | append: '/whats-new/' | relative_url }}">{{ masthead_t.news | escape }}</a>
+    {%- unless masthead_route == empty -%}{% include language-switch.html %}{%- endunless -%}
+  </div>
+</div>

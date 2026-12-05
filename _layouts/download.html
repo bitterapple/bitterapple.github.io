@@ -13,8 +13,8 @@ layout: default
 {% endif %}
 
 <div class="container">
-  <div class="card" style="max-width: 640px; margin: 64px auto 0">
-    <h1 style="margin: 0 0 10px; font-size: 28px"><span data-download-text="starting">Starting download...</span></h1>
+  <div class="downloadPanel">
+    <h1><span data-download-text="starting">Starting download...</span></h1>
     <p class="muted" style="margin: 0; font-size: 14px">
       {% if download_name %}
         <span data-download-text="preparingNamed">Preparing:</span> <code>{{ download_name }}</code>

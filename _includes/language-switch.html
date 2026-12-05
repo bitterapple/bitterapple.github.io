@@ -4,7 +4,7 @@
 {% assign current_language = site.data.i18n.languages | where: 'code', locale | first %}
 <nav class="languageNav" aria-label="{{ t.language | escape }}">
   <details>
-    <summary><span aria-hidden="true">🌐</span> {{ current_language.name | escape }}</summary>
+    <summary>{{ current_language.name | escape }}</summary>
     <div class="languageOptions">
       {% for language in site.data.i18n.languages %}
       <a href="{{ language.prefix | append: i18n_suffix | relative_url }}" lang="{{ language.code }}" hreflang="{{ language.code }}" data-language="{{ language.code }}"{% if language.code == locale %} aria-current="page"{% endif %}>{{ language.name | escape }}</a>

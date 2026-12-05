@@ -1,0 +1,9 @@
+<li>
+  <a class="newsEntry" href="{% include i18n-product-link.html entry=include.entry release=true %}" aria-label="{{ include.entry.title | escape }} {{ t.releaseNotes | escape }}">
+    <time datetime="{{ include.entry.latest_date | escape }}">{{ include.entry.latest_date | escape }}</time>
+    <div>
+      <h3>{{ include.entry.title | escape }}</h3>
+      <p class="muted">{% include i18n-product-text.html entry=include.entry field='update' %}</p>
+    </div>
+  </a>
+</li>

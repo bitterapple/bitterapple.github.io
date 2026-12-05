@@ -1,1 +1,10 @@
-.languageNav{display:flex;justify-content:flex-end;margin:0 0 12px}.languageNav details{position:relative}.languageNav summary{cursor:pointer;padding:8px 12px;border:1px solid currentColor;border-radius:8px;list-style:none}.languageNav summary::-webkit-details-marker{display:none}.languageOptions{position:absolute;right:0;top:calc(100% + 5px);min-width:168px;background:Canvas;color:CanvasText;border:1px solid currentColor;border-radius:8px;box-shadow:0 8px 24px #0002;padding:5px;z-index:20}.languageOptions a{display:block;padding:8px 12px;color:inherit;text-decoration:none;border-radius:4px}.languageOptions a:hover,.languageOptions a:focus-visible,.languageOptions a[aria-current=page]{background:rgba(128,128,128,.2)}.languageOptions a[aria-current=page]{font-weight:700}
+/* Native disclosure menu, shared across every translated route. */
+.languageNav { display:flex; justify-content:flex-end; margin:0; font-size:13px; }
+.languageNav details { position:relative; }
+.languageNav summary { cursor:pointer; display:flex; align-items:center; gap:8px; padding:6px 0; min-height:36px; list-style:none; }
+.languageNav summary::after { content:"▾"; font-size:10px; color:var(--muted); }
+.languageNav summary::-webkit-details-marker { display:none; }
+.languageOptions { position:absolute; right:0; top:100%; min-width:172px; background:var(--bg); color:var(--text); border:1px solid var(--border); padding:4px 0; z-index:20; }
+.languageOptions a { display:block; padding:8px 14px; text-decoration:none; }
+.languageOptions a:hover,.languageOptions a:focus-visible { background:var(--panel); }
+.languageOptions a[aria-current=page] { font-weight:700; text-decoration:underline; text-underline-offset:.2em; }
