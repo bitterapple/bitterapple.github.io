@@ -5,7 +5,7 @@
 {% assign whats_new = products | where_exp: 'item', 'item.latest_order' | sort: 'latest_order' %}
 {% assign recent_updates = whats_new | slice: 0, 3 %}
 {% assign plugins = products | where: 'type', 'plugin' | sort: 'order' %}
-{% assign spatial_plugins = plugins | where: 'collection', 'spatial' %}
+{% assign plugin_collections = 'spatial,dynamics,restoration,analysis' | split: ',' %}
 {% assign apps = products | where: 'type', 'app' | sort: 'order' %}
 <div class="container catalogue">
   {% include site-masthead.html %}
@@ -27,18 +27,17 @@
         <p class="muted">{{ t.compat | escape }}</p>
       </div>
       <div>
+        {% for collection in plugin_collections %}
+        {% assign grouped_plugins = plugins | where: 'collection', collection %}
+        {% if grouped_plugins.size > 0 %}
         <div class="productGroup">
-          <h3 class="groupLabel">{{ t.spatial | escape }}</h3>
+          <h3 class="groupLabel">{{ t[collection] | escape }}</h3>
           <ul class="productList">
-            {% for entry in spatial_plugins %}{% include catalogue-product.html entry=entry %}{% endfor %}
+            {% for entry in grouped_plugins %}{% include catalogue-product.html entry=entry %}{% endfor %}
           </ul>
         </div>
-        <div class="productGroup">
-          <h3 class="groupLabel">{{ t.otherPlugins | escape }}</h3>
-          <ul class="productList">
-            {% for entry in plugins %}{% unless entry.collection == 'spatial' %}{% include catalogue-product.html entry=entry %}{% endunless %}{% endfor %}
-          </ul>
-        </div>
+        {% endif %}
+        {% endfor %}
       </div>
     </section>
     <section class="section catalogueSection" id="apps">

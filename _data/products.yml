@@ -29,6 +29,7 @@
 - slug: bandmatrix
   title: BandMatrix
   type: plugin
+  collection: dynamics
   order: 20
   status_label: Live
   status_class: live
@@ -56,6 +57,7 @@
 - slug: dialoguedoctor
   title: Dialogue Doctor
   type: plugin
+  collection: restoration
   order: 30
   status_label: In development
   status_class: progress
@@ -69,6 +71,7 @@
 - slug: texturematch
   title: TextureMatch
   type: plugin
+  collection: restoration
   order: 35
   status_label: Live
   status_class: live
@@ -82,6 +85,7 @@
 - slug: levelrangeeq
   title: Level Range EQ
   type: plugin
+  collection: dynamics
   order: 40
   status_label: Live
   status_class: live
@@ -95,6 +99,7 @@
 - slug: phaseslice
   title: PhaseSlice
   type: plugin
+  collection: restoration
   order: 50
   status_label: Live
   status_class: live
@@ -122,6 +127,7 @@
 - slug: dsptrace
   title: DSPTrace
   type: plugin
+  collection: analysis
   order: 90
   status_label: Beta
   status_class: progress
@@ -135,6 +141,7 @@
 - slug: weavegate
   title: WeaveGate
   type: plugin
+  collection: dynamics
   order: 92
   status_label: Live
   status_class: live
@@ -148,6 +155,7 @@
 - slug: spectralleveler
   title: Spectral Leveler
   type: plugin
+  collection: dynamics
   order: 60
   status_label: Live
   status_class: live
