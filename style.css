@@ -52,7 +52,7 @@ pre { overflow-x: auto; max-width: 100%; }
 .section { margin: 0; padding: 34px 0; border: 0; border-bottom: 1px solid var(--border); background: none; }
 .section h2 { margin: 0 0 18px; font-size: clamp(20px, 2.5vw, 28px); }
 .section h3 { margin: 0 0 10px; font-size: 17px; }
-.section > p, .section > ul, .section > ol { max-width: var(--measure); }
+.section > p, .section > ul:not(.productList):not(.newsList), .section > ol { max-width: var(--measure); }
 .section > p { margin: 0 0 12px; }
 .section li + li { margin-top: .4em; }
 .sectionTitleRow { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
@@ -102,7 +102,7 @@ pre { overflow-x: auto; max-width: 100%; }
 .catalogueSection { display: grid; grid-template-columns: minmax(160px, 1fr) minmax(0, 3.6fr); gap: 22px 40px; align-items: start; }
 .catalogueSection .sectionIntro > p { font-size: 13px; margin: 0; }
 .catalogueSection .sectionIntro h2 { margin: 0 0 10px; }
-.productList, .newsList { margin: 0; padding: 0; list-style: none; }
+.productList, .newsList { width: 100%; min-width: 0; margin: 0; padding: 0; list-style: none; }
 .productList { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 28px; }
 .productList > li, .newsList > li { min-width: 0; margin: 0; border-top: 1px solid var(--border); }
 .productList > li + li, .newsList > li + li { margin-top: 0; }
@@ -113,7 +113,7 @@ pre { overflow-x: auto; max-width: 100%; }
 .productEntry .appIconImg { width: 42px; height: 42px; }
 .productEntry .entryMeta { font-size: 11px; margin: 4px 0; }
 .productEntry p, .newsEntry p { font-size: 14px; margin: 4px 0 0; line-height: 1.55; }
-.groupLabel { font-size: 12px; color: var(--muted); font-weight: 500; margin: 0 0 10px; }
+.productGroup > .groupLabel { font-size: 13px; color: var(--muted); font-weight: 500; margin: 0 0 10px; }
 .productGroup + .productGroup { margin-top: 26px; }
 .newsEntry { display: grid; grid-template-columns: 110px minmax(0,1fr); align-items: baseline; gap: 12px 20px; padding: 15px 4px; text-decoration: none; }
 .newsEntry time { font-size: 12px; color: var(--muted); }

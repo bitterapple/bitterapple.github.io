@@ -161,7 +161,8 @@
       "live": "Live",
       "progress": "In development",
       "beta": "Beta",
-      "download": "Download"
+      "download": "Download",
+      "otherPlugins": "Other plug-ins"
     },
     "ja": {
       "heading": "無料オーディオプラグインと実用的なmacOS/iOSアプリ",
@@ -232,7 +233,8 @@
         "copyskipper": "v2.0。Finderタグ同期を追加。Appleの制約によりFinderコメントの同期には非対応。",
         "audiofolderinspector": "Mac版v8公開。Finderから音声フォルダを品質分類、波形再生、CSV出力、7言語のレポートで確認。",
         "padmachine": "PAD Machine 0.9.8：既存のトラックパッドジェスチャー変更を即時保存し、PAD表示を同期します。"
-      }
+      },
+      "otherPlugins": "その他のプラグイン"
     },
     "de": {
       "heading": "Kostenlose Audio-Plug-ins und praktische macOS/iOS-Apps",
@@ -303,7 +305,8 @@
         "copyskipper": "v2.0: Finder-Tag-Synchronisierung; Finder-Kommentare sind wegen Apple-Einschränkungen nicht unterstützt.",
         "audiofolderinspector": "Mac v8: Audioordner im Finder prüfen, Qualitätskategorien, Wellenform-Wiedergabe, CSV-Export und Berichte in sieben Sprachen.",
         "padmachine": "PAD Machine 0.9.8 speichert Änderungen an vorhandenen Trackpad-Gesten sofort und synchronisiert die PAD-Anzeige."
-      }
+      },
+      "otherPlugins": "Weitere Plug-ins"
     },
     "fr": {
       "heading": "Plug-ins audio gratuits et applications macOS/iOS pratiques",
@@ -374,7 +377,8 @@
         "copyskipper": "v2.0 : synchronisation des tags Finder ; commentaires Finder non pris en charge en raison des restrictions Apple.",
         "audiofolderinspector": "Mac v8 : inspection des dossiers audio dans Finder, catégories de qualité, écoute des formes d’onde, export CSV et rapports en sept langues.",
         "padmachine": "PAD Machine 0.9.8 enregistre immédiatement les modifications des gestes existants du trackpad et synchronise l’affichage des PAD."
-      }
+      },
+      "otherPlugins": "Autres plug-ins"
     },
     "es": {
       "heading": "Plugins de audio gratuitos y aplicaciones prácticas para macOS/iOS",
@@ -445,7 +449,8 @@
         "copyskipper": "v2.0: sincronización de etiquetas Finder; los comentarios Finder no se admiten por limitaciones de Apple.",
         "audiofolderinspector": "Mac v8: inspección de carpetas de audio desde Finder, categorías de calidad, reproducción de formas de onda, exportación CSV e informes en siete idiomas.",
         "padmachine": "PAD Machine 0.9.8 guarda inmediatamente los cambios en los gestos existentes del trackpad y sincroniza la visualización de los PAD."
-      }
+      },
+      "otherPlugins": "Otros plugins"
     },
     "pt": {
       "heading": "Plugins de áudio gratuitos e aplicativos práticos para macOS/iOS",
@@ -516,7 +521,8 @@
         "copyskipper": "v2.0: sincronização de etiquetas do Finder; comentários do Finder não são suportados devido a limitações da Apple.",
         "audiofolderinspector": "Mac v8: inspeção de pastas de áudio no Finder, categorias de qualidade, reprodução de formas de onda, exportação CSV e relatórios em sete idiomas.",
         "padmachine": "O PAD Machine 0.9.8 guarda imediatamente as alterações nos gestos existentes do trackpad e sincroniza a apresentação dos PADs."
-      }
+      },
+      "otherPlugins": "Outros plugins"
     },
     "ru": {
       "heading": "Бесплатные аудиоплагины и практичные приложения для macOS/iOS",
@@ -587,7 +593,8 @@
         "copyskipper": "v2.0: синхронизация тегов Finder; комментарии Finder не поддерживаются из-за ограничений Apple.",
         "audiofolderinspector": "Mac v8: анализ аудиопапок в Finder, категории качества, прослушивание по осциллограмме, экспорт CSV и отчёты на семи языках.",
         "padmachine": "PAD Machine 0.9.8 сразу сохраняет изменения существующих жестов трекпада и синхронизирует отображение PAD."
-      }
+      },
+      "otherPlugins": "Другие плагины"
     },
     "ko": {
       "heading": "무료 오디오 플러그인과 실용적인 macOS/iOS 앱",
@@ -658,7 +665,8 @@
         "copyskipper": "v2.0: Finder 태그 동기화 추가. Apple 제한으로 Finder 주석 동기화는 지원하지 않음.",
         "audiofolderinspector": "Mac v8: Finder에서 오디오 폴더 검사, 품질 분류, 파형 재생, CSV 내보내기, 7개 언어 보고서.",
         "padmachine": "PAD Machine 0.9.8은 기존 트랙패드 제스처 변경 사항을 즉시 저장하고 PAD 표시를 동기화합니다."
-      }
+      },
+      "otherPlugins": "기타 플러그인"
     },
     "zh-Hans": {
       "heading": "免费音频插件与实用的 macOS/iOS 应用",
@@ -729,7 +737,8 @@
         "copyskipper": "v2.0：新增 Finder 标签同步。受 Apple 限制，暂不支持 Finder 注释同步。",
         "audiofolderinspector": "Mac v8：在 Finder 检查音频文件夹、质量分类、波形播放、CSV 导出与七种语言的报告。",
         "padmachine": "PAD Machine 0.9.8 即时保存现有触控板手势的更改，并同步 PAD 显示。"
-      }
+      },
+      "otherPlugins": "其他插件"
     },
     "zh-Hant": {
       "heading": "免費音訊插件與實用的 macOS/iOS App",
@@ -800,7 +809,8 @@
         "copyskipper": "v2.0：新增 Finder 標籤同步。受 Apple 限制，不支援 Finder 註解同步。",
         "audiofolderinspector": "Mac v8：在 Finder 檢查音訊資料夾、品質分類、波形播放、CSV 匯出及七種語言的報告。",
         "padmachine": "PAD Machine 0.9.8 即時儲存現有觸控式軌跡板手勢的變更，並同步 PAD 顯示。"
-      }
+      },
+      "otherPlugins": "其他插件"
     }
   }
 }

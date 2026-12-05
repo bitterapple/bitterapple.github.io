@@ -34,6 +34,7 @@
           </ul>
         </div>
         <div class="productGroup">
+          <h3 class="groupLabel">{{ t.otherPlugins | escape }}</h3>
           <ul class="productList">
             {% for entry in plugins %}{% unless entry.collection == 'spatial' %}{% include catalogue-product.html entry=entry %}{% endunless %}{% endfor %}
           </ul>
