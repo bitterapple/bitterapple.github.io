@@ -2,8 +2,7 @@
   <a class="productEntry" href="{{ locale_prefix | append: include.entry.url | relative_url }}" aria-label="{{ include.entry.title | escape }} {{ t.supportPage | escape }}">
     <img class="appIconImg" src="{{ include.entry.icon | relative_url }}" alt="{{ include.entry.title | escape }} {{ t.icon | escape }}" loading="lazy" />
     <div>
-      <h3>{{ include.entry.title | escape }}</h3>
-      <div class="entryMeta"><span class="badge {{ include.entry.status_class | escape }}">{% case include.entry.status_label %}{% when 'Live' %}{{ t.live | escape }}{% when 'In development' %}{{ t.progress | escape }}{% when 'Beta' %}{{ t.beta | escape }}{% when 'Download' %}{{ t.download | escape }}{% else %}{{ include.entry.status_label | escape }}{% endcase %}</span></div>
+      <h3>{{ include.entry.title | escape }}{% case include.entry.status_label %}{% when 'In development' %} <span class="entryStatus">({{ t.progress | escape }})</span>{% when 'Beta' %} <span class="entryStatus">({{ t.beta | escape }})</span>{% endcase %}</h3>
       <p class="muted">{% include i18n-product-text.html entry=include.entry field='summary' %}</p>
     </div>
   </a>

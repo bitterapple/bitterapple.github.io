@@ -111,7 +111,7 @@ pre { overflow-x: auto; max-width: 100%; }
 .productEntry h3, .newsEntry h3 { font-size: 18px; margin: 0; font-weight: 600; }
 .productEntry:hover h3, .newsEntry:hover h3 { text-decoration: underline; text-underline-offset: .15em; }
 .productEntry .appIconImg { width: 42px; height: 42px; }
-.productEntry .entryMeta { font-size: 11px; margin: 4px 0; }
+.productEntry .entryStatus { font-size: 12px; font-weight: 400; color: var(--muted); white-space: normal; }
 .productEntry p, .newsEntry p { font-size: 14px; margin: 4px 0 0; line-height: 1.55; }
 .productGroup > .groupLabel { font-size: 15px; color: var(--text); font-weight: 600; margin: 0 0 12px; }
 .productGroup + .productGroup { margin-top: 26px; }
