@@ -63,7 +63,7 @@
       <div style="margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap">
         <a
           class="btn"
-          href="{{ '/download/dsptrace/macos/' | relative_url }}"
+          href="{{ '/download/dsptrace/macos/' | relative_url }}?lang={{ page.lang | url_encode }}"
           target="_blank"
           rel="noopener"
           style="font-weight: 700"
@@ -71,7 +71,7 @@
         >
         <a
           class="btn"
-          href="{{ '/download/dsptrace/windows-vst3/' | relative_url }}"
+          href="{{ '/download/dsptrace/windows-vst3/' | relative_url }}?lang={{ page.lang | url_encode }}"
           target="_blank"
           rel="noopener"
           >{{ full_text[19] | escape }}</a

@@ -46,6 +46,8 @@ layout: default
     var returnTarget = {{ return_target | jsonify }};
     var eventName = {{ page.download_event | default: 'download' | jsonify }};
     var backLink = document.getElementById("download-back-link");
+    // Preserve the localized fallback set by i18n-download.js.
+    if (backLink) returnTarget = backLink.href;
     var closeNote = document.getElementById("download-close-note");
     var props = {
       plugin: {{ page.download_plugin | jsonify }},

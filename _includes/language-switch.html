@@ -7,7 +7,7 @@
     <summary>{{ current_language.name | escape }}</summary>
     <div class="languageOptions">
       {% for language in site.data.i18n.languages %}
-      <a href="{{ language.prefix | append: i18n_suffix | relative_url }}" lang="{{ language.code }}" hreflang="{{ language.code }}" data-language="{{ language.code }}"{% if language.code == locale %} aria-current="page"{% endif %}>{{ language.name | escape }}</a>
+      <a href="{{ language.prefix | append: i18n_suffix | relative_url }}{% if language.code == 'en' and locale != 'en' %}?lang=en{% endif %}" lang="{{ language.code }}" hreflang="{{ language.code }}" data-language="{{ language.code }}"{% if language.code == locale %} aria-current="page"{% endif %}>{{ language.name | escape }}</a>
       {% endfor %}
     </div>
   </details>

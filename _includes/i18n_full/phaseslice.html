@@ -37,7 +37,7 @@
           <a class="btn" href="{{ full_prefix | append: '/' | relative_url }}">{{ full_text[11] | escape }}</a>
           <a
             class="btn"
-            href="{{ '/download/phaseslice/macos/' | relative_url }}"
+            href="{{ '/download/phaseslice/macos/' | relative_url }}?lang={{ page.lang | url_encode }}"
             >{{ full_text[12] | escape }}</a
           >
           <a
@@ -72,13 +72,13 @@
             >
               <a
                 class="btn"
-                href="{{ '/download/phaseslice/macos/' | relative_url }}"
+                href="{{ '/download/phaseslice/macos/' | relative_url }}?lang={{ page.lang | url_encode }}"
                 style="font-weight: 700"
                 >{{ full_text[19] | escape }}</a
               >
               <a
                 class="btn"
-                href="{{ '/download/phaseslice/windows-vst3/' | relative_url }}"
+                href="{{ '/download/phaseslice/windows-vst3/' | relative_url }}?lang={{ page.lang | url_encode }}"
                 >{{ full_text[20] | escape }}</a
               >
             </div>

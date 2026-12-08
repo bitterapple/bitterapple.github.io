@@ -22,7 +22,7 @@
   <p style="margin-top: 14px">{{ full_text[1] | escape }}</p>
   <p class="muted">{{ full_text[2] | escape }}</p>
   <nav class="nav" aria-label="{{ full_text[3] | escape }}">
-    <a class="btn afi-primary" href="{{ '/download/audiofolderinspector/macos/' | relative_url }}">{{ full_text[4] | escape }}</a>
+    <a class="btn afi-primary" href="{{ '/download/audiofolderinspector/macos/' | relative_url }}?lang={{ page.lang | url_encode }}">{{ full_text[4] | escape }}</a>
     <a class="btn" href="#setup">{{ full_text[5] | escape }}</a>
     <a class="btn" href="{{ full_prefix | append: '/' | relative_url }}">{{ full_text[6] | escape }}</a>
   </nav>
@@ -52,7 +52,7 @@
   <p>{{ full_text[28] | escape }} <strong>{{ full_text[29] | escape }}</strong>{{ full_text[30] | escape }} <strong>{{ full_text[31] | escape }}</strong>{{ full_text[32] | escape }}</p>
   <ol>
     <li><strong>{{ full_text[33] | escape }}</strong> {{ full_text[34] | escape }}<pre><code>brew install python ffmpeg</code></pre></li>
-    <li><strong><a href="{{ '/download/audiofolderinspector/macos/' | relative_url }}">{{ full_text[35] | escape }}</a> {{ full_text[36] | escape }}</strong> {{ full_text[37] | escape }}</li>
+    <li><strong><a href="{{ '/download/audiofolderinspector/macos/' | relative_url }}?lang={{ page.lang | url_encode }}">{{ full_text[35] | escape }}</a> {{ full_text[36] | escape }}</strong> {{ full_text[37] | escape }}</li>
     <li><strong>{{ full_text[38] | escape }} <code>install.command</code>{{ full_text[39] | escape }}</strong> {{ full_text[40] | escape }} <code>Audio Folder Inspector.workflow</code> {{ full_text[41] | escape }}</li>
     <li><strong>{{ full_text[42] | escape }}</strong> {{ full_text[43] | escape }}</li>
   </ol>
@@ -69,6 +69,6 @@
   <p>{{ full_text[55] | escape }}</p>
   <p>{{ full_text[56] | escape }}</p>
   <p class="muted">{{ full_text[57] | escape }}</p>
-  <div class="nav"><a class="btn afi-primary" href="{{ '/download/audiofolderinspector/macos/' | relative_url }}">{{ full_text[58] | escape }}</a></div>
+  <div class="nav"><a class="btn afi-primary" href="{{ '/download/audiofolderinspector/macos/' | relative_url }}?lang={{ page.lang | url_encode }}">{{ full_text[58] | escape }}</a></div>
 </section>
 </div>

@@ -56,7 +56,7 @@
       <div style="margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap">
         <a
           class="btn"
-          href="{{ '/download/sourcefield/macos/' | relative_url }}"
+          href="{{ '/download/sourcefield/macos/' | relative_url }}?lang={{ page.lang | url_encode }}"
           target="_blank"
           rel="noopener"
           style="font-weight: 700"
@@ -64,7 +64,7 @@
         >
         <a
           class="btn"
-          href="{{ '/download/sourcefield/windows-vst3/' | relative_url }}"
+          href="{{ '/download/sourcefield/windows-vst3/' | relative_url }}?lang={{ page.lang | url_encode }}"
           target="_blank"
           rel="noopener"
           style="font-weight: 700"
@@ -450,11 +450,11 @@
   <ol class="muted" style="margin: 0; padding-left: 18px; font-size: 13px">
     <li>
       {{ full_text[157] | escape }}
-      <a href="{{ '/download/sourcefield/macos/' | relative_url }}"
+      <a href="{{ '/download/sourcefield/macos/' | relative_url }}?lang={{ page.lang | url_encode }}"
         ><code>SourceField_1.5.0.pkg</code></a
       >
       {{ full_text[158] | escape }}
-      <a href="{{ '/download/sourcefield/windows-vst3/' | relative_url }}"
+      <a href="{{ '/download/sourcefield/windows-vst3/' | relative_url }}?lang={{ page.lang | url_encode }}"
         ><code>SourceField-windows-vst3.zip</code></a
       >{{ full_text[159] | escape }}
     </li>

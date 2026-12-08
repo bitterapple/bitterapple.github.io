@@ -123,7 +123,7 @@
           <span class="badge">{{ full_text[46] | escape }}</span>
         </div>
         <p class="pm-note">{{ full_text[47] | escape }}</p>
-        <p class="pm-download-ready" id="pm-release-link"><a class="btn pm-primary" id="pm-download-button" href="{{ '/download/padmachine/macos/' | relative_url }}">{{ full_text[48] | escape }}</a></p>
+        <p class="pm-download-ready" id="pm-release-link"><a class="btn pm-primary" id="pm-download-button" href="{{ '/download/padmachine/macos/' | relative_url }}?lang={{ page.lang | url_encode }}">{{ full_text[48] | escape }}</a></p>
         <p class="pm-note">{{ full_text[49] | escape }} <strong>{{ full_text[50] | escape }}</strong> {{ full_text[51] | escape }} <strong>{{ full_text[52] | escape }}</strong> {{ full_text[53] | escape }}</p>
       </div>
     </section>

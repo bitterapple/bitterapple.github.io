@@ -35,7 +35,7 @@
           <a class="btn" href="{{ full_prefix | append: '/' | relative_url }}">{{ full_text[9] | escape }}</a>
           <a
             class="btn"
-            href="{{ '/download/distance/macos/' | relative_url }}"
+            href="{{ '/download/distance/macos/' | relative_url }}?lang={{ page.lang | url_encode }}"
             >{{ full_text[10] | escape }}</a
           >
           <a
@@ -70,14 +70,14 @@
             >
               <a
                 class="btn"
-                href="{{ '/download/distance/macos/' | relative_url }}"
+                href="{{ '/download/distance/macos/' | relative_url }}?lang={{ page.lang | url_encode }}"
                 style="font-weight: 700"
               >
                 {{ full_text[17] | escape }}
               </a>
               <a
                 class="btn"
-                href="{{ '/download/distance/windows-vst3/' | relative_url }}"
+                href="{{ '/download/distance/windows-vst3/' | relative_url }}?lang={{ page.lang | url_encode }}"
                 >{{ full_text[18] | escape }}</a
               >
             </div>
@@ -197,7 +197,7 @@
           <li>
             {{ full_text[64] | escape }}
             <a
-              href="{{ '/download/distance/macos/' | relative_url }}"
+              href="{{ '/download/distance/macos/' | relative_url }}?lang={{ page.lang | url_encode }}"
               ><code>Distance_1.0.1.pkg</code></a
             >{{ full_text[65] | escape }}
           </li>

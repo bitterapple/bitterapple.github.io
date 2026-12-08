@@ -26,21 +26,18 @@
       {% assign download_page = site.pages | where: 'url', download.url | first %}
       {% unless download_page %}{% assign index_url = download.url | append: 'index.html' %}{% assign download_page = site.pages | where: 'url', index_url | first %}{% endunless %}
       {% if download_page and download_page.download_target %}
-      <a class="btn" href="{{ download.url | relative_url }}" target="_blank" rel="noopener">{{ u.downloadFor | escape }} {{ download.label | escape }}{% if download_page.download_version %} · {{ download_page.download_version | escape }}{% endif %}</a>
+      <a class="btn" href="{{ download.url | relative_url }}?lang={{ page.lang | url_encode }}" target="_blank" rel="noopener">{{ u.downloadFor | escape }} {{ download.label | escape }}{% if download_page.download_version %} · {{ download_page.download_version | escape }}{% endif %}</a>
       {% endif %}
     {% endfor %}
     {% if details.store %}<a class="btn" href="{{ details.store | escape }}" target="_blank" rel="noopener">{{ u.store | escape }}</a>{% endif %}
     </div>
   {% endif %}
-  <p class="muted">{{ u.detailsNotice | escape }}</p>
-  <a class="btn" href="{{ details.path | relative_url }}" hreflang="en">{{ u.details | escape }}</a>
 </section>
 {% if entry.latest_summary %}
 <section class="section" id="release-notes">
   <h2>{{ u.currentUpdate | escape }}</h2>
   <span class="badge">{{ entry.latest_date | escape }}</span>
   <p>{% include i18n-product-text.html entry=entry field='update' %}</p>
-  <a class="btn" href="{{ details.path | relative_url }}{% if details.release %}#release-notes{% endif %}" hreflang="en">{{ u.fullHistory | escape }}</a>
 </section>
 {% endif %}
 <section class="section">

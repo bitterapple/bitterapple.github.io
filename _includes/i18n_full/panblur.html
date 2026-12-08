@@ -58,7 +58,7 @@
       <div style="margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap">
         <a
           class="btn"
-          href="{{ '/download/panblur/macos/' | relative_url }}"
+          href="{{ '/download/panblur/macos/' | relative_url }}?lang={{ page.lang | url_encode }}"
           target="_blank"
           rel="noopener"
           style="font-weight: 700"
@@ -66,14 +66,14 @@
         >
         <a
           class="btn"
-          href="{{ '/download/panblur/windows-vst3/' | relative_url }}"
+          href="{{ '/download/panblur/windows-vst3/' | relative_url }}?lang={{ page.lang | url_encode }}"
           target="_blank"
           rel="noopener"
           >{{ full_text[16] | escape }}</a
         >
         <a
           class="btn"
-          href="{{ '/download/panblur/windows-aax/' | relative_url }}"
+          href="{{ '/download/panblur/windows-aax/' | relative_url }}?lang={{ page.lang | url_encode }}"
           target="_blank"
           rel="noopener"
           >{{ full_text[17] | escape }}</a

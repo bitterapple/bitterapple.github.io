@@ -55,13 +55,13 @@
       <div style="margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap">
         <a
           class="btn"
-          href="{{ '/download/texturematch/macos/' | relative_url }}"
+          href="{{ '/download/texturematch/macos/' | relative_url }}?lang={{ page.lang | url_encode }}"
           style="font-weight: 700"
           >{{ full_text[16] | escape }}</a
         >
         <a
           class="btn"
-          href="{{ '/download/texturematch/windows-vst3/' | relative_url }}"
+          href="{{ '/download/texturematch/windows-vst3/' | relative_url }}?lang={{ page.lang | url_encode }}"
           >{{ full_text[17] | escape }}</a
         >
       </div>
@@ -240,10 +240,10 @@
   <ol class="muted" style="margin: 0; padding-left: 18px; font-size: 13px">
     <li>
       {{ full_text[97] | escape }}
-      <a href="{{ '/download/texturematch/macos/' | relative_url }}"
+      <a href="{{ '/download/texturematch/macos/' | relative_url }}?lang={{ page.lang | url_encode }}"
         >{{ full_text[98] | escape }}</a
       >{{ full_text[99] | escape }}
-      <a href="{{ '/download/texturematch/windows-vst3/' | relative_url }}"
+      <a href="{{ '/download/texturematch/windows-vst3/' | relative_url }}?lang={{ page.lang | url_encode }}"
         >{{ full_text[100] | escape }}</a
       >{{ full_text[101] | escape }}
     </li>
