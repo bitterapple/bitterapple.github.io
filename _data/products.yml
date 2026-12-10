@@ -270,5 +270,5 @@
   icon: /support/padmachine/img/icon.webp
   url: /support/padmachine/
   latest_order: -100
-  latest_date: "2026-12-03"
-  latest_summary: PAD Machine 0.9.8 saves changes to existing trackpad gestures immediately and keeps PAD labels in sync.
+  latest_date: "2026-12-10"
+  latest_summary: PAD Machine 0.9.9 adds Ignore and Pass Through for repeated taps and improves native click and drag handling.

@@ -131,7 +131,7 @@
     },
     "padmachine": {
       "summary": "Customizable macro controller for Mac with trackpad gestures, on-demand trackpad numpad, visual macro editor, and a browser-based 16-pad iPhone or iPad controller.",
-      "update": "PAD Machine 0.9.8 saves changes to existing trackpad gestures immediately and keeps PAD labels in sync."
+      "update": "PAD Machine 0.9.9 adds Ignore and Pass Through for repeated taps and improves native click and drag handling."
     }
   },
   "locales": {
@@ -234,7 +234,7 @@
         "scoreshelf": "v1.2。他のiOSデバイスからの遠隔ページめくりに対応。",
         "copyskipper": "v2.0。Finderタグ同期を追加。Appleの制約によりFinderコメントの同期には非対応。",
         "audiofolderinspector": "Mac版v8公開。Finderから音声フォルダを品質分類、波形再生、CSV出力、7言語のレポートで確認。",
-        "padmachine": "PAD Machine 0.9.8：既存のトラックパッドジェスチャー変更を即時保存し、PAD表示を同期します。"
+        "padmachine": "PAD Machine 0.9.9では連続タップに無視と通常入力として通過の選択肢を追加し、元クリックとドラッグの処理を改善しました。"
       },
       "dynamics": "ダイナミクス・EQ",
       "restoration": "音質・タイミング補正",
@@ -308,7 +308,7 @@
         "scoreshelf": "v1.2: Ferngesteuertes Umblättern von einem anderen iOS-Gerät.",
         "copyskipper": "v2.0: Finder-Tag-Synchronisierung; Finder-Kommentare sind wegen Apple-Einschränkungen nicht unterstützt.",
         "audiofolderinspector": "Mac v8: Audioordner im Finder prüfen, Qualitätskategorien, Wellenform-Wiedergabe, CSV-Export und Berichte in sieben Sprachen.",
-        "padmachine": "PAD Machine 0.9.8 speichert Änderungen an vorhandenen Trackpad-Gesten sofort und synchronisiert die PAD-Anzeige."
+        "padmachine": "PAD Machine 0.9.9 bietet Ignorieren und Durchlassen für wiederholtes Tippen und verbessert die Verarbeitung nativer Klicks und Ziehbewegungen."
       },
       "dynamics": "Dynamik & EQ",
       "restoration": "Klang- und Timing-Korrektur",
@@ -382,7 +382,7 @@
         "scoreshelf": "v1.2 : changement de page à distance depuis un autre appareil iOS.",
         "copyskipper": "v2.0 : synchronisation des tags Finder ; commentaires Finder non pris en charge en raison des restrictions Apple.",
         "audiofolderinspector": "Mac v8 : inspection des dossiers audio dans Finder, catégories de qualité, écoute des formes d’onde, export CSV et rapports en sept langues.",
-        "padmachine": "PAD Machine 0.9.8 enregistre immédiatement les modifications des gestes existants du trackpad et synchronise l’affichage des PAD."
+        "padmachine": "PAD Machine 0.9.9 permet d’ignorer ou de laisser passer les appuis répétés et améliore la gestion des clics natifs et des glissements."
       },
       "dynamics": "Dynamique et égalisation",
       "restoration": "Correction sonore et temporelle",
@@ -456,7 +456,7 @@
         "scoreshelf": "v1.2: paso de página remoto desde otro dispositivo iOS.",
         "copyskipper": "v2.0: sincronización de etiquetas Finder; los comentarios Finder no se admiten por limitaciones de Apple.",
         "audiofolderinspector": "Mac v8: inspección de carpetas de audio desde Finder, categorías de calidad, reproducción de formas de onda, exportación CSV e informes en siete idiomas.",
-        "padmachine": "PAD Machine 0.9.8 guarda inmediatamente los cambios en los gestos existentes del trackpad y sincroniza la visualización de los PAD."
+        "padmachine": "PAD Machine 0.9.9 permite ignorar o dejar pasar los toques repetidos y mejora la gestión de clics nativos y arrastres."
       },
       "dynamics": "Dinámica y ecualización",
       "restoration": "Corrección de sonido y tiempo",
@@ -530,7 +530,7 @@
         "scoreshelf": "v1.2: virada de página remota por outro dispositivo iOS.",
         "copyskipper": "v2.0: sincronização de etiquetas do Finder; comentários do Finder não são suportados devido a limitações da Apple.",
         "audiofolderinspector": "Mac v8: inspeção de pastas de áudio no Finder, categorias de qualidade, reprodução de formas de onda, exportação CSV e relatórios em sete idiomas.",
-        "padmachine": "O PAD Machine 0.9.8 guarda imediatamente as alterações nos gestos existentes do trackpad e sincroniza a apresentação dos PADs."
+        "padmachine": "O PAD Machine 0.9.9 permite ignorar ou deixar passar toques repetidos e melhora a gestão de cliques nativos e arrastos."
       },
       "dynamics": "Dinâmica e equalização",
       "restoration": "Correção sonora e temporal",
@@ -604,7 +604,7 @@
         "scoreshelf": "v1.2: дистанционное перелистывание с другого устройства iOS.",
         "copyskipper": "v2.0: синхронизация тегов Finder; комментарии Finder не поддерживаются из-за ограничений Apple.",
         "audiofolderinspector": "Mac v8: анализ аудиопапок в Finder, категории качества, прослушивание по осциллограмме, экспорт CSV и отчёты на семи языках.",
-        "padmachine": "PAD Machine 0.9.8 сразу сохраняет изменения существующих жестов трекпада и синхронизирует отображение PAD."
+        "padmachine": "PAD Machine 0.9.9 позволяет игнорировать или пропускать повторные касания и улучшает обработку исходных щелчков и перетаскивания."
       },
       "dynamics": "Динамика и эквализация",
       "restoration": "Коррекция звучания и времени",
@@ -678,7 +678,7 @@
         "scoreshelf": "v1.2: 다른 iOS 기기에서 원격 페이지 넘기기 지원.",
         "copyskipper": "v2.0: Finder 태그 동기화 추가. Apple 제한으로 Finder 주석 동기화는 지원하지 않음.",
         "audiofolderinspector": "Mac v8: Finder에서 오디오 폴더 검사, 품질 분류, 파형 재생, CSV 내보내기, 7개 언어 보고서.",
-        "padmachine": "PAD Machine 0.9.8은 기존 트랙패드 제스처 변경 사항을 즉시 저장하고 PAD 표시를 동기화합니다."
+        "padmachine": "PAD Machine 0.9.9는 반복 탭의 무시 및 통과 옵션을 추가하고 기본 클릭과 드래그 처리를 개선합니다."
       },
       "dynamics": "다이내믹스 및 EQ",
       "restoration": "음질 및 타이밍 보정",
@@ -752,7 +752,7 @@
         "scoreshelf": "v1.2：支持其他 iOS 设备远程翻页。",
         "copyskipper": "v2.0：新增 Finder 标签同步。受 Apple 限制，暂不支持 Finder 注释同步。",
         "audiofolderinspector": "Mac v8：在 Finder 检查音频文件夹、质量分类、波形播放、CSV 导出与七种语言的报告。",
-        "padmachine": "PAD Machine 0.9.8 即时保存现有触控板手势的更改，并同步 PAD 显示。"
+        "padmachine": "PAD Machine 0.9.9 为重复轻点增加忽略和透传选项，并改进原生点击及拖动处理。"
       },
       "dynamics": "动态与均衡",
       "restoration": "音质与时间校正",
@@ -826,7 +826,7 @@
         "scoreshelf": "v1.2：支援其他 iOS 裝置遠端翻頁。",
         "copyskipper": "v2.0：新增 Finder 標籤同步。受 Apple 限制，不支援 Finder 註解同步。",
         "audiofolderinspector": "Mac v8：在 Finder 檢查音訊資料夾、品質分類、波形播放、CSV 匯出及七種語言的報告。",
-        "padmachine": "PAD Machine 0.9.8 即時儲存現有觸控式軌跡板手勢的變更，並同步 PAD 顯示。"
+        "padmachine": "PAD Machine 0.9.9 為重複點按加入忽略與直接通過選項，並改善原生點擊及拖曳處理。"
       },
       "dynamics": "動態與等化",
       "restoration": "音質與時間校正",
