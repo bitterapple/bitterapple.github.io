@@ -270,5 +270,5 @@
   icon: /support/padmachine/img/icon.webp
   url: /support/padmachine/
   latest_order: -100
-  latest_date: "2026-12-10"
-  latest_summary: PAD Machine 0.9.9 adds Ignore and Pass Through for repeated taps and improves native click and drag handling.
+  latest_date: "2026-12-14"
+  latest_summary: PAD Machine 0.9.10 improves trackpad reliability, reduces redundant macro preparation and clarifies Touch Monitor feedback.
