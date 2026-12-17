@@ -270,5 +270,5 @@
   icon: /support/padmachine/img/icon.webp
   url: /support/padmachine/
   latest_order: -100
-  latest_date: "2026-12-14"
-  latest_summary: PAD Machine 0.9.10 improves trackpad reliability, reduces redundant macro preparation and clarifies Touch Monitor feedback.
+  latest_date: "2026-12-17"
+  latest_summary: PAD Machine 0.10.0 separates input and macro execution from the editor UI and adds activation of running applications.
