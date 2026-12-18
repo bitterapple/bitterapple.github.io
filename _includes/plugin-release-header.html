@@ -24,7 +24,7 @@
   <div role="group" aria-label="{{ plugin_labels[3] | escape }}" style="display:grid;gap:14px;margin-top:16px">
     {% for plugin_image in plugin_release.images %}
       <figure style="margin:0;text-align:center">
-        <img src="{{ plugin_image | relative_url }}" alt="{{ plugin_entry.title | escape }} · {{ plugin_labels[3] | escape }} {{ forloop.index }}" style="max-width:100%;height:auto;border-radius:10px" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}">
+        <img src="{{ plugin_image | relative_url }}" alt="{{ plugin_entry.title | escape }} · {{ plugin_labels[3] | escape }}" style="max-width:100%;height:auto;border-radius:10px" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}">
       </figure>
     {% endfor %}
   </div>

@@ -13,7 +13,6 @@
       "name": "DSPTrace",
       "version": "1.2.0",
       "images": [
-        "/support/DSPTrace/img/showcase-20261217.png",
         "/support/DSPTrace/img/measured-20261217.png"
       ],
       "mac_route": "/download/dsptrace/macos/",
@@ -23,7 +22,6 @@
       "name": "DialogueDoctor",
       "version": "2.0.0",
       "images": [
-        "/support/dialoguedoctor/img/showcase-20261217.png",
         "/support/dialoguedoctor/img/trace-20261217.png"
       ],
       "mac_route": "/download/dialoguedoctor/macos/",
@@ -96,7 +94,6 @@
       "name": "TextureMatch",
       "version": "1.3.0",
       "images": [
-        "/support/texturematch/img/showcase-20261217.png",
         "/support/texturematch/img/learned-20261217.png"
       ],
       "mac_route": "/download/texturematch/macos/",
