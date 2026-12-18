@@ -14,24 +14,15 @@ layout: default
 
 <div class="container">
   <div class="downloadPanel">
-    <h1><span data-download-text="starting">Starting download...</span></h1>
-    <p class="muted" style="margin: 0; font-size: 14px">
-      {% if download_name %}
-        <span data-download-text="preparingNamed">Preparing:</span> <code>{{ download_name }}</code>
-      {% else %}
-        <span data-download-text="preparing">Preparing your download.</span>
-      {% endif %}
-      <span data-download-text="nothing">If nothing happens,</span> <a href="{{ download_target }}" data-download-text="click">click here</a>.
-    </p>
-    <p
-      id="download-close-note" data-download-text="close"
-      class="muted"
-      style="display: none; margin: 10px 0 0; font-size: 13px"
-    >
-      Your browser should start the download shortly. This tab will close automatically.
+    <h1><span data-download-text="downloadFor">Download for</span> {{ page.download_plugin | escape }}</h1>
+    {% if download_name %}
+      <p class="muted"><code>{{ download_name | escape }}</code></p>
+    {% endif %}
+    <p>
+      <a class="btn" id="download-file-link" href="{{ download_target | escape }}"{% unless is_external_download %} download="{{ download_name | escape }}"{% endunless %}><span data-download-text="click">click here</span></a>
     </p>
     <p class="muted" style="margin: 10px 0 0; font-size: 13px">
-      <a id="download-back-link" data-download-text="back" href="{{ return_target }}">Back to the previous page</a>
+      <a id="download-back-link" data-download-text="back" href="{{ return_target | escape }}">Back to the previous page</a>
     </p>
   </div>
 </div>
@@ -40,15 +31,9 @@ layout: default
 <script src="{{ '/i18n-download.js' | relative_url }}"></script>
 <script>
   (function () {
-    var cancelled = false;
-    var redirected = false;
-    var target = {{ download_target | jsonify }};
-    var returnTarget = {{ return_target | jsonify }};
-    var eventName = {{ page.download_event | default: 'download' | jsonify }};
+    var link = document.getElementById("download-file-link");
     var backLink = document.getElementById("download-back-link");
-    // Preserve the localized fallback set by i18n-download.js.
-    if (backLink) returnTarget = backLink.href;
-    var closeNote = document.getElementById("download-close-note");
+    var eventName = {{ page.download_event | default: 'download' | jsonify }};
     var props = {
       plugin: {{ page.download_plugin | jsonify }},
       version: {{ page.download_version | jsonify }},
@@ -58,124 +43,26 @@ layout: default
       file: {{ page.download_file | jsonify }},
       channel: {{ page.download_channel | jsonify }}
     };
-
     Object.keys(props).forEach(function (key) {
-      if (props[key] === null || props[key] === "") {
-        delete props[key];
+      if (props[key] === null || props[key] === "") delete props[key];
+    });
+    // Track the user's actual click without delaying or intercepting navigation.
+    if (link) link.addEventListener("click", function () {
+      try {
+        if (window.umami && typeof window.umami.track === "function") {
+          var result = window.umami.track(eventName, props);
+          if (result && typeof result.catch === "function") result.catch(function () {});
+        }
+      } catch (error) {
+        // Analytics must never prevent a download.
       }
     });
-
-    function startDownload() {
-      if (redirected || cancelled) {
-        return;
-      }
-
-      redirected = true;
-
-      var frame = document.createElement("iframe");
-      frame.name = "download-frame";
-      frame.style.display = "none";
-      frame.setAttribute("aria-hidden", "true");
-      document.body.appendChild(frame);
-
-      var link = document.createElement("a");
-      link.href = target;
-      link.target = "download-frame";
-      link.style.display = "none";
-      link.rel = "noopener";
-
-      if ({{ is_external_download | jsonify }} === false) {
-        link.download = {{ download_name | jsonify }};
-      }
-
-      document.body.appendChild(link);
-      link.click();
-
-      window.setTimeout(function () {
-        if (closeNote) {
-          closeNote.style.display = "block";
-        }
-      }, 1200);
-
-      window.setTimeout(function () {
-        if (window.opener && !window.opener.closed) {
-          window.opener.focus();
-        }
-
-        window.close();
-      }, 2500);
-    }
-
-    function resolveReferrer() {
-      if (!document.referrer) {
-        return null;
-      }
-
+    // Keep the localized fallback unless a same-origin referrer is available.
+    if (backLink && document.referrer) {
       try {
-        var referrerUrl = new URL(document.referrer);
-
-        if (referrerUrl.origin !== window.location.origin) {
-          return null;
-        }
-
-        return referrerUrl.href;
-      } catch (error) {
-        return null;
-      }
-    }
-
-    function trackAndRedirect() {
-      var fallbackTimer = window.setTimeout(startDownload, 500);
-
-      if (window.umami && typeof window.umami.track === "function") {
-        try {
-          var result = window.umami.track(eventName, props);
-
-          if (result && typeof result.then === "function") {
-            result.catch(function () {}).finally(function () {
-              window.clearTimeout(fallbackTimer);
-              startDownload();
-            });
-            return;
-          }
-        } catch (error) {
-          // Continue to the timed redirect path when tracking is unavailable.
-        }
-      }
-
-      window.clearTimeout(fallbackTimer);
-      window.setTimeout(startDownload, 150);
-    }
-
-    if (backLink) {
-      var referrerTarget = resolveReferrer();
-
-      if (referrerTarget) {
-        backLink.href = referrerTarget;
-      }
-
-      backLink.addEventListener("click", function (event) {
-        cancelled = true;
-
-        if (referrerTarget) {
-          event.preventDefault();
-          window.history.back();
-          window.setTimeout(function () {
-            window.location.href = referrerTarget;
-          }, 200);
-          return;
-        }
-
-        backLink.href = returnTarget;
-      });
-    }
-
-    if (document.readyState === "loading") {
-      document.addEventListener("DOMContentLoaded", trackAndRedirect, {
-        once: true
-      });
-    } else {
-      trackAndRedirect();
+        var referrer = new URL(document.referrer);
+        if (referrer.origin === window.location.origin) backLink.href = referrer.href;
+      } catch (error) {}
     }
   })();
 </script>
