@@ -115,70 +115,70 @@
       "Download macOS",
       "Download Windows x64",
       "Plug-in screenshots",
-      "Available now. The macOS installer includes AAX, AU and VST3; Windows is VST3 only."
+      "Release history"
     ],
     "ja": [
       "リリース",
       "macOS版をダウンロード",
       "Windows x64版をダウンロード",
       "プラグインのスクリーンショット",
-      "配布を開始しました。macOS版はAAX・AU・VST3を収録し、Windows版はVST3のみです。"
+      "リリース履歴"
     ],
     "de": [
       "Veröffentlichung",
       "macOS herunterladen",
       "Windows x64 herunterladen",
       "Plug-in-Screenshots",
-      "Jetzt verfügbar. Das macOS-Paket enthält AAX, AU und VST3; für Windows ist nur VST3 verfügbar."
+      "Versionsverlauf"
     ],
     "es": [
       "Lanzamiento",
       "Descargar para macOS",
       "Descargar para Windows x64",
       "Capturas del plugin",
-      "Ya disponible. El instalador de macOS incluye AAX, AU y VST3; en Windows solo se ofrece VST3."
+      "Historial de versiones"
     ],
     "fr": [
       "Publication",
       "Télécharger pour macOS",
       "Télécharger pour Windows x64",
       "Captures du plug-in",
-      "Disponible dès maintenant. Le programme d’installation macOS comprend AAX, AU et VST3 ; sous Windows, seul VST3 est disponible."
+      "Historique des versions"
     ],
     "ko": [
       "릴리스",
       "macOS 다운로드",
       "Windows x64 다운로드",
       "플러그인 스크린샷",
-      "지금 다운로드할 수 있습니다. macOS 설치 패키지에는 AAX, AU, VST3가 포함되며 Windows는 VST3만 지원합니다."
+      "릴리스 기록"
     ],
     "pt": [
       "Lançamento",
       "Baixar para macOS",
       "Baixar para Windows x64",
       "Capturas do plug-in",
-      "Já disponível. O instalador para macOS inclui AAX, AU e VST3; para Windows, apenas VST3."
+      "Histórico de versões"
     ],
     "ru": [
       "Выпуск",
       "Скачать для macOS",
       "Скачать для Windows x64",
       "Снимки экрана плагина",
-      "Уже доступно. Установщик macOS включает AAX, AU и VST3; для Windows доступен только VST3."
+      "История версий"
     ],
     "zh-Hans": [
       "发布",
       "下载 macOS 版",
       "下载 Windows x64 版",
       "插件截图",
-      "现已发布。macOS 安装包包含 AAX、AU 和 VST3；Windows 版仅提供 VST3。"
+      "版本历史"
     ],
     "zh-Hant": [
       "發布",
       "下載 macOS 版",
       "下載 Windows x64 版",
       "外掛程式截圖",
-      "現已發布。macOS 安裝套件包含 AAX、AU 和 VST3；Windows 版僅提供 VST3。"
+      "版本記錄"
     ]
   }
 }

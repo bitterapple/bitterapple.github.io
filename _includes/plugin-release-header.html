@@ -10,14 +10,14 @@
     <img class="appIconImg" src="{{ plugin_entry.icon | relative_url }}" alt="" width="64" height="64">
     <div>
       <h1 style="margin:0">{{ plugin_entry.title | escape }}</h1>
-      <p class="muted" id="release-notes" style="margin:6px 0 0"><strong>{{ plugin_labels[0] | escape }} {{ plugin_release.version | escape }}</strong> · <time datetime="2026-12-18">2026-12-18</time></p>
+      <p class="muted" style="margin:6px 0 0"><strong>{{ plugin_labels[0] | escape }} {{ plugin_release.version | escape }}</strong> · <time datetime="2026-12-18">2026-12-18</time></p>
     </div>
   </div>
   <p>{% include i18n-product-text.html entry=plugin_entry field='summary' %}</p>
-  <p class="muted">{{ plugin_labels[4] | escape }}</p>
   <div class="nav" style="display:flex;gap:10px;flex-wrap:wrap">
     <a class="btn" href="{{ plugin_release.mac_route | relative_url }}?lang={{ plugin_lang | url_encode }}" target="_blank" rel="noopener">{{ plugin_labels[1] | escape }} · PKG</a>
     <a class="btn" href="{{ plugin_release.win_route | relative_url }}?lang={{ plugin_lang | url_encode }}" target="_blank" rel="noopener">{{ plugin_labels[2] | escape }} · ZIP</a>
+    <a class="btn" href="#release-notes">{{ plugin_labels[4] | escape }}</a>
     <a class="btn" href="{{ plugin_home | relative_url }}">{{ plugin_ui.back | escape }}</a>
     <a class="btn" href="mailto:kjdevapphelp@gmail.com?subject={{ plugin_entry.title | append: ' Support' | url_encode }}">{{ plugin_ui.contactSupport | escape }}</a>
   </div>

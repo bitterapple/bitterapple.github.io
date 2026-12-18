@@ -68,7 +68,7 @@ support = JSON.parse((root / '_data/i18n_support.json').read)
 product_routes = support.fetch('products')
 release_path = root / '_data/plugin_releases.json'
 plugin_releases = release_path.file? ? JSON.parse(release_path.read).fetch('releases') : {}
-release_header = (root / '_includes/plugin-release-header.html').read
+release_header = (root / '_includes/plugin-release-entry.html').read
 errors << 'Product routes do not match product catalog' unless product_routes.keys.sort == products.map { |p| p.fetch('slug') }.sort
 product_routes.each do |slug, info|
   p = products.find { |item| item['slug'] == slug }
@@ -86,7 +86,7 @@ product_routes.each do |slug, info|
   if info['store'] && !original.include?(info['store'])
     errors << "App Store link changed: #{slug}"
   end
-  if info['release'] && !original.match?(/id=["']release-notes["']/) && !(shared && release_header.include?('id="release-notes"'))
+  if info['release'] && !original.match?(/id=["']release-notes["']/) && !(shared && original.include?(%({% include plugin-release-entry.html slug="#{slug}" %})) && release_header.include?('id="release-notes"'))
     errors << "missing original release anchor #{slug}"
   end
 end

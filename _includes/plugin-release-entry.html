@@ -1,0 +1,9 @@
+{% assign history_release = site.data.plugin_releases.releases[include.slug] %}
+{% assign history_product = site.data.products | where: 'slug', include.slug | first %}
+{% assign history_lang = page.lang | default: 'en' %}
+{% assign history_labels = site.data.plugin_releases.ui[history_lang] | default: site.data.plugin_releases.ui.en %}
+<h2 id="release-notes">{{ history_labels[4] | escape }}</h2>
+<div class="card" style="margin:0 0 14px">
+  <p class="muted" style="margin:0"><strong>v{{ history_release.version | escape }}</strong> · <time datetime="2026-12-18">2026-12-18</time></p>
+  <p class="muted" style="margin:6px 0 0">{% include i18n-product-text.html entry=history_product field='update' %}</p>
+</div>
