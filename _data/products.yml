@@ -61,7 +61,7 @@
   order: 30
   status_label: Live
   status_class: live
-  summary: Free dialogue cleanup plug-in for voice and post-production, with separate sibilance and residual processing for more consistent speech.
+  summary: Free dialogue cleanup plug-in with four-source processing, editable timeline and custom lanes, local speech recognition and Live Mode.
   icon: /support/dialoguedoctor/img/icon.jpg
   url: /support/dialoguedoctor/
   latest_order: -210
