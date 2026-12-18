@@ -5,93 +5,7 @@ description: "SourceField is a free 2D source placement plug-in for ASMR-like mo
 favicon: "/support/sourcefield/img/screenshot.png"
 ---
 
-<header class="header">
-  <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
-    <img
-      src="./img/screenshot.png"
-      alt="SourceField interface preview"
-      style="
-        width: 64px;
-        height: 64px;
-        border-radius: 14px;
-        object-fit: cover;
-        object-position: top center;
-        border: 1px solid rgba(255, 255, 255, 0.12);
-      "
-      loading="lazy"
-    />
-    <div>
-      <h1 style="margin: 0">SourceField</h1>
-      <p class="muted" style="margin: 6px 0 0; font-size: 13px">
-        <strong>Released</strong> — <strong>Version 1.5.0</strong>.
-      </p>
-      <p class="muted" style="margin: 6px 0 0; font-size: 12px; opacity: 0.85">
-        Free 2D ASMR-Style Source Placement Plug-in
-      </p>
-    </div>
-  </div>
-
-  <p style="margin-top: 14px">
-    <strong>SourceField</strong> is for playing with close, physical, ASMR-like
-    stereo placement. Put a mono, stereo, or 5.1ch source on a 2D field around
-    the listening point, rotate the source direction, keep the placement as a
-    blurred spatial source instead of a pin-point pan target, add distance-style
-    depth, add subtle motion drift, and use frequency-dependent direction
-    shaping to make rear-facing sounds lose direct high detail without simply
-    turning the whole source down.
-  </p>
-
-  <div class="nav">
-    <a class="btn" href="{{ '/' | relative_url }}">← All apps</a>
-    <a
-      class="btn"
-      href="mailto:kjdevapphelp@gmail.com?subject=SourceField%20Support"
-      >Contact support</a
-    >
-  </div>
-
-  <div
-    class="grid"
-    style="
-      grid-template-columns: 1fr;
-      align-items: start;
-      gap: 14px;
-      margin-top: 14px;
-    "
-  >
-    <div class="card" style="margin: 0">
-      <div class="muted" style="font-size: 13px">
-        <strong>macOS:</strong> AU / AAX / VST3
-        <span style="opacity: 0.6; padding: 0 6px">•</span>
-        <strong>Windows:</strong> VST3
-      </div>
-      <div style="margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap">
-        <a
-          class="btn"
-          href="{{ '/download/sourcefield/macos/' | relative_url }}"
-          target="_blank"
-          rel="noopener"
-          style="font-weight: 700"
-          >Download SourceField_1.5.0.pkg</a
-        >
-        <a
-          class="btn"
-          href="{{ '/download/sourcefield/windows-vst3/' | relative_url }}"
-          target="_blank"
-          rel="noopener"
-          style="font-weight: 700"
-          >Download SourceField-windows-vst3.zip</a
-        >
-      </div>
-      <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-        SourceField v1.5.0 adds 5.1ch support and updates the spatial model so
-        placement keeps a blurred source image with distance-style depth instead
-        of collapsing the sound into a point source. macOS AU/AAX/VST3 and
-        Windows VST3 builds are available.
-      </p>
-    </div>
-  </div>
-</header>
+{% include plugin-release-header.html slug="sourcefield" %}
 
 <section class="section">
   <h2>What it does</h2>
@@ -164,22 +78,7 @@ favicon: "/support/sourcefield/img/screenshot.png"
     </li>
   </ul>
 
-  <figure style="margin: 14px 0 0; max-width: 560px">
-    <img
-      src="./img/screenshot.png"
-      alt="SourceField interface screenshot"
-      style="
-        width: 100%;
-        border-radius: 14px;
-        border: 1px solid rgba(255, 255, 255, 0.12);
-      "
-      loading="lazy"
-    />
-    <figcaption class="muted" style="margin-top: 8px; font-size: 12px">
-      Screenshot: source position, source direction, and listener direction in
-      one 2D placement view.
-    </figcaption>
-  </figure>
+
 </section>
 
 <section class="section">
@@ -459,7 +358,7 @@ favicon: "/support/sourcefield/img/screenshot.png"
   </p>
 </section>
 
-<section class="section" id="release-notes">
+<section class="section" id="release-history">
   <h2>Release history</h2>
   <div class="card" style="margin: 0">
     <p class="muted" style="margin: 0; font-size: 13px">
@@ -523,8 +422,8 @@ favicon: "/support/sourcefield/img/screenshot.png"
       <strong>VST3</strong> support.
     </li>
     <li>Windows plug-in host with <strong>VST3</strong> support.</li>
-    <li>macOS installer: <code>SourceField_1.5.0.pkg</code></li>
-    <li>Windows package: <code>SourceField-windows-vst3.zip</code></li>
+    <li>macOS installer: <code>SourceField_1.6.0.pkg</code></li>
+    <li>Windows package: <code>SourceField-Windows-x64-VST3.zip</code></li>
   </ul>
 </section>
 
@@ -534,11 +433,11 @@ favicon: "/support/sourcefield/img/screenshot.png"
     <li>
       Download the package for your system:
       <a href="{{ '/download/sourcefield/macos/' | relative_url }}"
-        ><code>SourceField_1.5.0.pkg</code></a
+        ><code>SourceField_1.6.0.pkg</code></a
       >
       or
       <a href="{{ '/download/sourcefield/windows-vst3/' | relative_url }}"
-        ><code>SourceField-windows-vst3.zip</code></a
+        ><code>SourceField-Windows-x64-VST3.zip</code></a
       >.
     </li>
     <li>Run the macOS installer, or unzip the Windows package.</li>

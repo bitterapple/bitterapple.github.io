@@ -6,61 +6,7 @@ routing, Tone Shaper mode, and Inverse sidechain mode."
 favicon: "/support/bandmatrix/img/BandMatrix_icon.png"
 ---
 
-<header class="header">
-  <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
-    <img src="./img/BandMatrix_icon.png" alt="BandMatrix icon" style="
-        width: 64px;
-        height: 64px;
-        border-radius: 14px;
-        border: 1px solid rgba(255, 255, 255, 0.12);
-      " loading="lazy" />
-    <div>
-      <h1 style="margin: 0">BandMatrix</h1>
-      <p class="muted" style="margin: 6px 0 0; font-size: 13px">
-        <strong>Released</strong> — <strong>Version 3.2.0</strong>.
-      </p>
-      <p class="muted" style="margin: 6px 0 0; font-size: 12px; opacity: 0.85">
-        Free Variable-Band Sidechain Dynamics Plug-in
-      </p>
-    </div>
-  </div>
-
-  <p style="margin-top: 14px">
-    <strong>BandMatrix</strong> is a free variable-band sidechain dynamics
-    plug-in with compression, expansion, flexible matrix routing, Tone Shaper
-    mode, and Inverse sidechain mode. Each band can listen to the internal
-    signal, external sidechain input, or another band, so you can create
-    targeted ducking and inter-band control without compressing the whole mix.
-  </p>
-
-  <div class="nav">
-    <a class="btn" href="{{ '/' | relative_url }}">← All apps</a>
-    <a class="btn" href="mailto:kjdevapphelp@gmail.com?subject=BandMatrix%20Support">Contact support</a>
-  </div>
-
-  <div class="grid" style="
-      grid-template-columns: 1fr;
-      align-items: start;
-      gap: 14px;
-      margin-top: 14px;
-    ">
-    <div class="card" style="margin: 0">
-      <div class="muted" style="font-size: 13px">
-        <strong>macOS:</strong> AU / VST3 for macOS 11 or later
-        <span style="opacity: 0.6; padding: 0 6px">•</span>
-        <strong>Windows:</strong> VST3
-      </div>
-      <div style="margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap">
-        <a class="btn" href="{{ '/download/bandmatrix/macos/' | relative_url }}" style="font-weight: 700">Download
-          v3.2.0 (PKG)</a>
-        <a class="btn" href="{{ '/download/bandmatrix/windows-vst3/' | relative_url }}">Download Windows VST3 (ZIP)</a>
-      </div>
-      <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-        The latest release is <strong>v3.2.0</strong>, with a Tone mode bug fix.
-      </p>
-    </div>
-  </div>
-</header>
+{% include plugin-release-header.html slug="bandmatrix" %}
 
 <section class="section">
   <h2>What it does</h2>
@@ -94,25 +40,10 @@ favicon: "/support/bandmatrix/img/BandMatrix_icon.png"
     </li>
   </ul>
 
-  <figure style="margin: 14px 0 0">
-    <img src="./img/bandmatrix.png" alt="BandMatrix UI screenshot" style="
-        width: 100%;
-        border-radius: 14px;
-        border: 1px solid rgba(255, 255, 255, 0.12);
-      " loading="lazy" />
-    <figure style="margin: 14px 0 0">
-      <img src="./img/bandmatrix2.png" alt="BandMatrix UI screenshot" style="
-        width: 100%;
-        border-radius: 14px;
-        border: 1px solid rgba(255, 255, 255, 0.12);
-      " loading="lazy" />
-      <figcaption class="muted" style="margin-top: 8px; font-size: 12px">
-        Screenshot: band routing, key selection, and per-band gain reduction.
-      </figcaption>
-    </figure>
+
 </section>
 
-<section class="section" id="release-notes">
+<section class="section" id="release-history">
   <h2>Release history</h2>
   <div class="card" style="margin: 0">
     <p class="muted" style="margin: 0; font-size: 13px">
@@ -189,7 +120,7 @@ favicon: "/support/bandmatrix/img/BandMatrix_icon.png"
     <li>
       A plug-in host that supports <strong>AU</strong> or <strong>VST3</strong>.
     </li>
-    <li>Installer: <code>BandMatrix_3.2.0.pkg</code></li>
+    <li>Installer: <code>BandMatrix_3.3.0.pkg</code></li>
   </ul>
   <p class="muted" style="margin: 10px 0 0; font-size: 12px">
     Note: The installer includes <strong>AU / VST3</strong> builds that target
@@ -201,7 +132,7 @@ favicon: "/support/bandmatrix/img/BandMatrix_icon.png"
   <h2>Install</h2>
   <ol class="muted" style="margin: 0; padding-left: 18px; font-size: 13px">
     <li>
-      Download the latest <code>BandMatrix_3.2.0.pkg</code> from this page.
+      Download the latest <code>BandMatrix_3.3.0.pkg</code> from this page.
     </li>
     <li>
       Run the installer (it installs AU / VST3 to the standard macOS plug-in

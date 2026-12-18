@@ -4,104 +4,7 @@ title: "Distance"
 description: "Distance is a free psychoacoustic distance plug-in for pushing close sounds farther back without obvious reverb. AAX / AU / VST3 for macOS, VST3 for Windows."
 favicon: "/support/distance/img/Distance_icon.png"
 ---
-      <header class="header">
-        <div
-          style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap"
-        >
-          <img
-            src="./img/Distance_icon.png"
-            alt="Distance icon"
-            style="
-              width: 64px;
-              height: 64px;
-              border-radius: 14px;
-              border: 1px solid rgba(255, 255, 255, 0.12);
-            "
-            loading="lazy"
-          />
-          <div>
-            <h1 style="margin: 0">Distance</h1>
-            <p class="muted" style="margin: 6px 0 0; font-size: 13px">
-              <strong>Version 1.0.1</strong> — <strong>Out now</strong>.
-            </p>
-            <p
-              class="muted"
-              style="margin: 6px 0 0; font-size: 12px; opacity: 0.85"
-            >
-              Free Psychoacoustic Distance Plug-in
-            </p>
-          </div>
-        </div>
-
-        <p style="margin-top: 14px">
-          <strong>Distance</strong> is a free psychoacoustic distance plug-in
-          for pushing close sounds farther back without obvious reverb. It is
-          designed for the moments where a source needs to feel a few meters
-          farther away, but adding reverb or dulling it with EQ makes the mix
-          sound artificial.
-        </p>
-
-        <div class="nav">
-          <a class="btn" href="{{ '/' | relative_url }}">← All apps</a>
-          <a
-            class="btn"
-            href="{{ '/download/distance/macos/' | relative_url }}"
-            >Download v1.0.1</a
-          >
-          <a
-            class="btn"
-            href="mailto:kjdevapphelp@gmail.com?subject=Distance%20Support"
-            >Contact support</a
-          >
-        </div>
-
-        <div
-          class="grid"
-          style="
-            grid-template-columns: 1fr;
-            align-items: start;
-            gap: 14px;
-            margin-top: 14px;
-          "
-        >
-          <div class="card" style="margin: 0">
-            <div class="muted" style="font-size: 13px">
-              <strong>macOS:</strong> AAX / AU / VST3 for macOS 11 or later
-              <span style="opacity: 0.6; padding: 0 6px">•</span>
-              <strong>Windows:</strong> VST3
-            </div>
-            <div
-              style="
-                margin-top: 10px;
-                display: flex;
-                gap: 10px;
-                flex-wrap: wrap;
-              "
-            >
-              <a
-                class="btn"
-                href="{{ '/download/distance/macos/' | relative_url }}"
-                style="font-weight: 700"
-              >
-                Download Distance_1.0.1.pkg
-              </a>
-              <a
-                class="btn"
-                href="{{ '/download/distance/windows-vst3/' | relative_url }}"
-                >Download Windows VST3 (ZIP)</a
-              >
-            </div>
-            <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-              Latest downloads are available for macOS 11 or later and Windows
-              VST3. The Windows build matches version
-              <strong>1.0.1</strong>, and I have received reports that it works
-              well. Windows AAX support is planned for a future release. This
-              update may resolve an issue where the plug-in could fail to load
-              in some environments, but this has not been fully confirmed yet.
-            </p>
-          </div>
-        </div>
-      </header>
+      {% include plugin-release-header.html slug="distance" %}
 
       <section class="section">
         <h2>What it does</h2>
@@ -132,24 +35,10 @@ favicon: "/support/distance/img/Distance_icon.png"
           </li>
         </ul>
 
-        <figure style="margin: 14px 0 0">
-          <img
-            src="./img/distance.png"
-            alt="Distance UI screenshot"
-            style="
-              width: 100%;
-              border-radius: 14px;
-              border: 1px solid rgba(255, 255, 255, 0.12);
-            "
-            loading="lazy"
-          />
-          <figcaption class="muted" style="margin-top: 8px; font-size: 12px">
-            Screenshot: shaping the apparent depth and distance of a source.
-          </figcaption>
-        </figure>
+
       </section>
 
-      <section class="section" id="release-notes">
+      <section class="section" id="release-history">
         <h2>Release history</h2>
         <div class="card" style="margin: 0">
           <p class="muted" style="margin: 0; font-size: 13px">
@@ -204,7 +93,7 @@ favicon: "/support/distance/img/Distance_icon.png"
             A plug-in host that supports <strong>AAX</strong> (Pro Tools),
             <strong>AU</strong>, or <strong>VST3</strong>.
           </li>
-          <li>Installer: <code>Distance_1.0.1.pkg</code></li>
+          <li>Installer: <code>Distance_1.1.0.pkg</code></li>
         </ul>
         <p class="muted" style="margin: 10px 0 0; font-size: 12px">
           Note: This installer includes <strong>AAX / AU / VST3</strong> builds
@@ -222,7 +111,7 @@ favicon: "/support/distance/img/Distance_icon.png"
             Download
             <a
               href="{{ '/download/distance/macos/' | relative_url }}"
-              ><code>Distance_1.0.1.pkg</code></a
+              ><code>Distance_1.1.0.pkg</code></a
             >.
           </li>
           <li>

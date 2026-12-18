@@ -503,7 +503,7 @@
         },
         {
           "url": "/download/dsptrace/windows-vst3/",
-          "label": "Windows VST3"
+          "label": "Windows x64 VST3"
         }
       ],
       "store": null,
@@ -518,11 +518,7 @@
         },
         {
           "url": "/download/panblur/windows-vst3/",
-          "label": "Windows VST3"
-        },
-        {
-          "url": "/download/panblur/windows-aax/",
-          "label": "Windows AAX"
+          "label": "Windows x64 VST3"
         }
       ],
       "store": null,
@@ -537,7 +533,7 @@
         },
         {
           "url": "/download/propagation/windows-vst3/",
-          "label": "Windows VST3"
+          "label": "Windows x64 VST3"
         }
       ],
       "store": null,
@@ -558,7 +554,7 @@
         },
         {
           "url": "/download/weavegate/windows-vst3/",
-          "label": "Windows VST3"
+          "label": "Windows x64 VST3"
         }
       ],
       "store": null,
@@ -584,7 +580,7 @@
         },
         {
           "url": "/download/bandmatrix/windows-vst3/",
-          "label": "Windows VST3"
+          "label": "Windows x64 VST3"
         }
       ],
       "store": null,
@@ -604,7 +600,16 @@
     },
     "dialoguedoctor": {
       "path": "/support/dialoguedoctor/",
-      "downloads": [],
+      "downloads": [
+        {
+          "url": "/download/dialoguedoctor/macos/",
+          "label": "macOS"
+        },
+        {
+          "url": "/download/dialoguedoctor/windows-vst3/",
+          "label": "Windows x64 VST3"
+        }
+      ],
       "store": null,
       "release": true
     },
@@ -617,7 +622,7 @@
         },
         {
           "url": "/download/distance/windows-vst3/",
-          "label": "Windows VST3"
+          "label": "Windows x64 VST3"
         }
       ],
       "store": null,
@@ -638,7 +643,7 @@
         },
         {
           "url": "/download/levelrangeeq/windows-vst3/",
-          "label": "Windows VST3"
+          "label": "Windows x64 VST3"
         }
       ],
       "store": null,
@@ -664,7 +669,7 @@
         },
         {
           "url": "/download/phaseslice/windows-vst3/",
-          "label": "Windows VST3"
+          "label": "Windows x64 VST3"
         }
       ],
       "store": null,
@@ -691,7 +696,7 @@
         },
         {
           "url": "/download/sourcefield/windows-vst3/",
-          "label": "Windows VST3"
+          "label": "Windows x64 VST3"
         }
       ],
       "store": null,
@@ -706,7 +711,7 @@
         },
         {
           "url": "/download/spectralleveler/windows-vst3/",
-          "label": "Windows VST3"
+          "label": "Windows x64 VST3"
         }
       ],
       "store": null,
@@ -727,7 +732,7 @@
         },
         {
           "url": "/download/texturematch/windows-vst3/",
-          "label": "Windows VST3"
+          "label": "Windows x64 VST3"
         }
       ],
       "store": null,

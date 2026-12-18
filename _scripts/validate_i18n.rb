@@ -66,6 +66,9 @@ langs.each do |language|
 end
 support = JSON.parse((root / '_data/i18n_support.json').read)
 product_routes = support.fetch('products')
+release_path = root / '_data/plugin_releases.json'
+plugin_releases = release_path.file? ? JSON.parse(release_path.read).fetch('releases') : {}
+release_header = (root / '_includes/plugin-release-header.html').read
 errors << 'Product routes do not match product catalog' unless product_routes.keys.sort == products.map { |p| p.fetch('slug') }.sort
 product_routes.each do |slug, info|
   p = products.find { |item| item['slug'] == slug }
@@ -73,15 +76,17 @@ product_routes.each do |slug, info|
   source = root / (info.fetch('path').sub(%r{^/}, '') + 'index.html')
   next unless source.file?
   original = source.read
+  shared = original.include?(%({% include plugin-release-header.html slug="#{slug}" %}))
+  release_routes = shared ? plugin_releases.fetch(slug).values_at('mac_route', 'win_route') : []
   info.fetch('downloads').each do |download|
     url = download.fetch('url')
-    errors << "download no longer linked by original product page: #{slug} #{url}" unless original.include?(url)
+    errors << "download no longer linked by original product page: #{slug} #{url}" unless original.include?(url) || release_routes.include?(url)
     errors << "missing download route #{url}" unless (root / (url.sub(%r{^/}, '') + 'index.html')).file?
   end
   if info['store'] && !original.include?(info['store'])
     errors << "App Store link changed: #{slug}"
   end
-  if info['release'] && !original.match?(/id=["']release-notes["']/)
+  if info['release'] && !original.match?(/id=["']release-notes["']/) && !(shared && release_header.include?('id="release-notes"'))
     errors << "missing original release anchor #{slug}"
   end
 end
@@ -136,7 +141,7 @@ langs.each do |language|
           errors << "missing full release anchor #{out}" unless html.include?('id="release-notes"')
         end
         product_routes.fetch(slug).fetch('downloads').each do |download|
-          errors << "missing full download link #{out} #{download['url']}" unless html.include?(%(href="#{download['url']}"))
+          errors << "missing full download link #{out} #{download['url']}" unless html.match?(/href="#{Regexp.escape(download['url'])}(?:[?"][^\n]*)/)
         end
         next
       end
@@ -144,7 +149,7 @@ langs.each do |language|
       errors << "missing localized product #{code} #{slug}" unless CGI.unescapeHTML(html).include?(data.fetch('locales').fetch(code).fetch('products').fetch(slug))
       errors << "missing original documentation link #{out}" unless html.include?(%(href="#{suffix}"))
       product_routes.fetch(slug).fetch('downloads').each do |download|
-        errors << "missing download link #{out} #{download['url']}" unless html.include?(%(href="#{download['url']}"))
+        errors << "missing download link #{out} #{download['url']}" unless html.match?(/href="#{Regexp.escape(download['url'])}(?:[?"][^\n]*)/)
       end
       if p['latest_summary']
         errors << "missing localized release notes #{out}" unless html.include?('id="release-notes"') && CGI.unescapeHTML(html).include?(data.fetch('locales').fetch(code).fetch('updates').fetch(slug))

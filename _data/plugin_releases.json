@@ -1,0 +1,187 @@
+{
+  "releases": {
+    "bandmatrix": {
+      "name": "BandMatrix",
+      "version": "3.3.0",
+      "images": [
+        "/support/bandmatrix/img/showcase-20261217.png"
+      ],
+      "mac_route": "/download/bandmatrix/macos/",
+      "win_route": "/download/bandmatrix/windows-vst3/"
+    },
+    "dsptrace": {
+      "name": "DSPTrace",
+      "version": "1.2.0",
+      "images": [
+        "/support/DSPTrace/img/showcase-20261217.png",
+        "/support/DSPTrace/img/measured-20261217.png"
+      ],
+      "mac_route": "/download/dsptrace/macos/",
+      "win_route": "/download/dsptrace/windows-vst3/"
+    },
+    "dialoguedoctor": {
+      "name": "DialogueDoctor",
+      "version": "2.0.0",
+      "images": [
+        "/support/dialoguedoctor/img/showcase-20261217.png",
+        "/support/dialoguedoctor/img/trace-20261217.png"
+      ],
+      "mac_route": "/download/dialoguedoctor/macos/",
+      "win_route": "/download/dialoguedoctor/windows-vst3/"
+    },
+    "distance": {
+      "name": "Distance",
+      "version": "1.1.0",
+      "images": [
+        "/support/distance/img/showcase-20261217.png"
+      ],
+      "mac_route": "/download/distance/macos/",
+      "win_route": "/download/distance/windows-vst3/"
+    },
+    "levelrangeeq": {
+      "name": "LevelRangeEQ",
+      "version": "2.5.0",
+      "images": [
+        "/support/levelrangeeq/img/showcase-20261217.png"
+      ],
+      "mac_route": "/download/levelrangeeq/macos/",
+      "win_route": "/download/levelrangeeq/windows-vst3/"
+    },
+    "panblur": {
+      "name": "PanBlur",
+      "version": "1.9.0",
+      "images": [
+        "/support/PanBlur/img/showcase-20261217.png"
+      ],
+      "mac_route": "/download/panblur/macos/",
+      "win_route": "/download/panblur/windows-vst3/"
+    },
+    "phaseslice": {
+      "name": "PhaseSlice",
+      "version": "1.3.0",
+      "images": [
+        "/support/phaseslice/img/showcase-20261217.png"
+      ],
+      "mac_route": "/download/phaseslice/macos/",
+      "win_route": "/download/phaseslice/windows-vst3/"
+    },
+    "propagation": {
+      "name": "Propagation",
+      "version": "1.6.0",
+      "images": [
+        "/support/Propagation/img/showcase-20261217.png"
+      ],
+      "mac_route": "/download/propagation/macos/",
+      "win_route": "/download/propagation/windows-vst3/"
+    },
+    "sourcefield": {
+      "name": "SourceField",
+      "version": "1.6.0",
+      "images": [
+        "/support/sourcefield/img/showcase-20261217.png"
+      ],
+      "mac_route": "/download/sourcefield/macos/",
+      "win_route": "/download/sourcefield/windows-vst3/"
+    },
+    "spectralleveler": {
+      "name": "SpectralLeveler",
+      "version": "1.5.0",
+      "images": [
+        "/support/spectralleveler/img/showcase-20261217.png"
+      ],
+      "mac_route": "/download/spectralleveler/macos/",
+      "win_route": "/download/spectralleveler/windows-vst3/"
+    },
+    "texturematch": {
+      "name": "TextureMatch",
+      "version": "1.3.0",
+      "images": [
+        "/support/texturematch/img/showcase-20261217.png",
+        "/support/texturematch/img/learned-20261217.png"
+      ],
+      "mac_route": "/download/texturematch/macos/",
+      "win_route": "/download/texturematch/windows-vst3/"
+    },
+    "weavegate": {
+      "name": "WeaveGate",
+      "version": "1.5.0",
+      "images": [
+        "/support/WeaveGate/img/showcase-20261217.png"
+      ],
+      "mac_route": "/download/weavegate/macos/",
+      "win_route": "/download/weavegate/windows-vst3/"
+    }
+  },
+  "ui": {
+    "en": [
+      "Release",
+      "Download macOS",
+      "Download Windows x64",
+      "Plug-in screenshots",
+      "Available now. The macOS installer includes AAX, AU and VST3; Windows is VST3 only."
+    ],
+    "ja": [
+      "リリース",
+      "macOS版をダウンロード",
+      "Windows x64版をダウンロード",
+      "プラグインのスクリーンショット",
+      "配布を開始しました。macOS版はAAX・AU・VST3を収録し、Windows版はVST3のみです。"
+    ],
+    "de": [
+      "Veröffentlichung",
+      "macOS herunterladen",
+      "Windows x64 herunterladen",
+      "Plug-in-Screenshots",
+      "Jetzt verfügbar. Das macOS-Paket enthält AAX, AU und VST3; für Windows ist nur VST3 verfügbar."
+    ],
+    "es": [
+      "Lanzamiento",
+      "Descargar para macOS",
+      "Descargar para Windows x64",
+      "Capturas del plugin",
+      "Ya disponible. El instalador de macOS incluye AAX, AU y VST3; en Windows solo se ofrece VST3."
+    ],
+    "fr": [
+      "Publication",
+      "Télécharger pour macOS",
+      "Télécharger pour Windows x64",
+      "Captures du plug-in",
+      "Disponible dès maintenant. Le programme d’installation macOS comprend AAX, AU et VST3 ; sous Windows, seul VST3 est disponible."
+    ],
+    "ko": [
+      "릴리스",
+      "macOS 다운로드",
+      "Windows x64 다운로드",
+      "플러그인 스크린샷",
+      "지금 다운로드할 수 있습니다. macOS 설치 패키지에는 AAX, AU, VST3가 포함되며 Windows는 VST3만 지원합니다."
+    ],
+    "pt": [
+      "Lançamento",
+      "Baixar para macOS",
+      "Baixar para Windows x64",
+      "Capturas do plug-in",
+      "Já disponível. O instalador para macOS inclui AAX, AU e VST3; para Windows, apenas VST3."
+    ],
+    "ru": [
+      "Выпуск",
+      "Скачать для macOS",
+      "Скачать для Windows x64",
+      "Снимки экрана плагина",
+      "Уже доступно. Установщик macOS включает AAX, AU и VST3; для Windows доступен только VST3."
+    ],
+    "zh-Hans": [
+      "发布",
+      "下载 macOS 版",
+      "下载 Windows x64 版",
+      "插件截图",
+      "现已发布。macOS 安装包包含 AAX、AU 和 VST3；Windows 版仅提供 VST3。"
+    ],
+    "zh-Hant": [
+      "發布",
+      "下載 macOS 版",
+      "下載 Windows x64 版",
+      "外掛程式截圖",
+      "現已發布。macOS 安裝套件包含 AAX、AU 和 VST3；Windows 版僅提供 VST3。"
+    ]
+  }
+}

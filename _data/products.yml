@@ -8,9 +8,9 @@
   collection: spatial
   icon: /support/Propagation/img/icon.png
   url: /support/Propagation/
-  latest_order: -25
-  latest_date: "2026-06-21"
-  latest_summary: Updated to v1.5.0. Adds small refinements to the IR-inspired reverb workflow and current public downloads.
+  latest_order: -210
+  latest_date: "2026-12-18"
+  latest_summary: "Version 1.6.0. Available now. The macOS installer includes AAX, AU and VST3; Windows is VST3 only."
 
 - slug: sourcefield
   title: SourceField
@@ -22,9 +22,9 @@
   collection: spatial
   icon: /support/sourcefield/img/screenshot.png
   url: /support/sourcefield/
-  latest_order: -5
-  latest_date: "2026-06-06"
-  latest_summary: Updated to v1.5.0. Adds 5.1ch support and keeps placement as a blurred spatial source with distance-style depth instead of collapsing it into a point source.
+  latest_order: -210
+  latest_date: "2026-12-18"
+  latest_summary: "Version 1.6.0. Available now. The macOS installer includes AAX, AU and VST3; Windows is VST3 only."
 
 - slug: bandmatrix
   title: BandMatrix
@@ -36,9 +36,9 @@
   summary: Free variable-band sidechain dynamics plug-in with compression, expansion, flexible matrix routing, and Inverse sidechain mode.
   icon: /support/bandmatrix/img/BandMatrix_icon.png
   url: /support/bandmatrix/
-  latest_order: -31
-  latest_date: "2026-06-23"
-  latest_summary: Updated to v3.2.0. Adds variable band count support and more flexible matrix routing for sidechain dynamics workflows.
+  latest_order: -210
+  latest_date: "2026-12-18"
+  latest_summary: "Version 3.3.0. Available now. The macOS installer includes AAX, AU and VST3; Windows is VST3 only."
 
 - slug: panblur
   title: PanBlur
@@ -50,23 +50,23 @@
   collection: spatial
   icon: /support/PanBlur/img/icon.png
   url: /support/PanBlur/
-  latest_order: -35
-  latest_date: "2026-08-20"
-  latest_summary: Updated to v1.8.0. Includes bug fixes and stability refinements for the spatial-enhancer workflow.
+  latest_order: -210
+  latest_date: "2026-12-18"
+  latest_summary: "Version 1.9.0. Available now. The macOS installer includes AAX, AU and VST3; Windows is VST3 only."
 
 - slug: dialoguedoctor
   title: Dialogue Doctor
   type: plugin
   collection: restoration
   order: 30
-  status_label: In development
-  status_class: progress
+  status_label: Live
+  status_class: live
   summary: Free dialogue cleanup plug-in for voice and post-production, with separate sibilance and residual processing for more consistent speech.
   icon: /support/dialoguedoctor/img/icon.jpg
   url: /support/dialoguedoctor/
-  latest_order: -101
-  latest_date: "2026-12-03"
-  latest_summary: Dialogue Doctor is being rebuilt, with a new release planned by the end of 2026. Thank you for your interest and patience!
+  latest_order: -210
+  latest_date: "2026-12-18"
+  latest_summary: "Version 2.0.0. Available now. The macOS installer includes AAX, AU and VST3; Windows is VST3 only."
 
 - slug: texturematch
   title: TextureMatch
@@ -78,9 +78,9 @@
   summary: Reference-based character matching plug-in that matches more than a static EQ curve.
   icon: /support/texturematch/img/texturematch.png
   url: /support/texturematch/
-  latest_order: -45
-  latest_date: "2026-10-29"
-  latest_summary: TextureMatch 1.2.0 fixes a sidechain bug.
+  latest_order: -210
+  latest_date: "2026-12-18"
+  latest_summary: "Version 1.3.0. Available now. The macOS installer includes AAX, AU and VST3; Windows is VST3 only."
 
 - slug: levelrangeeq
   title: Level Range EQ
@@ -92,9 +92,9 @@
   summary: Free level-dependent EQ plug-in with separate curves for quiet, mid-level, and loud parts, plus Tone Shaper and Dynamic EQ workflows.
   icon: /support/img/levelrangeeq_icon.png
   url: /support/levelrangeeq/
-  latest_order: -38
-  latest_date: "2026-08-21"
-  latest_summary: Updated to v2.4.0. Includes minor bug fixes while retaining the Tone Shaper and Dynamic EQ workflows.
+  latest_order: -210
+  latest_date: "2026-12-18"
+  latest_summary: "Version 2.5.0. Available now. The macOS installer includes AAX, AU and VST3; Windows is VST3 only."
 
 - slug: phaseslice
   title: PhaseSlice
@@ -106,9 +106,9 @@
   summary: Free multi-band phase and timing shaper for tightening drums, transients, and frequency-specific timing problems.
   icon: /support/phaseslice/img/icon.png
   url: /support/phaseslice/
-  latest_order: 11
-  latest_date: "2026-03-11"
-  latest_summary: Updated to v1.2.1. This release may resolve a loading issue in some environments, but that is not fully confirmed yet.
+  latest_order: -210
+  latest_date: "2026-12-18"
+  latest_summary: "Version 1.3.0. Available now. The macOS installer includes AAX, AU and VST3; Windows is VST3 only."
 
 - slug: distance
   title: Distance
@@ -120,23 +120,23 @@
   collection: spatial
   icon: /support/distance/img/Distance_icon.png
   url: /support/distance/
-  latest_order: 20
-  latest_date: "2026-03-11"
-  latest_summary: "Updated to v1.0.1. This release may resolve a loading issue in some environments, but that is not fully confirmed yet."
+  latest_order: -210
+  latest_date: "2026-12-18"
+  latest_summary: "Version 1.1.0. Available now. The macOS installer includes AAX, AU and VST3; Windows is VST3 only."
 
 - slug: dsptrace
   title: DSPTrace
   type: plugin
   collection: analysis
   order: 90
-  status_label: Beta
-  status_class: progress
+  status_label: Live
+  status_class: live
   summary: Beta plug-in analyzer for loading AU/VST processors, sweeping parameters, and turning compressor, EQ, saturation, timing, and automation behavior into repeatable trace graphs.
   icon: /support/DSPTrace/img/DSPTrace.png
   url: /support/DSPTrace/
-  latest_order: -26
-  latest_date: "2026-06-21"
-  latest_summary: Updated to v1.1.0. Includes bug fixes for the beta plug-in analyzer workflow.
+  latest_order: -210
+  latest_date: "2026-12-18"
+  latest_summary: "Version 1.2.0. Available now. The macOS installer includes AAX, AU and VST3; Windows is VST3 only."
 
 - slug: weavegate
   title: WeaveGate
@@ -148,9 +148,9 @@
   summary: Multiband gate and spectral expander for shaping how frequency regions open, close, influence each other, and transition over time.
   icon: /support/WeaveGate/img/icon.svg
   url: /support/WeaveGate/
-  latest_order: -39
-  latest_date: "2026-08-24"
-  latest_summary: Updated to v1.4.0. Open and Close now use direction-aware hysteresis, with clearer live state feedback and matching behavior across crossover and spectral processing.
+  latest_order: -210
+  latest_date: "2026-12-18"
+  latest_summary: "Version 1.5.0. Available now. The macOS installer includes AAX, AU and VST3; Windows is VST3 only."
 
 - slug: spectralleveler
   title: Spectral Leveler
@@ -162,9 +162,9 @@
   summary: Real-time spectral dynamics plug-in for smoothing harshness and uneven resonances with frequency, level, sidechain, and inter-band reduction control.
   icon: /support/spectralleveler/img/spectralleveler_icon.png
   url: /support/spectralleveler/
-  latest_order: -37
-  latest_date: "2026-08-21"
-  latest_summary: Updated to v1.4.0. Includes minor bug fixes for spectral leveling and harshness control.
+  latest_order: -210
+  latest_date: "2026-12-18"
+  latest_summary: "Version 1.5.0. Available now. The macOS installer includes AAX, AU and VST3; Windows is VST3 only."
 
 - slug: studiomate
   title: Studio Mate

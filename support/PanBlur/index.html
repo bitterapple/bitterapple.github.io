@@ -5,98 +5,7 @@ description: "PanBlur is a free spatial enhancer for mono, LCR, and 5.1 sources 
 favicon: "/support/PanBlur/img/icon.png"
 ---
 
-<header class="header">
-  <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
-    <img
-      src="./img/icon.png"
-      alt="PanBlur icon"
-      style="
-        width: 64px;
-        height: 64px;
-        border-radius: 14px;
-        object-fit: cover;
-        border: 1px solid rgba(255, 255, 255, 0.12);
-      "
-      loading="lazy"
-    />
-    <div>
-      <h1 style="margin: 0">PanBlur</h1>
-      <p class="muted" style="margin: 6px 0 0; font-size: 13px">
-        <strong>Public download v1.8.0</strong> — bug fixes and stability
-        refinements.
-      </p>
-      <p class="muted" style="margin: 6px 0 0; font-size: 12px; opacity: 0.85">
-        Free Mono / LCR / 5.1 Spatial Enhancer
-      </p>
-    </div>
-  </div>
-
-  <p style="margin-top: 14px">
-    <strong>PanBlur</strong> turns mono, LCR, and 5.1 sources into intimate,
-    ASMR-like stereo images while keeping the source position stable. It softens
-    hard point-source panning and adds a clearer Air texture to the generated
-    halo, without moving the dry source position.
-  </p>
-
-  <div class="nav">
-    <a class="btn" href="{{ '/' | relative_url }}">← All apps</a>
-    <a
-      class="btn"
-      href="mailto:kjdevapphelp@gmail.com?subject=PanBlur%20Support"
-      >Contact support</a
-    >
-    <a class="btn" href="{{ '/support/sourcefield/' | relative_url }}"
-      >Try SourceField →</a
-    >
-  </div>
-
-  <div
-    class="grid"
-    style="
-      grid-template-columns: 1fr;
-      align-items: start;
-      gap: 14px;
-      margin-top: 14px;
-    "
-  >
-    <div class="card" style="margin: 0">
-      <div class="muted" style="font-size: 13px">
-        <strong>macOS:</strong> AAX / AU / VST3 for macOS 11 or later
-        <span style="opacity: 0.6; padding: 0 6px">•</span>
-        <strong>Windows:</strong> VST3 / AAX
-      </div>
-      <div style="margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap">
-        <a
-          class="btn"
-          href="{{ '/download/panblur/macos/' | relative_url }}"
-          target="_blank"
-          rel="noopener"
-          style="font-weight: 700"
-          >Download v1.8.0 (PKG)</a
-        >
-        <a
-          class="btn"
-          href="{{ '/download/panblur/windows-vst3/' | relative_url }}"
-          target="_blank"
-          rel="noopener"
-          >Download Windows VST3 (ZIP)</a
-        >
-        <a
-          class="btn"
-          href="{{ '/download/panblur/windows-aax/' | relative_url }}"
-          target="_blank"
-          rel="noopener"
-          >Download Windows AAX (current package, ZIP)</a
-        >
-      </div>
-      <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-        The current public macOS installer and Windows VST3 package are
-        <strong>v1.8.0</strong>. The Windows AAX package remains available
-        separately and has not been version-verified here.
-      </p>
-    </div>
-  </div>
-</header>
+{% include plugin-release-header.html slug="panblur" %}
 
 <section class="section">
   <h2>What it does</h2>
@@ -128,21 +37,7 @@ favicon: "/support/PanBlur/img/icon.png"
     </li>
   </ul>
 
-  <figure style="margin: 14px 0 0">
-    <img
-      src="./img/PanBlur.png"
-      alt="PanBlur interface screenshot"
-      style="
-        width: 100%;
-        border-radius: 14px;
-        border: 1px solid rgba(255, 255, 255, 0.12);
-      "
-      loading="lazy"
-    />
-    <figcaption class="muted" style="margin-top: 8px; font-size: 12px">
-      Screenshot: PanBlur interface.
-    </figcaption>
-  </figure>
+
 </section>
 
 <section class="section">
@@ -397,7 +292,7 @@ favicon: "/support/PanBlur/img/icon.png"
   </div>
 </section>
 
-<section class="section" id="release-notes">
+<section class="section" id="release-history">
   <h2>Release history</h2>
   <div class="card" style="margin: 0">
     <p class="muted" style="margin: 0; font-size: 13px">
@@ -444,12 +339,9 @@ favicon: "/support/PanBlur/img/icon.png"
       A plug-in host that supports <strong>AAX</strong> or
       <strong>AU</strong> or <strong>VST3</strong>.
     </li>
-    <li>Current public installer: <code>PanBlur_1.8.0.pkg</code></li>
-    <li>Windows package: <code>PanBlur-windows-vst3.zip</code></li>
-    <li>
-      Windows AAX package (version not yet refreshed):
-      <code>PanBlur-windows-aax-signed.zip</code>
-    </li>
+    <li>Current public installer: <code>PanBlur_1.9.0.pkg</code></li>
+    <li>Windows package: <code>PanBlur-Windows-x64-VST3.zip</code></li>
+
   </ul>
 </section>
 

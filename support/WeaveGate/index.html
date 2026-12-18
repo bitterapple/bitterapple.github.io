@@ -5,104 +5,7 @@ description: "WeaveGate is a multiband gate and spectral expander plug-in with p
 favicon: "/support/WeaveGate/img/icon.svg"
 ---
 
-<header class="header">
-  <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
-    <img
-      src="./img/icon.svg"
-      alt="WeaveGate icon"
-      style="
-        width: 64px;
-        height: 64px;
-        border-radius: 14px;
-        border: 1px solid rgba(255, 255, 255, 0.12);
-      "
-      loading="lazy"
-    />
-    <div>
-      <h1 style="margin: 0">WeaveGate</h1>
-      <p class="muted" style="margin: 6px 0 0; font-size: 13px">
-        <strong>Version 1.4.0</strong> — <strong>Out now</strong>.
-      </p>
-      <p class="muted" style="margin: 6px 0 0; font-size: 12px; opacity: 0.85">
-        Multiband Gate / Spectral Expander
-      </p>
-    </div>
-  </div>
-  <p style="margin-top: 14px">
-    <strong>WeaveGate</strong> is a multiband gate and spectral
-    expander. Instead of using one detector and one gain stage for the whole
-    signal, it splits the signal into frequency regions, evaluates each region
-    with its own detector, and maps the detector result to gain reduction
-    through editable curves and inter-band dependency rules.
-  </p>
-  <p style="margin-top: 12px">
-    The plug-in can run as a conventional crossover-based multiband processor,
-    or as an FFT spectral engine where frequency bins are assigned to bands and
-    processed directly. The goal is not only to make a signal quieter below a
-    threshold, but to define how frequency regions open, close, influence each
-    other, and transition over time.
-  </p>
-  <p style="margin-top: 12px">
-    Use it to clean up, reshape, or rhythmically organize complex material where
-    different frequency regions should open and close in different ways.
-  </p>
-  <div class="nav">
-    <a class="btn" href="{{ '/' | relative_url }}">← All apps</a>
-    <a class="btn" href="mailto:kjdevapphelp@gmail.com?subject=WeaveGate%20Support"
-      >Contact</a
-    >
-    <a
-      class="btn"
-      href="https://x.com/kojima_appdev"
-      target="_blank"
-      rel="noopener noreferrer"
-      >Follow for updates</a
-    >
-  </div>
-  <div
-    class="grid"
-    style="
-      grid-template-columns: 1fr;
-      align-items: start;
-      gap: 14px;
-      margin-top: 14px;
-    "
-  >
-    <div class="card" style="margin: 0">
-      <div class="muted" style="font-size: 13px">
-        <strong>Status:</strong> Released
-        <span style="opacity: 0.6; padding: 0 6px">•</span>
-        <strong>Version:</strong> 1.4.0
-      </div>
-      <div class="muted" style="font-size: 13px; margin-top: 10px">
-        <strong>macOS:</strong> AAX / AU / VST3 for macOS
-        <span style="opacity: 0.6; padding: 0 6px">•</span>
-        <strong>Windows:</strong> VST3
-      </div>
-      <div style="margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap">
-        <a
-          class="btn"
-          href="{{ '/download/weavegate/macos/' | relative_url }}"
-          target="_blank"
-          rel="noopener"
-          style="font-weight: 700"
-          >Download Mac v1.4.0 (PKG)</a
-        >
-        <a
-          class="btn"
-          href="{{ '/download/weavegate/windows-vst3/' | relative_url }}"
-          target="_blank"
-          rel="noopener"
-          >Download Windows VST3 (ZIP)</a
-        >
-      </div>
-      <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-        Version 1.4.0 makes Open and Close behave as true direction-aware
-        boundaries and shows the current gate state more clearly.
-      </p>
-    </div>
-  </div>
-</header>
+{% include plugin-release-header.html slug="weavegate" %}
 <section class="section">
   <h2>What it does</h2>
   <ul class="muted" style="margin: 0; padding-left: 18px; font-size: 13px">
@@ -271,26 +174,10 @@ favicon: "/support/WeaveGate/img/icon.svg"
     class="grid"
     style="grid-template-columns: 1fr; align-items: start; margin-top: 14px"
   >
-    <figure style="margin: 0">
-      <img
-        src="./img/weavegate-main.png"
-        alt="WeaveGate main interface screenshot"
-        style="
-          width: 100%;
-          display: block;
-          border-radius: 14px;
-          border: 1px solid rgba(255, 255, 255, 0.12);
-        "
-        loading="lazy"
-      />
-      <figcaption class="muted" style="margin-top: 8px; font-size: 12px">
-        Interface overview. Version 1.4.0 adds live latch-state feedback to the
-        timeline and Gain Curve views.
-      </figcaption>
-    </figure>
+
   </div>
 </section>
-<section class="section" id="release-notes">
+<section class="section" id="release-history">
   <h2>Release status</h2>
   <div class="card" style="margin: 0">
     <div class="muted" style="font-size: 13px">

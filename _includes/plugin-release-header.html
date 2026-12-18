@@ -1,0 +1,31 @@
+{% assign plugin_release = site.data.plugin_releases.releases[include.slug] %}
+{% assign plugin_entry = site.data.products | where: 'slug', include.slug | first %}
+{% assign plugin_lang = page.lang | default: 'en' %}
+{% assign plugin_labels = site.data.plugin_releases.ui[plugin_lang] | default: site.data.plugin_releases.ui.en %}
+{% assign plugin_ui = site.data.i18n_support.ui[plugin_lang] | default: site.data.i18n_support.ui.en %}
+{% assign plugin_home = '/' %}
+{% if plugin_lang != 'en' %}{% assign plugin_home = plugin_lang | prepend: '/' | append: '/' %}{% endif %}
+<header class="header">
+  <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+    <img class="appIconImg" src="{{ plugin_entry.icon | relative_url }}" alt="" width="64" height="64">
+    <div>
+      <h1 style="margin:0">{{ plugin_entry.title | escape }}</h1>
+      <p class="muted" id="release-notes" style="margin:6px 0 0"><strong>{{ plugin_labels[0] | escape }} {{ plugin_release.version | escape }}</strong> · <time datetime="2026-12-18">2026-12-18</time></p>
+    </div>
+  </div>
+  <p>{% include i18n-product-text.html entry=plugin_entry field='summary' %}</p>
+  <p class="muted">{{ plugin_labels[4] | escape }}</p>
+  <div class="nav" style="display:flex;gap:10px;flex-wrap:wrap">
+    <a class="btn" href="{{ plugin_release.mac_route | relative_url }}?lang={{ plugin_lang | url_encode }}" target="_blank" rel="noopener">{{ plugin_labels[1] | escape }} · PKG</a>
+    <a class="btn" href="{{ plugin_release.win_route | relative_url }}?lang={{ plugin_lang | url_encode }}" target="_blank" rel="noopener">{{ plugin_labels[2] | escape }} · ZIP</a>
+    <a class="btn" href="{{ plugin_home | relative_url }}">{{ plugin_ui.back | escape }}</a>
+    <a class="btn" href="mailto:kjdevapphelp@gmail.com?subject={{ plugin_entry.title | append: ' Support' | url_encode }}">{{ plugin_ui.contactSupport | escape }}</a>
+  </div>
+  <div role="group" aria-label="{{ plugin_labels[3] | escape }}" style="display:grid;gap:14px;margin-top:16px">
+    {% for plugin_image in plugin_release.images %}
+      <figure style="margin:0;text-align:center">
+        <img src="{{ plugin_image | relative_url }}" alt="{{ plugin_entry.title | escape }} · {{ plugin_labels[3] | escape }} {{ forloop.index }}" style="max-width:100%;height:auto;border-radius:10px" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}">
+      </figure>
+    {% endfor %}
+  </div>
+</header>
