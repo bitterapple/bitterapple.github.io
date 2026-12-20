@@ -64,7 +64,7 @@
   summary: Free dialogue cleanup plug-in with four-source processing, editable timeline and custom lanes, local speech recognition and Live Mode.
   icon: /support/dialoguedoctor/img/icon.jpg
   url: /support/dialoguedoctor/
-  latest_order: -210
+  latest_order: -211
   latest_date: "2026-12-18"
   latest_summary: "Redesigned dialogue cleanup with separate lanes for sibilance, residual noise, consonants and breaths. First preview after an edit prepares faster."
 
