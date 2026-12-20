@@ -106,43 +106,9 @@ favicon: "/support/phaseslice/img/icon.png"
         </p>
       </section>
 
-      <section class="section">
-        <h2>Status</h2>
-        <div class="card" style="margin: 0">
-          <h3 style="margin: 0 0 8px; font-size: 16px">
-            Current release state
-          </h3>
-          <ul
-            class="muted"
-            style="margin: 0; padding-left: 18px; font-size: 13px"
-          >
-            <li><strong>Release status:</strong> v1.2.1 is now available.</li>
-            <li>
-              <strong>Latest update:</strong> this release may resolve an issue
-              where the plug-in could fail to load in some environments, but
-              this has not been fully confirmed yet.
-            </li>
-            <li>
-              <strong>Delay range:</strong> maximum Delay remains
-              <strong>50 ms</strong> with <strong>0.01 ms</strong> control
-              resolution.
-            </li>
-            <li>
-              <strong>Formats:</strong> AAX / AU / VST3 for macOS 11 or later.
-            </li>
-            <li>
-              <strong>Focus:</strong> a usable band-delay tool rather than a
-              novelty comb-filter effect.
-            </li>
-            <li>
-              <strong>Not included:</strong> envelope-follow delay is not part
-              of the initial release.
-            </li>
-          </ul>
-        </div>
-      </section>
+      {% include plugin-release-compatibility.html slug="phaseslice" %}
 
-      <section class="section" id="release-history">
+<section class="section" id="release-history">
         {% include plugin-release-entry.html slug="phaseslice" %}
         <div class="card" style="margin: 0">
           <p class="muted" style="margin: 0; font-size: 13px">
@@ -153,37 +119,8 @@ favicon: "/support/phaseslice/img/icon.png"
           </p>
         </div>
       </section>
-      <section class="section">
-        <h2>Requirements</h2>
-        <ul
-          class="muted"
-          style="margin: 0; padding-left: 18px; font-size: 13px"
-        >
-          <li><strong>macOS 11 or later</strong>.</li>
-          <li>
-            A plug-in host that supports <strong>AAX</strong> (Pro Tools),
-            <strong>AU</strong>, or <strong>VST3</strong>.
-          </li>
-          <li>Installer: <code>PhaseSlice_1.3.0.pkg</code></li>
-        </ul>
-      </section>
 
-      <section class="section">
-        <h2>Install</h2>
-        <ol
-          class="muted"
-          style="margin: 0; padding-left: 18px; font-size: 13px"
-        >
-          <li>Download <code>PhaseSlice_1.3.0.pkg</code> from this page.</li>
-          <li>
-            Run the installer to place the AAX / AU / VST3 plug-ins into the
-            standard macOS locations.
-          </li>
-          <li>Launch your host application and rescan plug-ins if needed.</li>
-        </ol>
-      </section>
-
-      <section class="section">
+<section class="section">
         <h2>Support</h2>
         <p class="muted" style="margin: 0; font-size: 13px">
           Email:

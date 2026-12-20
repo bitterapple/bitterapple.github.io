@@ -47,6 +47,7 @@ favicon: "/support/dialoguedoctor/img/icon.jpg"
           <div class="card" style="margin:0">
             <h3>Automatic speech recognition (ASR)</h3>
             <p class="muted">Transcribe captured audio locally using Whisper. Words appear along the timeline; use Find to locate dialogue and navigate to the matching audio. Select a transcription language or Auto, turn transcription off, or re-transcribe captured audio. ASR requires a compatible local engine and model; setup is available in Settings.</p>
+            <p class="muted">Local ASR requires separately installed compatible Whisper CLI and model; on compatible Apple Silicon Macs, MLX Whisper is also an option.</p>
           </div>
           <div class="card" style="margin:0">
             <h3>Live Mode</h3>
@@ -55,15 +56,9 @@ favicon: "/support/dialoguedoctor/img/icon.jpg"
         </div>
       </section>
 
-      <section class="section">
-        <h2>System requirements</h2>
-        <ul class="muted" style="margin:0;padding-left:18px">
-          <li>macOS 11 or later: AAX (Pro Tools), AU or VST3.</li>
-          <li>Windows x64: VST3. Local ASR requires separately installed compatible Whisper CLI and model; on compatible Apple Silicon Macs, MLX Whisper is also an option.</li>
-        </ul>
-      </section>
+      {% include plugin-release-compatibility.html slug="dialoguedoctor" %}
 
-      <section class="section" id="release-history">
+<section class="section" id="release-history">
         {% include plugin-release-entry.html slug="dialoguedoctor" %}
         <div class="card" style="margin:0">
           <div class="muted" style="font-size:13px">
@@ -73,7 +68,8 @@ favicon: "/support/dialoguedoctor/img/icon.jpg"
           </div>
         </div>
       </section>
-      <section class="section">
+
+<section class="section">
         <h2>Support</h2>
         <p class="muted" style="margin:0">Email: <a href="mailto:kjdevapphelp@gmail.com?subject=Dialogue%20Doctor%20Support">kjdevapphelp@gmail.com</a></p>
         <p class="muted" style="margin:10px 0 0;font-size:12px">Please include your OS, host version, and a short description or screenshot of the issue.</p>

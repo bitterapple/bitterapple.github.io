@@ -32,3 +32,5 @@ To limit generation, specify --slug and/or --lang. For example:
     python3 _scripts/full_i18n.py translate --slug sourcefield --lang ja
 
 TakeFlow and its workflow guide already have their own localization. RecScript invitation remains a functional deep link endpoint. WrisTick is outside the existing 21-product catalog and is not part of this extraction.
+
+For the product page layout, run `python3 _scripts/validate_product_pages.py` before publishing. After a local Jekyll build, run it with `--built`; after the existing Pages deployment completes, run it with `--live` to verify all 210 catalog product pages, shared release/compatibility sections, image placement and same-page anchors. The check reads HTML only; it does not download plug-in packages or trigger workflows.

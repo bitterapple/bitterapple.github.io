@@ -38,17 +38,7 @@ favicon: "/support/distance/img/Distance_icon.png"
 
       </section>
 
-      <section class="section" id="release-history">
-        {% include plugin-release-entry.html slug="distance" %}
-        <div class="card" style="margin: 0">
-          <p class="muted" style="margin: 0; font-size: 13px">
-            <strong>v1.0.1</strong> — Possible loading issue fix.
-          </p>
-          <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-            This update may resolve an issue where the plug-in could fail to load in some environments, but this has not been fully confirmed yet.
-          </p>
-        </div>
-      </section>
+
       <section class="section">
         <h2>Typical use cases</h2>
         <div
@@ -82,47 +72,21 @@ favicon: "/support/distance/img/Distance_icon.png"
         </div>
       </section>
 
-      <section class="section">
-        <h2>Requirements</h2>
-        <ul
-          class="muted"
-          style="margin: 0; padding-left: 18px; font-size: 13px"
-        >
-          <li><strong>macOS 11 or later</strong>.</li>
-          <li>
-            A plug-in host that supports <strong>AAX</strong> (Pro Tools),
-            <strong>AU</strong>, or <strong>VST3</strong>.
-          </li>
-          <li>Installer: <code>Distance_1.1.0.pkg</code></li>
-        </ul>
-        <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-          Note: This installer includes <strong>AAX / AU / VST3</strong> builds
-          that target <strong>macOS 11 or later</strong>.
-        </p>
+      {% include plugin-release-compatibility.html slug="distance" %}
+
+<section class="section" id="release-history">
+        {% include plugin-release-entry.html slug="distance" %}
+        <div class="card" style="margin: 0">
+          <p class="muted" style="margin: 0; font-size: 13px">
+            <strong>v1.0.1</strong> — Possible loading issue fix.
+          </p>
+          <p class="muted" style="margin: 10px 0 0; font-size: 12px">
+            This update may resolve an issue where the plug-in could fail to load in some environments, but this has not been fully confirmed yet.
+          </p>
+        </div>
       </section>
 
-      <section class="section">
-        <h2>Install</h2>
-        <ol
-          class="muted"
-          style="margin: 0; padding-left: 18px; font-size: 13px"
-        >
-          <li>
-            Download
-            <a
-              href="{{ '/download/distance/macos/' | relative_url }}"
-              ><code>Distance_1.1.0.pkg</code></a
-            >.
-          </li>
-          <li>
-            Run the installer to place AAX / AU / VST3 into the standard macOS
-            plug-in locations.
-          </li>
-          <li>Launch your host application and rescan plug-ins if needed.</li>
-        </ol>
-      </section>
-
-      <section class="section">
+<section class="section">
         <h2>Support</h2>
         <p class="muted" style="margin: 0; font-size: 13px">
           Email:

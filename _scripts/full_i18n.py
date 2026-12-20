@@ -28,7 +28,7 @@ LANGUAGES = {
 PARTS = re.compile(
     r"(<style\b[\s\S]*?</style>|<script\b[\s\S]*?</script>|"
     r"<(?:pre|code|kbd|samp)\b[\s\S]*?</(?:pre|code|kbd|samp)>|"
-    r"\{%-?\s*include plugin-release-(?:header|entry)\.html\s+slug=\"[a-z]+\"\s*-?%\}|<!--[\s\S]*?-->|<(?:[^\"'<>]|\"[^\"]*\"|'[^']*')+>)", re.I
+    r"\{%-?\s*include plugin-release-(?:header|entry|compatibility)\.html\s+slug=\"[a-z]+\"\s*-?%\}|<!--[\s\S]*?-->|<(?:[^\"'<>]|\"[^\"]*\"|'[^']*')+>)", re.I
 )
 ATTR = re.compile(r'\b(alt|aria-label|title)="([^"]+)"')
 PATH_ATTR = re.compile(r'\b(href|src|poster)="([^"]+)"', re.I)
@@ -84,11 +84,13 @@ def extract(raw, route, localized):
         part = CSS_URL.sub(lambda m: "url(" + m[1] + absolute(m[2]) + m[1] + ")", part)
         return LIQUID_URL.sub(
             lambda m: "{{ full_prefix | append: '" + m[1] + "' | relative_url }}"
-            if m[1] in localized else m[0], part
+            if m[1] in localized else
+            m[0] + "?lang={{ page.lang | url_encode }}"
+            if m[1].startswith("/download/") and part[m.end():m.end()+1] == '"' else m[0], part
         )
 
     def replace_part(part):
-        if re.fullmatch(r'\{%-?\s*include plugin-release-(?:header|entry)\.html\s+slug="[a-z]+"\s*-?%\}', part):
+        if re.fullmatch(r'\{%-?\s*include plugin-release-(?:header|entry|compatibility)\.html\s+slug="[a-z]+"\s*-?%\}', part):
             return part
         if part.startswith("<"):
             if re.match(r"<(?:script|!--|pre\b|code\b|kbd\b|samp\b)", part, re.I):

@@ -11,8 +11,7 @@ favicon: "/support/DSPTrace/img/DSPTrace.png"
   <h2>What it aims to do</h2>
   <ul class="muted" style="margin: 0; padding-left: 18px; font-size: 13px">
     <li>
-      Load <strong>AU</strong> and <strong>VST</strong> processors inside a
-      controlled analysis host.
+      Analyze AU plug-ins on macOS and VST3 plug-ins on macOS or Windows. DSPTrace's own plug-in format is independent of the formats it can analyze.
     </li>
     <li>
       Send repeatable test material through the plug-in: level sweeps, stepped
@@ -35,6 +34,7 @@ favicon: "/support/DSPTrace/img/DSPTrace.png"
       timing, saturation onset, internal filtering, and parameter smoothing.
     </li>
   </ul>
+  <p class="muted">The beta workflow may still change before a stable release.</p>
 
 </section>
 
@@ -195,32 +195,16 @@ favicon: "/support/DSPTrace/img/DSPTrace.png"
   </p>
 </section>
 
+{% include plugin-release-compatibility.html slug="dsptrace" %}
+
 <section class="section" id="release-history">
   {% include plugin-release-entry.html slug="dsptrace" %}
   <div class="card" style="margin: 0">
     <div class="muted" style="font-size: 13px">
       <strong>Beta</strong> — DSPTrace 1.1.0 public beta.
     </div>
-    <ul
-      class="muted"
-      style="margin: 10px 0 0; padding-left: 18px; font-size: 13px"
-    >
-      <li>DSPTrace 1.1.0 beta is available for macOS and Windows VST3.</li>
-      <li>Current release includes bug fixes for the beta analyzer workflow.</li>
-      <li>macOS support: AU and VST3 only. AAX is not included.</li>
-      <li>Windows support: VST3 only. AAX is not included.</li>
-      <li>The beta workflow may still change before a stable release.</li>
-    </ul>
-  </div>
-</section>
 
-<section class="section">
-  <h2>Availability</h2>
-  <p class="muted" style="margin: 0; font-size: 13px">
-    DSPTrace 1.1.0 beta is available for macOS as a package installer. The Mac
-    build supports AU and VST3 plug-ins only. AAX is not included. Windows
-    support is VST3 only. AAX is not included on either platform.
-  </p>
+  </div>
 </section>
 
 <section class="section">

@@ -7,7 +7,8 @@
         "/support/bandmatrix/img/showcase-20261217.png"
       ],
       "mac_route": "/download/bandmatrix/macos/",
-      "win_route": "/download/bandmatrix/windows-vst3/"
+      "win_route": "/download/bandmatrix/windows-vst3/",
+      "mac_min": "11"
     },
     "dsptrace": {
       "name": "DSPTrace",
@@ -25,7 +26,8 @@
         "/support/dialoguedoctor/img/trace-20261217.png"
       ],
       "mac_route": "/download/dialoguedoctor/macos/",
-      "win_route": "/download/dialoguedoctor/windows-vst3/"
+      "win_route": "/download/dialoguedoctor/windows-vst3/",
+      "mac_min": "11"
     },
     "distance": {
       "name": "Distance",
@@ -34,7 +36,8 @@
         "/support/distance/img/showcase-20261217.png"
       ],
       "mac_route": "/download/distance/macos/",
-      "win_route": "/download/distance/windows-vst3/"
+      "win_route": "/download/distance/windows-vst3/",
+      "mac_min": "11"
     },
     "levelrangeeq": {
       "name": "LevelRangeEQ",
@@ -43,7 +46,8 @@
         "/support/levelrangeeq/img/showcase-20261217.png"
       ],
       "mac_route": "/download/levelrangeeq/macos/",
-      "win_route": "/download/levelrangeeq/windows-vst3/"
+      "win_route": "/download/levelrangeeq/windows-vst3/",
+      "mac_min": "11"
     },
     "panblur": {
       "name": "PanBlur",
@@ -52,7 +56,8 @@
         "/support/PanBlur/img/showcase-20261217.png"
       ],
       "mac_route": "/download/panblur/macos/",
-      "win_route": "/download/panblur/windows-vst3/"
+      "win_route": "/download/panblur/windows-vst3/",
+      "mac_min": "11"
     },
     "phaseslice": {
       "name": "PhaseSlice",
@@ -61,7 +66,8 @@
         "/support/phaseslice/img/showcase-20261217.png"
       ],
       "mac_route": "/download/phaseslice/macos/",
-      "win_route": "/download/phaseslice/windows-vst3/"
+      "win_route": "/download/phaseslice/windows-vst3/",
+      "mac_min": "11"
     },
     "propagation": {
       "name": "Propagation",
@@ -70,7 +76,8 @@
         "/support/Propagation/img/showcase-20261217.png"
       ],
       "mac_route": "/download/propagation/macos/",
-      "win_route": "/download/propagation/windows-vst3/"
+      "win_route": "/download/propagation/windows-vst3/",
+      "mac_min": "11"
     },
     "sourcefield": {
       "name": "SourceField",
@@ -88,7 +95,8 @@
         "/support/spectralleveler/img/showcase-20261217.png"
       ],
       "mac_route": "/download/spectralleveler/macos/",
-      "win_route": "/download/spectralleveler/windows-vst3/"
+      "win_route": "/download/spectralleveler/windows-vst3/",
+      "mac_min": "11"
     },
     "texturematch": {
       "name": "TextureMatch",
@@ -179,6 +187,68 @@
       "下載 Windows x64 版",
       "外掛程式截圖",
       "版本記錄"
+    ]
+  },
+  "compatibility_ui": {
+    "en": [
+      "Compatibility and installation",
+      "or later",
+      "Run the PKG installer to place the plug-ins in their standard macOS locations. Rescan plug-ins in your host if needed.",
+      "Extract the ZIP and place the VST3 plug-in in a VST3 folder scanned by your host. Rescan plug-ins if needed."
+    ],
+    "ja": [
+      "対応環境とインストール",
+      "以降",
+      "PKGインストーラを実行すると、プラグインがmacOSの標準の場所にインストールされます。必要に応じてDAWで再スキャンしてください。",
+      "ZIPを展開し、VST3プラグインをDAWがスキャンするVST3フォルダに配置してください。必要に応じて再スキャンしてください。"
+    ],
+    "de": [
+      "Kompatibilität und Installation",
+      "oder neuer",
+      "Den PKG-Installer ausführen, um die Plug-ins an den Standardorten von macOS zu installieren. Bei Bedarf im Host erneut scannen.",
+      "Die ZIP-Datei entpacken und das VST3-Plug-in in einem vom Host gescannten VST3-Ordner ablegen. Bei Bedarf erneut scannen."
+    ],
+    "fr": [
+      "Compatibilité et installation",
+      "ou ultérieur",
+      "Exécutez le programme d’installation PKG pour installer les plug-ins aux emplacements standard de macOS. Relancez l’analyse des plug-ins dans l’hôte si nécessaire.",
+      "Décompressez le ZIP et placez le plug-in VST3 dans un dossier VST3 analysé par votre hôte. Relancez l’analyse si nécessaire."
+    ],
+    "es": [
+      "Compatibilidad e instalación",
+      "o posterior",
+      "Ejecuta el instalador PKG para instalar los plug-ins en las ubicaciones estándar de macOS. Vuelve a escanear los plug-ins en tu DAW si es necesario.",
+      "Extrae el ZIP y coloca el plug-in VST3 en una carpeta VST3 que escanee tu DAW. Vuelve a escanear si es necesario."
+    ],
+    "pt": [
+      "Compatibilidade e instalação",
+      "ou posterior",
+      "Execute o instalador PKG para instalar os plug-ins nos locais padrão do macOS. Verifique novamente os plug-ins no host, se necessário.",
+      "Extraia o ZIP e coloque o plug-in VST3 em uma pasta VST3 verificada pelo host. Verifique novamente se necessário."
+    ],
+    "ru": [
+      "Совместимость и установка",
+      "или новее",
+      "Запустите установщик PKG для установки плагинов в стандартные папки macOS. При необходимости повторно просканируйте плагины в хосте.",
+      "Распакуйте ZIP и поместите плагин VST3 в папку VST3, которую сканирует хост. При необходимости повторите сканирование."
+    ],
+    "ko": [
+      "호환 환경 및 설치",
+      "이상",
+      "PKG 설치 프로그램을 실행하여 macOS 표준 위치에 플러그인을 설치합니다. 필요한 경우 DAW에서 플러그인을 다시 검색합니다.",
+      "ZIP을 압축 해제하고 DAW가 검색하는 VST3 폴더에 플러그인을 넣습니다. 필요한 경우 다시 검색합니다."
+    ],
+    "zh-Hans": [
+      "兼容性与安装",
+      "或更高版本",
+      "运行 PKG 安装程序，将插件安装到 macOS 的标准位置。必要时在宿主中重新扫描插件。",
+      "解压 ZIP，将 VST3 插件放入宿主扫描的 VST3 文件夹。必要时重新扫描插件。"
+    ],
+    "zh-Hant": [
+      "相容性與安裝",
+      "或更新版本",
+      "執行 PKG 安裝程式，將外掛程式安裝至 macOS 的標準位置。必要時在宿主中重新掃描外掛程式。",
+      "解壓縮 ZIP，將 VST3 外掛程式放入宿主掃描的 VST3 資料夾。必要時重新掃描。"
     ]
   }
 }

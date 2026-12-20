@@ -116,6 +116,8 @@ favicon: "/support/texturematch/img/texturematch.png"
   </ol>
 </section>
 
+{% include plugin-release-compatibility.html slug="texturematch" %}
+
 <section class="section" id="release-history">
   {% include plugin-release-entry.html slug="texturematch" %}
   <div class="card" style="margin: 0">
@@ -162,43 +164,6 @@ favicon: "/support/texturematch/img/texturematch.png"
       envelope, Dialogue-mode sibilance, and experimental harmonic texture.
     </p>
   </div>
-</section>
-
-<section class="section">
-  <h2>Requirements</h2>
-  <ul class="muted" style="margin: 0; padding-left: 18px; font-size: 13px">
-    <li>
-      A macOS plug-in host that supports <strong>AAX</strong> (Pro Tools),
-      <strong>AU</strong>, or <strong>VST3</strong>; or a Windows host that
-      supports <strong>VST3</strong>.
-    </li>
-    <li>macOS installer: <code>TextureMatch_1.3.0.pkg</code>.</li>
-    <li>Windows package: <code>TextureMatch-Windows-x64-VST3.zip</code>.</li>
-  </ul>
-  <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-    The macOS installer includes AAX / AU / VST3. AAX requires an
-    AAX-compatible host.
-  </p>
-</section>
-
-<section class="section">
-  <h2>Install</h2>
-  <ol class="muted" style="margin: 0; padding-left: 18px; font-size: 13px">
-    <li>
-      Download
-      <a href="{{ '/download/texturematch/macos/' | relative_url }}"
-        >TextureMatch_1.3.0.pkg</a
-      >, or
-      <a href="{{ '/download/texturematch/windows-vst3/' | relative_url }}"
-        >TextureMatch-Windows-x64-VST3.zip</a
-      >.
-    </li>
-    <li>
-      Run the macOS installer, or unzip the Windows package and place
-      <code>TextureMatch.vst3</code> in a VST3 folder scanned by your DAW.
-    </li>
-    <li>Launch your DAW and rescan plug-ins if TextureMatch does not appear.</li>
-  </ol>
 </section>
 
 <section class="section">

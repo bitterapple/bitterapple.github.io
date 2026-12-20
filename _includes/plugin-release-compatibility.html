@@ -1,0 +1,26 @@
+{% assign compatibility = site.data.plugin_releases.releases[include.slug] %}
+{% assign compatibility_lang = page.lang | default: 'en' %}
+{% assign compatibility_text = site.data.plugin_releases.compatibility_ui[compatibility_lang] | default: site.data.plugin_releases.compatibility_ui.en %}
+{% assign compatibility_mac = site.pages | where: 'url', compatibility.mac_route | first %}
+{% unless compatibility_mac %}{% assign compatibility_mac_index = compatibility.mac_route | append: 'index.html' %}{% assign compatibility_mac = site.pages | where: 'url', compatibility_mac_index | first %}{% endunless %}
+{% assign compatibility_win = site.pages | where: 'url', compatibility.win_route | first %}
+{% unless compatibility_win %}{% assign compatibility_win_index = compatibility.win_route | append: 'index.html' %}{% assign compatibility_win = site.pages | where: 'url', compatibility_win_index | first %}{% endunless %}
+<section class="section" id="compatibility">
+  <h2>{{ compatibility_text[0] | escape }}</h2>
+  <div class="grid">
+    {% if compatibility_mac.download_target %}
+    <div class="card">
+      <h3>{{ compatibility_mac.download_os | escape }}{% if compatibility.mac_min %} {{ compatibility.mac_min | escape }} {{ compatibility_text[1] | escape }}{% endif %}</h3>
+      <p><strong>{{ compatibility_mac.download_format | escape }}</strong> · {{ compatibility_mac.download_package | escape }}</p>
+      <p class="muted">{{ compatibility_text[2] | escape }}</p>
+    </div>
+    {% endif %}
+    {% if compatibility_win.download_target %}
+    <div class="card">
+      <h3>{{ compatibility_win.download_os | escape }}</h3>
+      <p><strong>{{ compatibility_win.download_format | escape }}</strong> · {{ compatibility_win.download_package | escape }}</p>
+      <p class="muted">{{ compatibility_text[3] | escape }}</p>
+    </div>
+    {% endif %}
+  </div>
+</section>

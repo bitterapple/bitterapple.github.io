@@ -43,6 +43,36 @@ favicon: "/support/bandmatrix/img/BandMatrix_icon.png"
 
 </section>
 
+
+<section class="section">
+  <h2>Typical use cases</h2>
+  <div class="grid" style="grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start">
+    <div class="card" style="margin: 0">
+      <h3 style="margin: 0 0 8px; font-size: 16px">Kick / Bass</h3>
+      <p class="muted" style="margin: 0; font-size: 13px">
+        Duck only the bass low band from the kick, keeping mids and highs stable
+        and punchy.
+      </p>
+    </div>
+    <div class="card" style="margin: 0">
+      <h3 style="margin: 0 0 8px; font-size: 16px">Vocals / Music</h3>
+      <p class="muted" style="margin: 0; font-size: 13px">
+        Make space for vocals by gently ducking specific instrument bands using
+        internal or external keys.
+      </p>
+    </div>
+    <div class="card" style="margin: 0">
+      <h3 style="margin: 0 0 8px; font-size: 16px">Sound design</h3>
+      <p class="muted" style="margin: 0; font-size: 13px">
+        Create inter-band dynamics (one band driving another) for movement,
+        emphasis, and controlled aggression.
+      </p>
+    </div>
+  </div>
+</section>
+
+{% include plugin-release-compatibility.html slug="bandmatrix" %}
+
 <section class="section" id="release-history">
   {% include plugin-release-entry.html slug="bandmatrix" %}
   <div class="card" style="margin: 0">
@@ -85,61 +115,6 @@ favicon: "/support/bandmatrix/img/BandMatrix_icon.png"
       Fixed Mix control behavior in Tone Shaper mode.
     </p>
   </div>
-</section>
-<section class="section">
-  <h2>Typical use cases</h2>
-  <div class="grid" style="grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start">
-    <div class="card" style="margin: 0">
-      <h3 style="margin: 0 0 8px; font-size: 16px">Kick / Bass</h3>
-      <p class="muted" style="margin: 0; font-size: 13px">
-        Duck only the bass low band from the kick, keeping mids and highs stable
-        and punchy.
-      </p>
-    </div>
-    <div class="card" style="margin: 0">
-      <h3 style="margin: 0 0 8px; font-size: 16px">Vocals / Music</h3>
-      <p class="muted" style="margin: 0; font-size: 13px">
-        Make space for vocals by gently ducking specific instrument bands using
-        internal or external keys.
-      </p>
-    </div>
-    <div class="card" style="margin: 0">
-      <h3 style="margin: 0 0 8px; font-size: 16px">Sound design</h3>
-      <p class="muted" style="margin: 0; font-size: 13px">
-        Create inter-band dynamics (one band driving another) for movement,
-        emphasis, and controlled aggression.
-      </p>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <h2>Requirements</h2>
-  <ul class="muted" style="margin: 0; padding-left: 18px; font-size: 13px">
-    <li><strong>macOS 11 or later</strong>.</li>
-    <li>
-      A plug-in host that supports <strong>AU</strong> or <strong>VST3</strong>.
-    </li>
-    <li>Installer: <code>BandMatrix_3.3.0.pkg</code></li>
-  </ul>
-  <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-    Note: The installer includes <strong>AU / VST3</strong> builds that target
-    <strong>macOS 11 or later</strong>.
-  </p>
-</section>
-
-<section class="section">
-  <h2>Install</h2>
-  <ol class="muted" style="margin: 0; padding-left: 18px; font-size: 13px">
-    <li>
-      Download the latest <code>BandMatrix_3.3.0.pkg</code> from this page.
-    </li>
-    <li>
-      Run the installer (it installs AU / VST3 to the standard macOS plug-in
-      locations).
-    </li>
-    <li>Launch your host and rescan plug-ins if needed.</li>
-  </ol>
 </section>
 
 <section class="section">
