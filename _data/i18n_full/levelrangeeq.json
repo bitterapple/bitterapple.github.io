@@ -1,5 +1,5 @@
 {
-  "source_blob": "c68f0173ce40d169bd54c2d7fda8f9bbab70c5f1",
+  "source_blob": "07e7870544726d694b9153d9dc343c8696995743",
   "source_units": [
     "What it does",
     "Apply",
@@ -38,7 +38,7 @@
     "Support",
     "Email:",
     "kjdevapphelp@gmail.com",
-    "Please include: macOS version, Pro Tools version, and a short description (or screenshot) of the issue."
+    "Please include: OS version, DAW name and version, plug-in format, and a short description or screenshot of the issue."
   ],
   "source_summary": "Free level-dependent EQ plug-in with separate curves for quiet, mid-level, and loud parts, plus Tone Shaper and Dynamic EQ workflows.",
   "source_update": "Updated the macOS build environment and plug-in SDKs.",
@@ -81,7 +81,7 @@
       "サポート",
       "メール：",
       "kjdevapphelp@gmail.com",
-      "macOSのバージョン、Pro Toolsのバージョン、問題の簡単な説明（またはスクリーンショット）を添えてください。"
+      "OSのバージョン、DAW名とバージョン、プラグイン形式、問題の概要またはスクリーンショットを添えてご連絡ください。"
     ],
     "de": [
       "Funktionen",
@@ -121,7 +121,7 @@
       "Support",
       "E-Mail:",
       "kjdevapphelp@gmail.com",
-      "Bitte macOS-Version, Pro-Tools-Version und kurze Problembeschreibung oder Screenshot angeben."
+      "Bitte geben Sie Betriebssystemversion, DAW-Name und -Version, Plug-in-Format sowie eine kurze Fehlerbeschreibung oder einen Screenshot an."
     ],
     "fr": [
       "Fonctionnalités",
@@ -161,7 +161,7 @@
       "Assistance",
       "E-mail :",
       "kjdevapphelp@gmail.com",
-      "Indiquez les versions de macOS et de Pro Tools, ainsi qu’une brève description du problème ou une capture."
+      "Indiquez la version du système d’exploitation, le nom et la version du DAW, le format du plug-in et une brève description ou capture d’écran du problème."
     ],
     "es": [
       "Funciones",
@@ -201,7 +201,7 @@
       "Soporte",
       "Correo electrónico:",
       "kjdevapphelp@gmail.com",
-      "Incluye la versión de macOS, de Pro Tools y una breve descripción o captura del problema."
+      "Incluye la versión del sistema operativo, el nombre y la versión de la DAW, el formato del plug-in y una breve descripción o captura de pantalla del problema."
     ],
     "pt": [
       "Recursos",
@@ -241,7 +241,7 @@
       "Suporte",
       "E-mail:",
       "kjdevapphelp@gmail.com",
-      "Inclua as versões do macOS e Pro Tools e uma breve descrição ou captura do problema."
+      "Inclua a versão do sistema operacional, o nome e a versão da DAW, o formato do plug-in e uma breve descrição ou captura de tela do problema."
     ],
     "ru": [
       "Возможности",
@@ -281,7 +281,7 @@
       "Поддержка",
       "Электронная почта:",
       "kjdevapphelp@gmail.com",
-      "Укажите версии macOS, Pro Tools и краткое описание проблемы или снимок экрана."
+      "Укажите версию ОС, название и версию DAW, формат плагина и краткое описание проблемы или снимок экрана."
     ],
     "ko": [
       "주요 기능",
@@ -321,7 +321,7 @@
       "지원",
       "이메일:",
       "kjdevapphelp@gmail.com",
-      "macOS 버전, Pro Tools 버전 및 문제에 대한 간단한 설명이나 스크린샷을 포함해 주세요."
+      "OS 버전, DAW 이름 및 버전, 플러그인 형식, 문제에 대한 간단한 설명이나 스크린샷을 보내 주세요."
     ],
     "zh-Hans": [
       "主要功能",
@@ -361,7 +361,7 @@
       "技术支持",
       "电子邮件：",
       "kjdevapphelp@gmail.com",
-      "请提供 macOS 版本、Pro Tools 版本及问题的简短描述或截图。"
+      "请注明操作系统版本、DAW 名称和版本、插件格式，并附上问题简述或截图。"
     ],
     "zh-Hant": [
       "主要功能",
@@ -401,7 +401,7 @@
       "技術支援",
       "電子郵件：",
       "kjdevapphelp@gmail.com",
-      "請提供 macOS 版本、Pro Tools 版本及問題的簡短描述或截圖。"
+      "請註明作業系統版本、DAW 名稱與版本、外掛程式格式，並附上問題簡述或螢幕截圖。"
     ]
   },
   "pending": {}

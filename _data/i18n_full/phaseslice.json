@@ -1,5 +1,5 @@
 {
-  "source_blob": "af5d1d66c16e4f49cdc6d9f8610babc304cb2806",
+  "source_blob": "c1e06779b3c8cf70e006e860147333c13de8f7a1",
   "source_units": [
     "What it does",
     "Split the signal into",
@@ -54,7 +54,7 @@
     "Support",
     "Email:",
     "kjdevapphelp@gmail.com",
-    "Please include your macOS version, host DAW, plug-in format, and a short description or screenshot."
+    "Please include: OS version, DAW name and version, plug-in format, and a short description or screenshot of the issue."
   ],
   "source_summary": "Free multi-band phase and timing shaper for tightening drums, transients, and frequency-specific timing problems.",
   "source_update": "Updated the macOS build environment and plug-in SDKs.",
@@ -113,7 +113,7 @@
       "サポート",
       "メール：",
       "kjdevapphelp@gmail.com",
-      "macOSのバージョン、使用DAW、プラグイン形式、問題の簡単な説明（またはスクリーンショット）を添えてください。"
+      "OSのバージョン、DAW名とバージョン、プラグイン形式、問題の概要またはスクリーンショットを添えてご連絡ください。"
     ],
     "de": [
       "Funktionen",
@@ -169,7 +169,7 @@
       "Support",
       "E-Mail:",
       "kjdevapphelp@gmail.com",
-      "Bitte macOS-Version, Host-DAW, Plug-in-Format und eine kurze Problembeschreibung oder einen Screenshot angeben."
+      "Bitte geben Sie Betriebssystemversion, DAW-Name und -Version, Plug-in-Format sowie eine kurze Fehlerbeschreibung oder einen Screenshot an."
     ],
     "fr": [
       "Fonctionnalités",
@@ -225,7 +225,7 @@
       "Assistance",
       "E-mail :",
       "kjdevapphelp@gmail.com",
-      "Indiquez la version de macOS, le DAW hôte, le format du plug-in et une brève description du problème ou une capture d’écran."
+      "Indiquez la version du système d’exploitation, le nom et la version du DAW, le format du plug-in et une brève description ou capture d’écran du problème."
     ],
     "es": [
       "Funciones",
@@ -281,7 +281,7 @@
       "Soporte",
       "Correo electrónico:",
       "kjdevapphelp@gmail.com",
-      "Incluye la versión de macOS, el DAW host, el formato del plugin y una breve descripción del problema o captura."
+      "Incluye la versión del sistema operativo, el nombre y la versión de la DAW, el formato del plug-in y una breve descripción o captura de pantalla del problema."
     ],
     "pt": [
       "Recursos",
@@ -337,7 +337,7 @@
       "Suporte",
       "E-mail:",
       "kjdevapphelp@gmail.com",
-      "Inclua a versão do macOS, a DAW host, o formato do plugin e uma breve descrição do problema ou captura de tela."
+      "Inclua a versão do sistema operacional, o nome e a versão da DAW, o formato do plug-in e uma breve descrição ou captura de tela do problema."
     ],
     "ru": [
       "Возможности",
@@ -393,7 +393,7 @@
       "Поддержка",
       "Электронная почта:",
       "kjdevapphelp@gmail.com",
-      "Укажите версию macOS, DAW-хост, формат плагина и краткое описание проблемы или снимок экрана."
+      "Укажите версию ОС, название и версию DAW, формат плагина и краткое описание проблемы или снимок экрана."
     ],
     "ko": [
       "주요 기능",
@@ -449,7 +449,7 @@
       "지원",
       "이메일:",
       "kjdevapphelp@gmail.com",
-      "macOS 버전, 호스트 DAW, 플러그인 형식 및 문제에 대한 간단한 설명이나 스크린샷을 포함해 주세요."
+      "OS 버전, DAW 이름 및 버전, 플러그인 형식, 문제에 대한 간단한 설명이나 스크린샷을 보내 주세요."
     ],
     "zh-Hans": [
       "主要功能",
@@ -505,7 +505,7 @@
       "技术支持",
       "电子邮件：",
       "kjdevapphelp@gmail.com",
-      "请提供 macOS 版本、宿主 DAW、插件格式及问题的简短描述或截图。"
+      "请注明操作系统版本、DAW 名称和版本、插件格式，并附上问题简述或截图。"
     ],
     "zh-Hant": [
       "主要功能",
@@ -561,7 +561,7 @@
       "技術支援",
       "電子郵件：",
       "kjdevapphelp@gmail.com",
-      "請提供 macOS 版本、宿主 DAW、插件格式及問題的簡短描述或截圖。"
+      "請註明作業系統版本、DAW 名稱與版本、外掛程式格式，並附上問題簡述或螢幕截圖。"
     ]
   },
   "pending": {}
