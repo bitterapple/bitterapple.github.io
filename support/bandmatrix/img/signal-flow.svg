@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="878" viewBox="0 0 1120 878" role="img" aria-labelledby="title desc">
+<title id="title">BandMatrix 3.3 – signal flow</title>
+<desc id="desc">The main input is split into one to six frequency bands. Each band receives an independent weighted key assembled from the unprocessed self and other bands and the filtered external sidechain. The key controls dynamics and optional spectral Tone Shaper processing. Phase-matched dry and wet paths are recombined and blended at the output.</desc>
+<defs>
+ <marker id="arrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#535c63"/></marker>
+ <marker id="keyArrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#8979a6"/></marker>
+ <style>
+ .base{font-family:Arial,Helvetica,sans-serif;fill:#26313a;font-size:16px}
+ .title{font-weight:700;font-size:19px}
+ .unit{font-size:15px;font-weight:700}
+ .small{font-size:13px;fill:#505b65}
+ .keyText{font-size:13px;fill:#6d5b95}
+ .box{fill:#fff;stroke:#b9c0c4;stroke-width:1.3}
+ .mainBox{fill:#fff;stroke:#a9c2d3;stroke-width:1.3}
+ .keyBox{fill:#fff;stroke:#c2b4d7;stroke-width:1.3}
+ .audio{fill:none;stroke:#535c63;stroke-width:2;marker-end:url(#arrow)}
+ .bus{fill:none;stroke:#535c63;stroke-width:2}
+ .key{fill:none;stroke:#8979a6;stroke-width:1.7;stroke-dasharray:5 5;marker-end:url(#keyArrow)}
+ .keyBus{fill:none;stroke:#8979a6;stroke-width:1.7;stroke-dasharray:5 5}
+ </style>
+</defs>
+<rect width="1120" height="878" fill="#f9faf9" rx="9"/>
+<g class="base">
+<!-- Input and splitter -->
+<rect x="68" y="18" width="382" height="45" rx="5" class="box"/>
+<text x="259" y="46" text-anchor="middle" class="unit">DAW track · Audio input</text>
+<path d="M259 63V84" class="audio"/>
+<rect x="68" y="84" width="382" height="52" rx="5" class="mainBox"/>
+<text x="259" y="106" class="title" text-anchor="middle">Variable crossover</text>
+<text x="259" y="124" class="small" text-anchor="middle">1–6 active bands · Adjustable crossover curves</text>
+<path d="M259 136V157" class="audio"/>
+<rect x="68" y="157" width="382" height="53" rx="5" class="mainBox"/>
+<text x="259" y="179" text-anchor="middle" class="title">Pre-processing band signals</text>
+<text x="126" y="198" text-anchor="middle" class="small">Band 1</text>
+<text x="259" y="198" text-anchor="middle" class="small">Band i</text>
+<text x="392" y="198" text-anchor="middle" class="small">Band N</text>
+<text x="192" y="198" text-anchor="middle" class="small">···</text>
+<text x="325" y="198" text-anchor="middle" class="small">···</text>
+<!-- External key -->
+<rect x="767" y="18" width="285" height="45" rx="5" class="keyBox"/>
+<text x="909.5" y="46" text-anchor="middle" class="unit">External sidechain</text>
+<path d="M909.5 63V84" class="key"/>
+<rect x="767" y="84" width="285" height="52" rx="5" class="keyBox"/>
+<text x="909.5" y="106" text-anchor="middle" class="unit">External key HP / LP</text>
+<text x="909.5" y="123" text-anchor="middle" class="small">Independent filters for each band</text>
+<!-- Repeated group -->
+<rect x="36" y="241" width="1048" height="377" rx="8" fill="#edf4f8" stroke="#a9c2d3" stroke-width="1.4"/>
+<text x="339" y="262" class="unit">BAND i · Repeat for each active band</text>
+<path d="M259 210V276" class="audio"/>
+<path d="M450 183H685V277" class="key"/>
+<text x="565" y="169" text-anchor="middle" class="keyText">Self + other band taps</text>
+<path d="M909.5 136V277" class="key"/>
+<rect x="625" y="277" width="427" height="65" rx="5" class="keyBox"/>
+<text x="838.5" y="302" text-anchor="middle" class="title">Key matrix · Band i</text>
+<text x="838.5" y="322" text-anchor="middle" class="small">Weighted sum of Self · Other bands · External key</text>
+<!-- program signal -->
+<rect x="110" y="276" width="340" height="49" rx="5" class="mainBox"/>
+<text x="280" y="306" text-anchor="middle" class="unit">Lookahead delay</text>
+<path d="M280 325V350" class="audio"/>
+<rect x="110" y="350" width="340" height="56" rx="5" class="mainBox"/>
+<text x="280" y="373" text-anchor="middle" class="title">Dynamics gain</text>
+<text x="280" y="392" text-anchor="middle" class="small">Compression / Expansion · Inverse SC¹</text>
+<!-- Dry tap -->
+<path d="M110 301H77V431H110" class="audio"/>
+<text x="69" y="384" class="small" text-anchor="middle" transform="rotate(-90 69 384)">Dry band</text>
+<path d="M77 431V629H132V639" class="audio"/>
+<!-- Dynamics key -->
+<path d="M838.5 342V350" class="key"/>
+<rect x="625" y="350" width="427" height="56" rx="5" class="keyBox"/>
+<text x="838.5" y="373" text-anchor="middle" class="unit">Peak / RMS detector → gain control</text>
+<text x="838.5" y="392" text-anchor="middle" class="small">Threshold · Ratio · Knee · Attack / Release</text>
+<path d="M625 378H450" class="key"/>
+<!-- Band wet -->
+<path d="M280 406V416" class="audio"/>
+<rect x="110" y="416" width="340" height="45" rx="5" class="mainBox"/>
+<text x="280" y="444" text-anchor="middle" class="unit">Band Wet mix</text>
+<path d="M280 461V478" class="audio"/>
+<!-- Tone Shaper -->
+<rect x="110" y="478" width="340" height="56" rx="5" class="mainBox"/>
+<text x="280" y="501" text-anchor="middle" class="title">Tone Shaper (optional)</text>
+<text x="280" y="520" text-anchor="middle" class="small">Frequency-dependent spectral gain</text>
+<path d="M1052 310H1064V506H1052" class="key"/>
+<rect x="625" y="478" width="427" height="56" rx="5" class="keyBox"/>
+<text x="838.5" y="501" text-anchor="middle" class="unit">Key spectrum analysis</text>
+<text x="838.5" y="520" text-anchor="middle" class="small">Sharpness · Depth · Attack / Release</text>
+<path d="M625 506H450" class="key"/>
+<path d="M280 534V550" class="audio"/>
+<rect x="110" y="550" width="340" height="44" rx="5" class="mainBox"/>
+<text x="280" y="577" text-anchor="middle" class="unit">Band Gain / Auto Makeup</text>
+<!-- Monitoring note -->
+<rect x="625" y="550" width="427" height="44" rx="5" fill="#f7f5fa" stroke="#c2b4d7" stroke-width="1.3"/>
+<text x="838.5" y="568" class="unit" text-anchor="middle">Listen Key</text>
+<text x="838.5" y="585" class="small" text-anchor="middle">Audition the selected key instead of band audio</text>
+<path d="M1052 342H1076V572H1052" class="key"/>
+<!-- Recombination -->
+<path d="M280 594V628H547V639" class="audio"/>
+<rect x="36" y="639" width="309" height="63" rx="5" class="box"/>
+<text x="190.5" y="663" text-anchor="middle" class="unit">Dry band sum</text>
+<text x="190.5" y="682" text-anchor="middle" class="small">Phase / delay matched</text>
+<rect x="367" y="639" width="386" height="63" rx="5" class="box"/>
+<text x="560" y="663" text-anchor="middle" class="title">Band recombination</text>
+<text x="560" y="682" text-anchor="middle" class="small">Solo / Listen · Latency compensation</text>
+<path d="M838.5 594V670H753" class="key"/>
+<text x="850" y="659" text-anchor="start" class="keyText">Monitoring only</text>
+<!-- Output stage -->
+<path d="M560 702V720" class="audio"/>
+<rect x="367" y="720" width="386" height="46" rx="5" class="box"/>
+<text x="560" y="748" text-anchor="middle" class="unit">Output Mix · Dry / Wet</text>
+<path d="M190.5 702V743H367" class="audio"/>
+<path d="M560 766V783" class="audio"/>
+<rect x="367" y="783" width="386" height="44" rx="5" class="box"/>
+<text x="560" y="810" text-anchor="middle" class="unit">Master Trim · Optional Peak Guard</text>
+<path d="M560 827V842" class="audio"/>
+<rect x="367" y="842" width="386" height="25" rx="5" class="box"/>
+<text x="560" y="860" text-anchor="middle" class="unit">DAW output</text>
+<!-- Legend -->
+<path d="M800 739H850" class="audio"/>
+<text x="864" y="744" class="small">Program audio / dry</text>
+<path d="M800 763H850" class="key"/>
+<text x="864" y="768" class="small">Key / control / monitor</text>
+<text x="800" y="802" class="small">¹ Inverse SC requires a linked key</text>
+<text x="800" y="819" class="small">and is disabled in Tone Shaper mode.</text>
+</g>
+</svg>

@@ -37,6 +37,9 @@ favicon: "/support/texturematch/img/texturematch.png"
 
 </section>
 
+{% include plugin-signal-flow.html slug="texturematch" %}
+
+
 <section class="section">
   <h2>Character differences</h2>
   <div
@@ -74,9 +77,7 @@ favicon: "/support/texturematch/img/texturematch.png"
     <div class="card" style="margin: 0">
       <h3 style="margin: 0 0 8px; font-size: 16px">Sibilance Tone</h3>
       <p class="muted" style="margin: 0; font-size: 13px">
-        In <strong>Dialogue</strong> mode, Sibilance Tone and De-ess / Excite
-        match detected sibilant regions. Both stages are bypassed in Music
-        mode.
+        Dialogue mode enables Sibilance Tone and De-ess for detected sibilance. HF Restore is an independent high-shelf correction available in both Dialogue and Music modes.
       </p>
     </div>
     <div class="card" style="margin: 0">

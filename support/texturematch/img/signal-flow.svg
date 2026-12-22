@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="610" viewBox="0 0 1120 610" role="img" aria-labelledby="title desc">
+<title id="title">TextureMatch 1.3 – signal flow</title>
+<desc id="desc">The dry Target DAW input is captured separately for Target Learn. Reference file or sidechain is analyzed and compared with the Target profile to create a Match model. Channel-mode spectral analysis combines EQ, Dynamic EQ, transient and residual, compression and expansion, envelope, sibilance and high-frequency corrections into one gain, reconstructs the audio, applies experimental harmonic saturation, then adjusts output gain. Analysis and control signals do not mix the Reference audio into the output.</desc>
+<defs>
+ <marker id="arrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#535c63"/></marker>
+ <marker id="controlArrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#7e8790"/></marker>
+ <style>
+ .base{font-family:Arial,Helvetica,sans-serif;fill:#26313a;font-size:16px}
+ .title{font-weight:700;font-size:19px}
+ .small{font-size:13px;fill:#505b65}
+ .box{fill:#fff;stroke:#b9c0c4;stroke-width:1.3}
+ .audio{fill:none;stroke:#535c63;stroke-width:2;marker-end:url(#arrow)}
+ .control{fill:none;stroke:#7e8790;stroke-width:1.5;stroke-dasharray:5 5;marker-end:url(#controlArrow)}
+ .bus{fill:none;stroke:#7e8790;stroke-width:1.5;stroke-dasharray:5 5}
+ .unit{font-size:15px;font-weight:600}
+ </style>
+</defs>
+<rect width="1120" height="610" fill="#f9faf9" rx="9"/>
+<g class="base">
+ <!-- Target input and independent learning model -->
+ <rect x="36" y="24" width="290" height="55" rx="5" class="box"/>
+ <text x="181" y="46" text-anchor="middle" class="title">DAW track · Target input</text>
+ <text x="181" y="65" text-anchor="middle" class="small">Unprocessed audio</text>
+ <path d="M326 51H395" class="control"/>
+ <rect x="395" y="24" width="298" height="55" rx="5" class="box" style="fill:#f0f2f3"/>
+ <text x="544" y="46" text-anchor="middle" class="title">Target Learn</text>
+ <text x="544" y="65" text-anchor="middle" class="small">Manual / Learn on Play</text>
+ <rect x="745" y="24" width="339" height="55" rx="5" class="box" style="fill:#f0f2f3"/>
+ <text x="914.5" y="46" text-anchor="middle" class="title">Reference source</text>
+ <text x="914.5" y="65" text-anchor="middle" class="small">File or DAW Sidechain</text>
+ <path d="M544 79V96" class="control"/>
+ <path d="M914.5 79V96" class="control"/>
+ <rect x="395" y="96" width="298" height="45" rx="5" class="box" style="fill:#f0f2f3"/>
+ <text x="544" y="124" text-anchor="middle" class="unit">Target profile</text>
+ <rect x="745" y="96" width="339" height="45" rx="5" class="box" style="fill:#f0f2f3"/>
+ <text x="914.5" y="124" text-anchor="middle" class="unit">Reference profile</text>
+ <path d="M544 141V155H718" class="bus"/>
+ <path d="M914.5 141V155H718" class="bus"/>
+ <path d="M718 155V168" class="control"/>
+ <rect x="440" y="168" width="555" height="54" rx="5" class="box" style="fill:#edf3fa;stroke:#859bb5"/>
+ <text x="717.5" y="189" text-anchor="middle" class="title">Match model</text>
+ <text x="717.5" y="208" text-anchor="middle" class="small">Learned Reference − Target differences</text>
+ <!-- Target signal path and combined correction controls -->
+ <path d="M181 79V245" class="audio"/>
+ <rect x="36" y="245" width="290" height="50" rx="5" class="box"/>
+ <text x="181" y="266" text-anchor="middle" class="unit">Channel mode</text>
+ <text x="181" y="284" text-anchor="middle" class="small">Linked / L/R / M/S</text>
+ <path d="M181 295V314" class="audio"/>
+ <rect x="36" y="314" width="290" height="50" rx="5" class="box"/>
+ <text x="181" y="335" text-anchor="middle" class="unit">FFT analysis</text>
+ <text x="181" y="353" text-anchor="middle" class="small">Level · spectrum · transient mask</text>
+ <path d="M181 364V391" class="audio"/>
+ <rect x="36" y="391" width="290" height="52" rx="5" class="box" style="fill:#e9f4e9;stroke:#7faa81"/>
+ <text x="181" y="412" text-anchor="middle" class="title">Apply combined gain</text>
+ <text x="181" y="431" text-anchor="middle" class="small">Frequency- and time-dependent correction</text>
+ <path d="M717.5 222V245" class="control"/>
+ <rect x="395" y="245" width="689" height="198" rx="7" class="box" style="fill:#e9f4e9;stroke:#7faa81"/>
+ <text x="739.5" y="270" text-anchor="middle" class="title">Match correction</text>
+ <text x="739.5" y="289" text-anchor="middle" class="small">Independent amounts; contributions combined in the spectral engine</text>
+ <rect x="413" y="306" width="320" height="50" rx="4" class="box" style="stroke:#7faa81"/>
+ <text x="573" y="327" text-anchor="middle" class="unit">EQ / Dynamic EQ</text>
+ <text x="573" y="345" text-anchor="middle" class="small">Static and level-dependent tone</text>
+ <rect x="746" y="306" width="320" height="50" rx="4" class="box" style="stroke:#7faa81"/>
+ <text x="906" y="327" text-anchor="middle" class="unit">Transient / Residual</text>
+ <text x="906" y="345" text-anchor="middle" class="small">Component-dependent correction</text>
+ <rect x="413" y="372" width="320" height="50" rx="4" class="box" style="stroke:#7faa81"/>
+ <text x="573" y="393" text-anchor="middle" class="unit">Comp / Exp · Envelope</text>
+ <text x="573" y="411" text-anchor="middle" class="small">Dynamics and temporal contour</text>
+ <rect x="746" y="372" width="320" height="50" rx="4" class="box" style="stroke:#7faa81"/>
+ <text x="906" y="393" text-anchor="middle" class="unit">Sibilance Tone · De-ess · HF Restore</text>
+ <text x="906" y="411" text-anchor="middle" class="small">Sibilance Tone / De-ess: Dialogue only</text>
+ <path d="M395 417H326" class="control"/>
+ <path d="M326 339H395" class="control"/>
+ <!-- Harmonic texture is a distinct post-spectral stage. -->
+ <path d="M995 195H1103V464H526V489" class="control"/>
+ <path d="M181 443V489" class="audio"/>
+ <rect x="36" y="489" width="290" height="55" rx="5" class="box"/>
+ <text x="181" y="511" text-anchor="middle" class="unit">Inverse FFT &amp; overlap-add</text>
+ <text x="181" y="530" text-anchor="middle" class="small">Return to time-domain audio</text>
+ <path d="M326 516.5H395" class="audio"/>
+ <rect x="395" y="489" width="262" height="55" rx="5" class="box" style="fill:#f9edd4;stroke:#b17c2a"/>
+ <text x="526" y="511" text-anchor="middle" class="title">Harmonic Sat (Exp)</text>
+ <text x="526" y="530" text-anchor="middle" class="small">Model-driven texture saturation</text>
+ <path d="M657 516.5H704" class="audio"/>
+ <rect x="704" y="489" width="148" height="55" rx="5" class="box"/>
+ <text x="778" y="522" text-anchor="middle" class="unit">Output gain</text>
+ <path d="M852 516.5H900" class="audio"/>
+ <rect x="900" y="489" width="184" height="55" rx="5" class="box"/>
+ <text x="992" y="522" text-anchor="middle" class="unit">DAW output</text>
+ <!-- Legend -->
+ <path d="M36 580H80" class="audio"/><text x="91" y="585" class="small">Audio signal</text>
+ <path d="M222 580H266" class="control"/><text x="277" y="585" class="small">Analysis / control</text>
+ <text x="1084" y="585" text-anchor="end" class="small">Reference audio is analyzed, not mixed into the output.</text>
+</g>
+</svg>

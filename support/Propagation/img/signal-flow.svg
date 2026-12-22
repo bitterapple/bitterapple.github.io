@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="770" viewBox="0 0 1120 770" role="img" aria-labelledby="title desc">
+<title id="title">Propagation – signal flow</title>
+<desc id="desc">User impulse responses are analyzed into space profiles rather than convolved with the incoming audio. The profile, built-in characters and editing controls shape an algorithmic reverb. Audio splits into a direct path and a wet reflection path with predelay, early reflections and a reflection-seeded late tail. Independent early and tail levels and spatial shaping are followed by a wet tone stage, direct and wet mixing, and output gain.</desc>
+<defs>
+ <marker id="arrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#535c63"/></marker>
+ <marker id="controlArrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#7e8790"/></marker>
+ <style>
+ .base{font-family:Arial,Helvetica,sans-serif;fill:#26313a;font-size:16px}
+ .title{font-weight:700;font-size:19px}
+ .small{font-size:13px;fill:#505b65}
+ .box{fill:#fff;stroke:#b9c0c4;stroke-width:1.3}
+ .audio{fill:none;stroke:#535c63;stroke-width:2;marker-end:url(#arrow)}
+ .bus{fill:none;stroke:#535c63;stroke-width:2}
+ .control{fill:none;stroke:#7e8790;stroke-width:1.5;stroke-dasharray:5 5;marker-end:url(#controlArrow)}
+ .lane{font-weight:700;font-size:17px}
+ .unit{font-size:15px;font-weight:600}
+ .label{font-size:12px;font-weight:700;letter-spacing:1.2px;fill:#667079}
+ </style>
+</defs>
+<rect width="1120" height="770" fill="#f9faf9" rx="9"/>
+<g class="base">
+ <text x="30" y="20" class="label">SPACE PROFILE / CONTROL</text>
+ <rect x="30" y="34" width="152" height="54" rx="5" class="box" style="fill:#f0f2f3"/>
+ <text x="106" y="56" text-anchor="middle" class="unit">User IR</text>
+ <text x="106" y="74" text-anchor="middle" class="small">Audio file</text>
+ <path d="M182 61H211" class="control"/>
+ <rect x="211" y="34" width="181" height="54" rx="5" class="box" style="fill:#f0f2f3"/>
+ <text x="301.5" y="56" text-anchor="middle" class="unit">IR analysis</text>
+ <text x="301.5" y="74" text-anchor="middle" class="small">Extract space features</text>
+ <path d="M392 61H419" class="control"/>
+ <rect x="419" y="34" width="208" height="54" rx="5" class="box" style="fill:#f0f2f3"/>
+ <text x="523" y="56" text-anchor="middle" class="unit">Imported space profile</text>
+ <text x="523" y="74" text-anchor="middle" class="small">Reflections · decay · tone</text>
+ <path d="M627 61H660" class="control"/>
+ <rect x="419" y="100" width="208" height="45" rx="5" class="box" style="fill:#f0f2f3"/>
+ <text x="523" y="127" text-anchor="middle" class="unit">Built-in characters</text>
+ <path d="M627 122H660" class="control"/>
+ <rect x="660" y="34" width="430" height="111" rx="5" class="box" style="fill:#e7eff6;stroke:#6d98bb"/>
+ <text x="875" y="58" text-anchor="middle" class="title">Editable reverb model</text>
+ <text x="875" y="80" text-anchor="middle" class="small">Space Character · IR Morph · Morph Target</text>
+ <text x="875" y="100" text-anchor="middle" class="small">Space Size · Density · Clarity · Transient · Distance</text>
+ <text x="875" y="123" text-anchor="middle" class="small">Controls the engine below; not IR convolution</text>
+ <path d="M875 145V172" class="control"/>
+ <rect x="30" y="173" width="1060" height="555" rx="7" fill="none" stroke="#d6dadd" stroke-width="1.3"/>
+ <text x="45" y="192" class="label">REAL-TIME AUDIO</text>
+ <rect x="420" y="202" width="280" height="45" rx="5" class="box"/>
+ <text x="560" y="230" text-anchor="middle" class="unit">DAW track · Audio input</text>
+ <path d="M560 247V260H170V358" class="audio"/>
+ <path d="M560 260H730V274" class="audio"/>
+ <rect x="510" y="274" width="440" height="57" rx="5" class="box" style="fill:#ecf4f8;stroke:#6d98bb"/>
+ <text x="730" y="295" text-anchor="middle" class="unit">Predelay &amp; reflection tap network</text>
+ <text x="730" y="315" text-anchor="middle" class="small">Time-based reflection pattern from the reverb model</text>
+ <path d="M730 331V344H492V358" class="audio"/>
+ <path d="M730 344H875V358" class="audio"/>
+ <rect x="55" y="358" width="230" height="96" rx="7" class="box" style="fill:#eceff1;stroke:#a7adb3"/>
+ <text x="170" y="383" text-anchor="middle" class="lane">Direct (dry)</text>
+ <text x="170" y="406" text-anchor="middle" class="small">Distance-dependent tone</text>
+ <text x="170" y="428" text-anchor="middle" class="small">Direct level / Mix</text>
+ <rect x="330" y="358" width="324" height="96" rx="7" class="box" style="fill:#f9edd4;stroke:#b17c2a"/>
+ <text x="492" y="383" text-anchor="middle" class="lane">Early reflections</text>
+ <text x="492" y="406" text-anchor="middle" class="small">Early Pop · ER On / Level</text>
+ <text x="492" y="428" text-anchor="middle" class="small">Stereo width shaping</text>
+ <rect x="690" y="358" width="370" height="96" rx="7" class="box" style="fill:#e5eef6;stroke:#6d98bb"/>
+ <text x="875" y="383" text-anchor="middle" class="lane">Algorithmic late tail</text>
+ <text x="875" y="405" text-anchor="middle" class="small">Reflection-seeded diffusion &amp; dense reverb</text>
+ <text x="875" y="428" text-anchor="middle" class="small">Tail Glow · Tail On / Level · Width · M/S Bias</text>
+ <path d="M492 454V470H730V484" class="audio"/>
+ <path d="M875 454V470H730" class="bus"/>
+ <rect x="540" y="484" width="380" height="58" rx="5" class="box" style="fill:#ecf4f8;stroke:#6d98bb"/>
+ <text x="730" y="506" text-anchor="middle" class="unit">Wet sum · Tone &amp; level</text>
+ <text x="730" y="526" text-anchor="middle" class="small">Early + tail → wet filtering and gain</text>
+ <path d="M170 454V567H560V583" class="audio"/>
+ <path d="M730 542V567H560" class="bus"/>
+ <rect x="390" y="583" width="340" height="57" rx="5" class="box"/>
+ <text x="560" y="606" text-anchor="middle" class="title">Direct + wet mix</text>
+ <text x="560" y="626" text-anchor="middle" class="small">Mix · optional wet-only behavior at full Mix</text>
+ <path d="M560 640V655" class="audio"/>
+ <rect x="420" y="655" width="280" height="47" rx="5" class="box"/>
+ <text x="560" y="684" text-anchor="middle" class="unit">Output gain · DAW output</text>
+ <path d="M52 747H92" class="audio"/><text x="104" y="751" class="small">Audio signal</text>
+ <path d="M258 747H298" class="control"/><text x="310" y="751" class="small">Analysis / parameter control</text>
+</g>
+</svg>

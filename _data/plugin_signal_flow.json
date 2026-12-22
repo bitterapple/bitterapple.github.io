@@ -1,0 +1,112 @@
+{
+  "en": {
+    "title": "Signal flow",
+    "expand": "View full-size diagram",
+    "captions": {
+      "bandmatrix": "Variable-band dynamics: each audio band is controlled by the selected key, which may be the input, external sidechain, a mix, or another band.",
+      "weavegate": "Independent gate/expander curves and linked detectors control each band; crossover and spectral processing are selectable engines.",
+      "texturematch": "Separate reference and target analysis compares characteristics to guide the processing of the target signal.",
+      "propagation": "Impulse-response analysis provides parameters for the editable reverb; the audio is processed by the reverb and mixed with the dry signal.",
+      "phaseslice": "Five frequency bands receive independent timing, phase and level shaping before recombination."
+    }
+  },
+  "ja": {
+    "title": "信号の流れ",
+    "expand": "図を拡大する",
+    "captions": {
+      "bandmatrix": "可変バンドのダイナミクス処理。各バンドは入力、外部サイドチェーン、ミックス、他のバンドなどから選んだキーで制御されます。",
+      "weavegate": "各バンドのゲート／エキスパンダーのカーブと検出器の連携で制御します。クロスオーバー方式とスペクトル方式を選択できます。",
+      "texturematch": "リファレンスとターゲットの特徴を個別に分析・比較し、その結果をもとにターゲット音声を補正します。",
+      "propagation": "インパルス応答の分析結果から編集可能なリバーブの設定を作り、音声を処理して原音とミックスします。",
+      "phaseslice": "5つの周波数帯域で個別にタイミング・位相・レベルを調整し、再合成します。"
+    }
+  },
+  "de": {
+    "title": "Signalfluss",
+    "expand": "Diagramm in voller Größe",
+    "captions": {
+      "bandmatrix": "Variable Mehrbanddynamik: Jedes Band wird über den gewählten Key-Eingang gesteuert, etwa Eingang, externe Sidechain, Mischung oder ein anderes Band.",
+      "weavegate": "Unabhängige Gate-/Expander-Kurven und verknüpfte Detektoren steuern die Bänder; Frequenzweichen- und Spektralverarbeitung sind wählbar.",
+      "texturematch": "Referenz und Ziel werden getrennt analysiert und verglichen, um die Bearbeitung des Zielsignals zu steuern.",
+      "propagation": "Die Impulsantwortanalyse liefert Parameter für den editierbaren Hall; das bearbeitete Audiosignal wird mit dem Direktsignal gemischt.",
+      "phaseslice": "Fünf Frequenzbänder werden vor der Zusammenführung unabhängig in Timing, Phase und Pegel bearbeitet."
+    }
+  },
+  "fr": {
+    "title": "Flux du signal",
+    "expand": "Afficher le schéma en grand",
+    "captions": {
+      "bandmatrix": "Dynamique à bandes variables : chaque bande est contrôlée par la source de détection choisie, entrée, sidechain externe, mix ou autre bande.",
+      "weavegate": "Des courbes de gate/expandeur indépendantes et des détecteurs liés contrôlent les bandes ; les moteurs à filtres de séparation ou spectraux sont sélectionnables.",
+      "texturematch": "L’analyse distincte de la référence et de la cible compare leurs caractéristiques afin de guider le traitement du signal cible.",
+      "propagation": "L’analyse de la réponse impulsionnelle fournit les paramètres de la réverbération éditable ; le signal traité est mélangé au signal direct.",
+      "phaseslice": "Cinq bandes de fréquences sont traitées indépendamment en temps, en phase et en niveau avant leur recombinaison."
+    }
+  },
+  "es": {
+    "title": "Flujo de señal",
+    "expand": "Ver diagrama a tamaño completo",
+    "captions": {
+      "bandmatrix": "Dinámica de bandas variables: cada banda se controla mediante la señal de detección seleccionada, ya sea la entrada, una cadena lateral externa, una mezcla u otra banda.",
+      "weavegate": "Las curvas independientes de puerta/expansor y los detectores enlazados controlan cada banda; se puede elegir procesamiento por cruce de frecuencias o espectral.",
+      "texturematch": "El análisis independiente de referencia y objetivo compara sus características para orientar el procesamiento de la señal objetivo.",
+      "propagation": "El análisis de la respuesta al impulso proporciona parámetros para una reverberación editable; la señal procesada se mezcla con la señal seca.",
+      "phaseslice": "Cinco bandas de frecuencia se ajustan individualmente en tiempo, fase y nivel antes de recombinarse."
+    }
+  },
+  "pt": {
+    "title": "Fluxo do sinal",
+    "expand": "Ver diagrama em tamanho real",
+    "captions": {
+      "bandmatrix": "Dinâmica de bandas variáveis: cada banda é controlada pelo sinal de detecção selecionado, como entrada, sidechain externo, mistura ou outra banda.",
+      "weavegate": "Curvas independentes de gate/expansor e detectores vinculados controlam cada banda; é possível escolher o processamento por crossover ou espectral.",
+      "texturematch": "A análise separada da referência e do alvo compara suas características para orientar o processamento do sinal-alvo.",
+      "propagation": "A análise da resposta ao impulso fornece parâmetros para uma reverberação editável; o sinal processado é misturado ao sinal seco.",
+      "phaseslice": "Cinco bandas de frequência têm tempo, fase e nível ajustados independentemente antes da recombinação."
+    }
+  },
+  "ru": {
+    "title": "Схема прохождения сигнала",
+    "expand": "Открыть схему в полном размере",
+    "captions": {
+      "bandmatrix": "Многополосная динамическая обработка: каждая полоса управляется выбранным сигналом детектора — входом, внешним сайдчейном, смесью или другой полосой.",
+      "weavegate": "Независимые кривые гейта/экспандера и связанные детекторы управляют полосами; доступны кроссоверный и спектральный режимы.",
+      "texturematch": "Раздельный анализ эталона и цели сравнивает их характеристики для управления обработкой целевого сигнала.",
+      "propagation": "Анализ импульсного отклика даёт параметры редактируемой реверберации; обработанный сигнал смешивается с прямым.",
+      "phaseslice": "Пять частотных полос независимо обрабатываются по времени, фазе и уровню перед объединением."
+    }
+  },
+  "ko": {
+    "title": "신호 흐름",
+    "expand": "다이어그램 크게 보기",
+    "captions": {
+      "bandmatrix": "가변 밴드 다이내믹스: 각 밴드는 입력, 외부 사이드체인, 믹스 또는 다른 밴드 중 선택한 검출 신호로 제어됩니다.",
+      "weavegate": "독립 게이트/익스팬더 곡선과 연결된 검출기가 각 밴드를 제어하며 크로스오버 또는 스펙트럼 처리 엔진을 선택할 수 있습니다.",
+      "texturematch": "레퍼런스와 타깃을 별도로 분석하고 특징을 비교하여 타깃 신호를 처리합니다.",
+      "propagation": "임펄스 응답 분석으로 편집 가능한 리버브의 파라미터를 만들고 처리한 신호를 원음과 믹싱합니다.",
+      "phaseslice": "다섯 주파수 밴드에서 타이밍, 위상, 레벨을 독립적으로 조절한 뒤 다시 합칩니다."
+    }
+  },
+  "zh-Hans": {
+    "title": "信号流程",
+    "expand": "查看完整尺寸流程图",
+    "captions": {
+      "bandmatrix": "可变频段动态处理：每个频段由选定的检测信号控制，包括输入、外部侧链、混合信号或其他频段。",
+      "weavegate": "独立的门限／扩展曲线和联动检测器控制各频段；可选择分频或频谱处理引擎。",
+      "texturematch": "分别分析参考信号与目标信号并比较其特征，以指导目标信号的处理。",
+      "propagation": "脉冲响应分析为可编辑混响提供参数；处理后的信号与干声混合。",
+      "phaseslice": "五个频段在重新合成前分别调整时间、相位和电平。"
+    }
+  },
+  "zh-Hant": {
+    "title": "訊號流程",
+    "expand": "查看完整尺寸流程圖",
+    "captions": {
+      "bandmatrix": "可變頻段動態處理：各頻段由選定的偵測訊號控制，包括輸入、外部側鏈、混合訊號或其他頻段。",
+      "weavegate": "獨立的閘門／擴展曲線和連動偵測器控制各頻段；可選擇分頻或頻譜處理引擎。",
+      "texturematch": "分別分析參考訊號與目標訊號並比較特徵，以引導目標訊號的處理。",
+      "propagation": "脈衝響應分析為可編輯混響提供參數；處理後的訊號與乾聲混合。",
+      "phaseslice": "五個頻段在重新合成前分別調整時間、相位和電平。"
+    }
+  }
+}

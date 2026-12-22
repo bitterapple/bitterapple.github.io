@@ -1,0 +1,22 @@
+{
+  "bandmatrix": {
+    "width": 1120,
+    "height": 878
+  },
+  "weavegate": {
+    "width": 1120,
+    "height": 730
+  },
+  "texturematch": {
+    "width": 1120,
+    "height": 610
+  },
+  "propagation": {
+    "width": 1120,
+    "height": 770
+  },
+  "phaseslice": {
+    "width": 1120,
+    "height": 700
+  }
+}

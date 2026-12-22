@@ -1,5 +1,5 @@
 {
-  "source_blob": "a2a9b33ac60d28bf846203edd2bdfea1678a4c16",
+  "source_blob": "d1d3396fd184e139fb5fd023477af959aa9775a8",
   "source_units": [
     "What it does",
     "Splits audio into up to eight frequency bands and applies independent gate / expander behavior per band.",

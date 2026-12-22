@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700" role="img" aria-labelledby="title desc">
+<title id="title">PhaseSlice – signal flow</title>
+<desc id="desc">Four adjustable crossover frequencies split mono or stereo input into five phase-aligned bands. Each band blends its split signal with an all-pass filtered copy, then blends that phase-processed signal with its delayed copy, applies trim, selects band bypass, and applies solo or mute. The five contributions are summed before output trim and an optional linked peak limiter. FFT monitoring reads the output.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#535c63"/></marker>
+<marker id="controlArrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#7e8790"/></marker>
+<style>
+.base{font-family:Arial,Helvetica,sans-serif;fill:#26313a;font-size:16px}
+.title{font-weight:700;font-size:19px}
+.small{font-size:13px;fill:#505b65}
+.note{font-size:14px;fill:#505b65}
+.box{fill:#fff;stroke:#b9c0c4;stroke-width:1.3}
+.audio{fill:none;stroke:#535c63;stroke-width:2;marker-end:url(#arrow)}
+.bus{fill:none;stroke:#535c63;stroke-width:2}
+.control{fill:none;stroke:#7e8790;stroke-width:1.5;stroke-dasharray:5 5;marker-end:url(#controlArrow)}
+.unit{font-size:15px;font-weight:600}
+</style>
+</defs>
+<rect width="1120" height="700" fill="#f9faf9" rx="9"/>
+<g class="base">
+<rect x="420" y="15" width="280" height="43" rx="5" class="box" style="fill:#fff;stroke:#b9c0c4"/>
+<text x="560.0" y="41.5" text-anchor="middle" class="unit">DAW track · Audio input</text>
+<path d="M560 58V76" class="audio"/>
+<rect x="340" y="76" width="440" height="61" rx="5" class="box" style="fill:#fff;stroke:#b9c0c4"/>
+<text x="560.0" y="103.5" text-anchor="middle" class="unit">5-band crossover split</text>
+<text x="560.0" y="121.5" text-anchor="middle" class="small">4 adjustable crossover points · phase-aligned</text>
+<path d="M560 137V154" class="bus"/>
+<path d="M126 154H994" class="bus"/>
+<path d="M126 154V176" class="audio"/>
+<circle cx="126" cy="154" r="3" fill="#535c63"/>
+<rect x="27" y="176" width="198" height="68" rx="5" class="box" style="fill:#e9eef6;stroke:#a9bcda"/>
+<text x="126.0" y="207.0" text-anchor="middle" class="unit">Band 1</text>
+<text x="126.0" y="225.0" text-anchor="middle" class="small">Independent processing</text>
+<path d="M126 244V268" class="bus"/>
+<path d="M343 154V176" class="audio"/>
+<circle cx="343" cy="154" r="3" fill="#535c63"/>
+<rect x="244" y="176" width="198" height="68" rx="5" class="box" style="fill:#ebf2ee;stroke:#99b5a2"/>
+<text x="343.0" y="207.0" text-anchor="middle" class="unit">Band 2</text>
+<text x="343.0" y="225.0" text-anchor="middle" class="small">Independent processing</text>
+<path d="M343 244V268" class="bus"/>
+<path d="M560 154V176" class="audio"/>
+<circle cx="560" cy="154" r="3" fill="#535c63"/>
+<rect x="461" y="176" width="198" height="68" rx="5" class="box" style="fill:#f7efd9;stroke:#d8bc7c"/>
+<text x="560.0" y="207.0" text-anchor="middle" class="unit">Band 3</text>
+<text x="560.0" y="225.0" text-anchor="middle" class="small">Independent processing</text>
+<path d="M560 244V268" class="bus"/>
+<path d="M777 154V176" class="audio"/>
+<circle cx="777" cy="154" r="3" fill="#535c63"/>
+<rect x="678" y="176" width="198" height="68" rx="5" class="box" style="fill:#f7e7e5;stroke:#d2a19b"/>
+<text x="777.0" y="207.0" text-anchor="middle" class="unit">Band 4</text>
+<text x="777.0" y="225.0" text-anchor="middle" class="small">Independent processing</text>
+<path d="M777 244V268" class="bus"/>
+<path d="M994 154V176" class="audio"/>
+<circle cx="994" cy="154" r="3" fill="#535c63"/>
+<rect x="895" y="176" width="198" height="68" rx="5" class="box" style="fill:#eae6f5;stroke:#b2a4d1"/>
+<text x="994.0" y="207.0" text-anchor="middle" class="unit">Band 5</text>
+<text x="994.0" y="225.0" text-anchor="middle" class="small">Independent processing</text>
+<path d="M994 244V268" class="bus"/>
+<path d="M126 268H994" class="bus"/>
+<path d="M126 268V286H120V300" class="audio"/>
+<circle cx="126" cy="268" r="3" fill="#535c63"/>
+<circle cx="343" cy="268" r="3" fill="#535c63"/>
+<circle cx="560" cy="268" r="3" fill="#535c63"/>
+<circle cx="777" cy="268" r="3" fill="#535c63"/>
+<circle cx="994" cy="268" r="3" fill="#535c63"/>
+<rect x="25" y="300" width="190" height="50" rx="5" class="box" style="fill:#fff;stroke:#b9c0c4"/>
+<text x="120.0" y="330.0" text-anchor="middle" class="unit">5-band summation</text>
+<path d="M215 325H255" class="audio"/>
+<rect x="255" y="300" width="170" height="50" rx="5" class="box" style="fill:#fff;stroke:#b9c0c4"/>
+<text x="340.0" y="330.0" text-anchor="middle" class="unit">Output Trim</text>
+<path d="M425 325H465" class="audio"/>
+<rect x="465" y="293" width="205" height="64" rx="5" class="box" style="fill:#fff;stroke:#b9c0c4"/>
+<text x="567.5" y="322.0" text-anchor="middle" class="unit">Limiter (optional)</text>
+<text x="567.5" y="340.0" text-anchor="middle" class="small">Linked peak gain · Ceiling</text>
+<path d="M670 325H712" class="audio"/>
+<rect x="712" y="300" width="190" height="50" rx="5" class="box" style="fill:#fff;stroke:#b9c0c4"/>
+<text x="807.0" y="330.0" text-anchor="middle" class="unit">DAW output</text>
+<path d="M902 325H924" class="control"/>
+<rect x="924" y="300" width="171" height="50" rx="5" class="box" style="fill:#f0f2f3;stroke:#b9c0c4"/>
+<text x="1009.5" y="322.0" text-anchor="middle" class="unit">FFT display</text>
+<text x="1009.5" y="340.0" text-anchor="middle" class="small">Output analysis</text>
+<text x="26" y="379" text-anchor="start" class="title">Per-band processing · same chain for Bands 1–5</text>
+<rect x="25" y="397" width="1070" height="228" rx="7" fill="#f0f2f3" stroke="#cdd2d5" stroke-width="1.2"/>
+<rect x="41" y="478" width="128" height="62" rx="5" class="box" style="fill:#fff;stroke:#b9c0c4"/>
+<text x="105.0" y="506.0" text-anchor="middle" class="unit">Band input</text>
+<text x="105.0" y="524.0" text-anchor="middle" class="small">Split signal</text>
+<path d="M169 509H195" class="audio"/>
+<rect x="195" y="478" width="185" height="62" rx="5" class="box" style="fill:#f8fafc;stroke:#b9c0c4"/>
+<text x="287.5" y="506.0" text-anchor="middle" class="unit">Phase blend</text>
+<text x="287.5" y="524.0" text-anchor="middle" class="small">Split / all-pass</text>
+<path d="M380 509H404" class="audio"/>
+<rect x="404" y="478" width="192" height="62" rx="5" class="box" style="fill:#f8fafc;stroke:#b9c0c4"/>
+<text x="500.0" y="506.0" text-anchor="middle" class="unit">Delay / Mix</text>
+<text x="500.0" y="524.0" text-anchor="middle" class="small">Phased / delayed</text>
+<text x="500" y="560" text-anchor="middle" class="small">0–50 ms · smoothed</text>
+<path d="M596 509H620" class="audio"/>
+<rect x="620" y="478" width="94" height="62" rx="5" class="box" style="fill:#fff;stroke:#b9c0c4"/>
+<text x="667.0" y="514.0" text-anchor="middle" class="unit">Trim</text>
+<path d="M714 509H740" class="audio"/>
+<rect x="740" y="478" width="132" height="62" rx="5" class="box" style="fill:#fff;stroke:#b9c0c4"/>
+<text x="806.0" y="506.0" text-anchor="middle" class="unit">Bypass</text>
+<text x="806.0" y="524.0" text-anchor="middle" class="small">Blend with split</text>
+<path d="M872 509H896" class="audio"/>
+<rect x="896" y="478" width="157" height="62" rx="5" class="box" style="fill:#fff;stroke:#b9c0c4"/>
+<text x="974.5" y="506.0" text-anchor="middle" class="unit">Solo / Mute</text>
+<text x="974.5" y="524.0" text-anchor="middle" class="small">Contribution</text>
+<circle cx="182" cy="509" r="3" fill="#535c63"/>
+<path d="M182 509V444H806V478" class="audio"/>
+<text x="493" y="435" text-anchor="middle" class="note">Original split signal · optional band bypass</text>
+<text x="56" y="588" text-anchor="start" class="note">Phase blends the split signal with an all-pass filtered copy. Mix blends the phased signal with its delayed copy.</text>
+<text x="56" y="608" text-anchor="start" class="note">Band bypass returns the unprocessed split signal; Solo / Mute determines the contribution to the band sum.</text>
+<path d="M1053 509H1081" class="audio"/>
+<text x="1070" y="529" text-anchor="middle" class="small">Σ</text>
+<path d="M44 658H94" class="audio"/>
+<text x="108" y="663" text-anchor="start" class="small">Audio signal</text>
+<path d="M255 658H305" class="control"/>
+<text x="318" y="663" text-anchor="start" class="small">Analysis / control</text>
+<text x="1095" y="663" text-anchor="end" class="small">Host bypass returns the original input.</text>
+</g></svg>
