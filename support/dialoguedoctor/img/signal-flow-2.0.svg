@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="866" viewBox="0 0 1120 866" role="img" aria-labelledby="title desc">
+<title id="title">Dialogue Doctor 2.0 – signal flow</title>
+<desc id="desc">DAW audio is classified into four exclusive sources. Each has separate repair and equalization, then aligned source levels are recombined, shared Noise Floor is applied, segment edits are finished and the output returns to the DAW. Timeline and local ASR are optional analysis and control paths, not audio processing stages.</desc>
+<defs>
+ <marker id="arrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 4L0 8Z" fill="#535c63"/></marker>
+ <marker id="controlArrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#7e8790"/></marker>
+ <style>
+ .base{font-family:Arial,Helvetica,sans-serif;fill:#26313a;font-size:16px}
+ .title{font-weight:700;font-size:19px}
+ .small{font-size:13px;fill:#505b65}
+ .box{fill:#fff;stroke:#b9c0c4;stroke-width:1.3}
+ .audio{fill:none;stroke:#535c63;stroke-width:2;marker-end:url(#arrow)}
+ .bus{fill:none;stroke:#535c63;stroke-width:2}
+ .control{fill:none;stroke:#7e8790;stroke-width:1.5;stroke-dasharray:5 5;marker-end:url(#controlArrow)}
+ .module{fill:#fff;stroke-width:1.2}
+ .lane{font-weight:700;font-size:17px}
+ .unit{font-size:15px;font-weight:600}
+ </style>
+</defs>
+<rect width="1120" height="866" fill="#f9faf9" rx="9"/>
+<g class="base">
+<rect x="380" y="18" width="360" height="45" rx="5" class="box"/>
+<text x="560.0" y="46.5" text-anchor="middle" class="unit">DAW track · Audio input</text>
+<path d="M560 63V82" class="audio"/>
+<rect x="380" y="82" width="360" height="53" rx="5" class="box"/>
+<text x="560.0" y="104" text-anchor="middle" class="title">Four-source detector</text>
+<text x="560.0" y="122" text-anchor="middle" class="small">Time-based classification</text>
+<path d="M560 135V154" class="audio"/>
+<rect x="380" y="154" width="360" height="53" rx="5" class="box"/>
+<text x="560.0" y="176" text-anchor="middle" class="title">Source assignment</text>
+<text x="560.0" y="194" text-anchor="middle" class="small">Automatic or edited in Timeline Mode</text>
+<rect x="801" y="18" width="286" height="49" rx="5" class="box" style="fill:#f0f2f3;stroke:#b9c0c4"/>
+<text x="944" y="39" text-anchor="middle" class="unit">Local ASR (optional)</text>
+<text x="944" y="56" text-anchor="middle" class="small">Captured audio → transcript</text>
+<path d="M740 40H801" class="control"/>
+<rect x="801" y="91" width="286" height="92" rx="5" class="box" style="fill:#f0f2f3;stroke:#b9c0c4"/>
+<text x="944" y="114" text-anchor="middle" class="unit">Timeline &amp; custom lanes</text>
+<text x="944" y="137" text-anchor="middle" class="small">Review · reassign · split / join</text>
+<text x="944" y="158" text-anchor="middle" class="small">Per-lane processing settings</text>
+<path d="M944 67V91" class="control"/>
+<path d="M740 115H801" class="control"/>
+<path d="M801 172H740" class="control"/>
+<path d="M380 40H13V736H380" class="control"/>
+<text x="26" y="85" text-anchor="start" class="small">Dry reference</text>
+<path d="M560 207V232" class="bus"/>
+<path d="M162 232H957" class="bus"/>
+<path d="M162 232V250" class="audio"/>
+<rect x="34" y="250" width="256" height="287" rx="7" class="box" style="fill:#f9edd4;stroke:#b17c2a"/>
+<text x="162" y="276" text-anchor="middle" class="lane">Sibilance</text>
+<path d="M162 286V300" class="audio"/>
+<rect x="49" y="300" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#b17c2a"/>
+<text x="162" y="325" text-anchor="middle" class="unit">Harsh Moderator</text>
+<path d="M162 339V352" class="audio"/>
+<rect x="49" y="352" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#b17c2a"/>
+<text x="162" y="377" text-anchor="middle" class="unit">Low Resonance</text>
+<path d="M162 391V404" class="audio"/>
+<rect x="49" y="404" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#b17c2a"/>
+<text x="162" y="429" text-anchor="middle" class="unit">Sib Cleanup</text>
+<path d="M162 443V456" class="audio"/>
+<rect x="49" y="456" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#b17c2a"/>
+<text x="162" y="481" text-anchor="middle" class="unit">EQ</text>
+<path d="M162 495V537" class="bus"/>
+<path d="M162 537V565" class="audio"/>
+<rect x="34" y="565" width="256" height="53" rx="5" class="box" style="fill:#fff;stroke:#b9c0c4"/>
+<text x="162" y="587" text-anchor="middle" class="unit">Level / Mute / Balance</text>
+<text x="162" y="605" text-anchor="middle" class="small">Delay alignment</text>
+<path d="M162 618V635" class="bus"/>
+<path d="M427 232V250" class="audio"/>
+<rect x="299" y="250" width="256" height="287" rx="7" class="box" style="fill:#e5ebf3;stroke:#7086a0"/>
+<text x="427" y="276" text-anchor="middle" class="lane">Residual</text>
+<path d="M427 286V322" class="audio"/>
+<rect x="314" y="322" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#7086a0"/>
+<text x="427" y="347" text-anchor="middle" class="unit">Lip Click Repair</text>
+<path d="M427 361V374" class="audio"/>
+<rect x="314" y="374" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#7086a0"/>
+<text x="427" y="399" text-anchor="middle" class="unit">Vowel / Throat Smooth</text>
+<path d="M427 413V426" class="audio"/>
+<rect x="314" y="426" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#7086a0"/>
+<text x="427" y="451" text-anchor="middle" class="unit">EQ</text>
+<path d="M427 465V537" class="bus"/>
+<path d="M427 537V565" class="audio"/>
+<rect x="299" y="565" width="256" height="53" rx="5" class="box" style="fill:#fff;stroke:#b9c0c4"/>
+<text x="427" y="587" text-anchor="middle" class="unit">Level / Mute / Balance</text>
+<text x="427" y="605" text-anchor="middle" class="small">Delay alignment</text>
+<path d="M427 618V635" class="bus"/>
+<path d="M692 232V250" class="audio"/>
+<rect x="564" y="250" width="256" height="287" rx="7" class="box" style="fill:#eee7f6;stroke:#8261ad"/>
+<text x="692" y="276" text-anchor="middle" class="lane">Consonant</text>
+<path d="M692 286V344" class="audio"/>
+<rect x="579" y="344" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#8261ad"/>
+<text x="692" y="369" text-anchor="middle" class="unit">Low Resonance Repair</text>
+<path d="M692 383V396" class="audio"/>
+<rect x="579" y="396" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#8261ad"/>
+<text x="692" y="421" text-anchor="middle" class="unit">EQ</text>
+<path d="M692 435V537" class="bus"/>
+<path d="M692 537V565" class="audio"/>
+<rect x="564" y="565" width="256" height="53" rx="5" class="box" style="fill:#fff;stroke:#b9c0c4"/>
+<text x="692" y="587" text-anchor="middle" class="unit">Level / Mute / Balance</text>
+<text x="692" y="605" text-anchor="middle" class="small">Delay alignment</text>
+<path d="M692 618V635" class="bus"/>
+<path d="M957 232V250" class="audio"/>
+<rect x="829" y="250" width="256" height="287" rx="7" class="box" style="fill:#e1f1ef;stroke:#258878"/>
+<text x="957" y="276" text-anchor="middle" class="lane">Breath</text>
+<path d="M957 286V322" class="audio"/>
+<rect x="844" y="322" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#258878"/>
+<text x="957" y="347" text-anchor="middle" class="unit">Click Repair</text>
+<path d="M957 361V374" class="audio"/>
+<rect x="844" y="374" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#258878"/>
+<text x="957" y="399" text-anchor="middle" class="unit">Low Thump</text>
+<path d="M957 413V426" class="audio"/>
+<rect x="844" y="426" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#258878"/>
+<text x="957" y="451" text-anchor="middle" class="unit">EQ</text>
+<path d="M957 465V537" class="bus"/>
+<path d="M957 537V565" class="audio"/>
+<rect x="829" y="565" width="256" height="53" rx="5" class="box" style="fill:#fff;stroke:#b9c0c4"/>
+<text x="957" y="587" text-anchor="middle" class="unit">Level / Mute / Balance</text>
+<text x="957" y="605" text-anchor="middle" class="small">Delay alignment</text>
+<path d="M957 618V635" class="bus"/>
+<path d="M162 635H957" class="bus"/>
+<path d="M560 635V648" class="audio"/>
+<rect x="380" y="648" width="360" height="45" rx="5" class="box"/>
+<text x="560.0" y="676.5" text-anchor="middle" class="unit">Four-source mix</text>
+<path d="M560 693V710" class="audio"/>
+<rect x="380" y="710" width="360" height="53" rx="5" class="box"/>
+<text x="560.0" y="732" text-anchor="middle" class="title">Shared Noise Floor</text>
+<text x="560.0" y="750" text-anchor="middle" class="small">Per-source send · aligned dry reference</text>
+<path d="M560 763V779" class="audio"/>
+<rect x="380" y="779" width="360" height="49" rx="5" class="box"/>
+<text x="560.0" y="801" text-anchor="middle" class="title">Segment gain / amount / fades</text>
+<text x="560.0" y="819" text-anchor="middle" class="small">Timeline edits and Mute lane</text>
+<path d="M560 828V845" class="audio"/>
+<text x="560" y="858" text-anchor="middle" class="unit">DAW output</text>
+<path d="M39 820H89" class="audio"/>
+<text x="101" y="825" text-anchor="start" class="small">Audio signal</text>
+<path d="M39 845H89" class="control"/>
+<text x="101" y="850" text-anchor="start" class="small">Analysis / reference / control</text>
+</g></svg>

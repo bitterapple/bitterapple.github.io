@@ -1,0 +1,52 @@
+{
+  "en": {
+    "title": "Signal flow",
+    "caption": "The detector assigns audio to one of four processing paths. The paths have independent repair and EQ before they are aligned and mixed. Timeline editing and optional local ASR are shown as analysis and control paths.",
+    "expand": "View full-size diagram"
+  },
+  "ja": {
+    "title": "信号の流れ",
+    "caption": "検出器が音声を4系統に分類し、各系統で個別の修復とEQを行います。その後、遅延を揃えて合成します。Timeline編集と任意のローカルASRは解析・制御の経路です。",
+    "expand": "図を拡大する"
+  },
+  "de": {
+    "title": "Signalfluss",
+    "caption": "Der Detektor ordnet Audio einem von vier Bearbeitungspfaden zu. Jeder Pfad hat eigene Reparatur und EQ; anschließend werden die Pfade zeitlich ausgerichtet und gemischt. Timeline-Bearbeitung und optionale lokale ASR dienen der Analyse und Steuerung.",
+    "expand": "Diagramm in voller Größe"
+  },
+  "fr": {
+    "title": "Flux du signal",
+    "caption": "Le détecteur répartit le signal entre quatre voies de traitement. Chaque voie possède ses propres corrections et son égalisation, puis les voies sont synchronisées et mixées. L’édition de la timeline et la reconnaissance vocale locale optionnelle servent à l’analyse et au contrôle.",
+    "expand": "Afficher le schéma en grand"
+  },
+  "es": {
+    "title": "Flujo de señal",
+    "caption": "El detector asigna el audio a una de cuatro rutas de procesamiento. Cada ruta tiene reparación y ecualización independientes antes de alinearse y mezclarse. La edición de la línea de tiempo y el ASR local opcional son rutas de análisis y control.",
+    "expand": "Ver diagrama a tamaño completo"
+  },
+  "pt": {
+    "title": "Fluxo do sinal",
+    "caption": "O detector atribui o áudio a um de quatro caminhos de processamento. Cada caminho tem reparo e equalização independentes antes do alinhamento e da mixagem. A edição da linha do tempo e o ASR local opcional são caminhos de análise e controle.",
+    "expand": "Ver diagrama em tamanho real"
+  },
+  "ru": {
+    "title": "Схема прохождения сигнала",
+    "caption": "Детектор распределяет аудио по четырём трактам обработки. В каждом действуют независимые коррекция и эквализация, затем тракты выравниваются и смешиваются. Редактирование временной шкалы и необязательное локальное ASR относятся к анализу и управлению.",
+    "expand": "Открыть схему в полном размере"
+  },
+  "ko": {
+    "title": "신호 흐름",
+    "caption": "검출기는 오디오를 네 개의 처리 경로 중 하나로 분류합니다. 각 경로는 독립적인 복원 및 EQ를 거친 뒤 지연을 맞추고 믹싱됩니다. 타임라인 편집과 선택적 로컬 ASR은 분석 및 제어 경로입니다.",
+    "expand": "다이어그램 크게 보기"
+  },
+  "zh-Hans": {
+    "title": "信号流程",
+    "caption": "检测器将音频分配到四条处理路径之一。每条路径独立修复和均衡，然后对齐并混合。时间轴编辑与可选的本地 ASR 属于分析和控制路径。",
+    "expand": "查看完整尺寸流程图"
+  },
+  "zh-Hant": {
+    "title": "訊號流程",
+    "caption": "偵測器將音訊分配到四條處理路徑之一。各路徑獨立修復與等化，接著對齊並混合。時間軸編輯與選用的本機 ASR 屬於分析及控制路徑。",
+    "expand": "查看完整尺寸流程圖"
+  }
+}
