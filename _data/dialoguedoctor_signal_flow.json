@@ -2,51 +2,111 @@
   "en": {
     "title": "Signal flow",
     "caption": "The detector assigns audio to one of four processing paths. The paths have independent repair and EQ before they are aligned and mixed. Timeline editing and optional local ASR are shown as analysis and control paths.",
-    "expand": "View full-size diagram"
+    "expand": "View full-size diagram",
+    "definition_title": "New in 2.1 · Definition — Formant Shaper",
+    "definition_intro": "Voiced speech contains harmonic ridges shaped by the formants, with diffuse energy sometimes filling the gaps. Definition reduces inter-harmonic haze while aiming to preserve the ridges and natural vocal character.",
+    "definition_before": "Before: diffuse energy between harmonic ridges.",
+    "definition_after": "After: the same ridge structure, with less energy between the ridges.",
+    "definition_note": "Conceptual spectrogram, not a measured before/after recording. Both panels use the same scale.",
+    "definition_location": "Definition sits in the Residual path, before EQ. Adjust Amount to control intensity. Available in supported macOS 48/96 kHz configurations."
   },
   "ja": {
     "title": "信号の流れ",
     "caption": "検出器が音声を4系統に分類し、各系統で個別の修復とEQを行います。その後、遅延を揃えて合成します。Timeline編集と任意のローカルASRは解析・制御の経路です。",
-    "expand": "図を拡大する"
+    "expand": "図を拡大する",
+    "definition_title": "2.1の新機能 · Definition（フォルマントシェイパー）",
+    "definition_intro": "母音などの有声音には、フォルマントによって形作られた倍音の筋があります。Definitionはその筋の間に広がるモヤ状の成分を抑え、声の本来の倍音構造や自然な響きをできるだけ保ちます。",
+    "definition_before": "処理前：倍音の筋の間にモヤが広がる。",
+    "definition_after": "処理後：倍音の筋を保ちながら、間のモヤを低減。",
+    "definition_note": "同一スケールの模式スペクトログラムです。実音源の測定結果ではありません。",
+    "definition_location": "ResidualのEQ前に配置されています。Amountで処理量を調整できます。対応するmacOSの48/96 kHz構成で利用できます。"
   },
   "de": {
     "title": "Signalfluss",
     "caption": "Der Detektor ordnet Audio einem von vier Bearbeitungspfaden zu. Jeder Pfad hat eigene Reparatur und EQ; anschließend werden die Pfade zeitlich ausgerichtet und gemischt. Timeline-Bearbeitung und optionale lokale ASR dienen der Analyse und Steuerung.",
-    "expand": "Diagramm in voller Größe"
+    "expand": "Diagramm in voller Größe",
+    "definition_title": "Neu in 2.1 · Definition – Formant Shaper",
+    "definition_intro": "Stimmhafte Sprache enthält durch Formanten geprägte Harmonische. Definition reduziert diffuse Energie zwischen ihnen und soll die natürliche Stimmstruktur erhalten.",
+    "definition_before": "Vorher: diffuse Energie zwischen den Harmonischen.",
+    "definition_after": "Nachher: gleiche harmonische Struktur, weniger Energie dazwischen.",
+    "definition_note": "Schematisches Spektrogramm, keine Messaufnahme. Beide Felder nutzen dieselbe Skala.",
+    "definition_location": "Definition liegt im Residual-Pfad vor dem EQ. Amount regelt die Stärke. Verfügbar in unterstützten macOS-Konfigurationen mit 48/96 kHz."
   },
   "fr": {
     "title": "Flux du signal",
     "caption": "Le détecteur répartit le signal entre quatre voies de traitement. Chaque voie possède ses propres corrections et son égalisation, puis les voies sont synchronisées et mixées. L’édition de la timeline et la reconnaissance vocale locale optionnelle servent à l’analyse et au contrôle.",
-    "expand": "Afficher le schéma en grand"
+    "expand": "Afficher le schéma en grand",
+    "definition_title": "Nouveau dans 2.1 · Definition — Formant Shaper",
+    "definition_intro": "La voix voisée contient des harmoniques structurées par les formants. Definition atténue l’énergie diffuse entre ces harmoniques afin de préserver la structure et le caractère naturel de la voix.",
+    "definition_before": "Avant : énergie diffuse entre les harmoniques.",
+    "definition_after": "Après : même structure harmonique, moins d’énergie entre les harmoniques.",
+    "definition_note": "Spectrogramme schématique, pas une mesure réelle. Les deux panneaux utilisent la même échelle.",
+    "definition_location": "Definition se trouve dans la voie Residual, avant l’EQ. Amount règle l’intensité. Disponible sur les configurations macOS 48/96 kHz prises en charge."
   },
   "es": {
     "title": "Flujo de señal",
     "caption": "El detector asigna el audio a una de cuatro rutas de procesamiento. Cada ruta tiene reparación y ecualización independientes antes de alinearse y mezclarse. La edición de la línea de tiempo y el ASR local opcional son rutas de análisis y control.",
-    "expand": "Ver diagrama a tamaño completo"
+    "expand": "Ver diagrama a tamaño completo",
+    "definition_title": "Nuevo en 2.1 · Definition — Formant Shaper",
+    "definition_intro": "La voz sonora contiene armónicos moldeados por los formantes. Definition reduce la energía difusa entre ellos con el objetivo de conservar la estructura y el carácter natural de la voz.",
+    "definition_before": "Antes: energía difusa entre los armónicos.",
+    "definition_after": "Después: misma estructura armónica, menos energía entre los armónicos.",
+    "definition_note": "Espectrograma esquemático, no una medición real. Ambos paneles usan la misma escala.",
+    "definition_location": "Definition se encuentra en la ruta Residual antes del EQ. Amount regula la intensidad. Disponible en configuraciones macOS compatibles de 48/96 kHz."
   },
   "pt": {
     "title": "Fluxo do sinal",
     "caption": "O detector atribui o áudio a um de quatro caminhos de processamento. Cada caminho tem reparo e equalização independentes antes do alinhamento e da mixagem. A edição da linha do tempo e o ASR local opcional são caminhos de análise e controle.",
-    "expand": "Ver diagrama em tamanho real"
+    "expand": "Ver diagrama em tamanho real",
+    "definition_title": "Novo na 2.1 · Definition — Formant Shaper",
+    "definition_intro": "A voz sonora contém harmônicos moldados pelos formantes. Definition reduz a energia difusa entre eles para preservar a estrutura e o caráter natural da voz.",
+    "definition_before": "Antes: energia difusa entre os harmônicos.",
+    "definition_after": "Depois: mesma estrutura harmônica, menos energia entre os harmônicos.",
+    "definition_note": "Espectrograma esquemático, não uma medição real. Os dois painéis usam a mesma escala.",
+    "definition_location": "Definition fica no caminho Residual antes do EQ. Amount ajusta a intensidade. Disponível em configurações macOS de 48/96 kHz compatíveis."
   },
   "ru": {
     "title": "Схема прохождения сигнала",
     "caption": "Детектор распределяет аудио по четырём трактам обработки. В каждом действуют независимые коррекция и эквализация, затем тракты выравниваются и смешиваются. Редактирование временной шкалы и необязательное локальное ASR относятся к анализу и управлению.",
-    "expand": "Открыть схему в полном размере"
+    "expand": "Открыть схему в полном размере",
+    "definition_title": "Новое в 2.1 · Definition — Formant Shaper",
+    "definition_intro": "Звонкая речь содержит гармоники, сформированные формантами. Definition уменьшает рассеянную энергию между гармониками, стремясь сохранить естественную структуру и тембр голоса.",
+    "definition_before": "До: рассеянная энергия между гармониками.",
+    "definition_after": "После: та же гармоническая структура, меньше энергии между гармониками.",
+    "definition_note": "Схематическая спектрограмма, не результат измерения. Масштаб обеих панелей одинаков.",
+    "definition_location": "Definition расположен в тракте Residual перед EQ. Amount регулирует интенсивность. Доступно в поддерживаемых конфигурациях macOS 48/96 кГц."
   },
   "ko": {
     "title": "신호 흐름",
     "caption": "검출기는 오디오를 네 개의 처리 경로 중 하나로 분류합니다. 각 경로는 독립적인 복원 및 EQ를 거친 뒤 지연을 맞추고 믹싱됩니다. 타임라인 편집과 선택적 로컬 ASR은 분석 및 제어 경로입니다.",
-    "expand": "다이어그램 크게 보기"
+    "expand": "다이어그램 크게 보기",
+    "definition_title": "2.1의 새로운 기능 · Definition — Formant Shaper",
+    "definition_intro": "유성음에는 포먼트에 의해 형성된 배음의 줄무늬가 있습니다. Definition은 배음 사이의 흐릿한 에너지를 줄여 자연스러운 음성 구조와 음색을 최대한 유지합니다.",
+    "definition_before": "처리 전: 배음 사이에 퍼진 에너지.",
+    "definition_after": "처리 후: 배음 구조는 유지하고 사이의 에너지를 감소.",
+    "definition_note": "실측이 아닌 개념 스펙트로그램입니다. 두 패널은 동일한 스케일을 사용합니다.",
+    "definition_location": "Definition은 Residual 경로의 EQ 앞에 배치됩니다. Amount로 강도를 조절합니다. 지원되는 macOS 48/96 kHz 구성에서 사용 가능합니다."
   },
   "zh-Hans": {
     "title": "信号流程",
     "caption": "检测器将音频分配到四条处理路径之一。每条路径独立修复和均衡，然后对齐并混合。时间轴编辑与可选的本地 ASR 属于分析和控制路径。",
-    "expand": "查看完整尺寸流程图"
+    "expand": "查看完整尺寸流程图",
+    "definition_title": "2.1 新功能 · Definition — 共振峰整形",
+    "definition_intro": "浊音中的谐波条纹由共振峰塑造。Definition 减少谐波之间的弥散能量，尽量保留自然的声音结构和音色。",
+    "definition_before": "处理前：谐波条纹之间存在弥散能量。",
+    "definition_after": "处理后：保留谐波结构，减少条纹之间的能量。",
+    "definition_note": "概念频谱图，并非实际测量。两幅图使用相同的刻度。",
+    "definition_location": "Definition 位于 Residual 路径的 EQ 之前。使用 Amount 调节强度。适用于受支持的 macOS 48/96 kHz 配置。"
   },
   "zh-Hant": {
     "title": "訊號流程",
     "caption": "偵測器將音訊分配到四條處理路徑之一。各路徑獨立修復與等化，接著對齊並混合。時間軸編輯與選用的本機 ASR 屬於分析及控制路徑。",
-    "expand": "查看完整尺寸流程圖"
+    "expand": "查看完整尺寸流程圖",
+    "definition_title": "2.1 新功能 · Definition — 共振峰整形",
+    "definition_intro": "濁音中的諧波條紋由共振峰塑造。Definition 減少諧波之間的瀰散能量，盡量保留自然的聲音結構與音色。",
+    "definition_before": "處理前：諧波條紋之間存在瀰散能量。",
+    "definition_after": "處理後：保留諧波結構，減少條紋之間的能量。",
+    "definition_note": "概念頻譜圖，並非實際量測。兩幅圖使用相同刻度。",
+    "definition_location": "Definition 位於 Residual 路徑的 EQ 之前。使用 Amount 調整強度。適用於受支援的 macOS 48/96 kHz 設定。"
   }
 }

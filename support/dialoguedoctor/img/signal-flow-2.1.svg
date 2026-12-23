@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="866" viewBox="0 0 1120 866" role="img" aria-labelledby="title desc">
 <title id="title">Dialogue Doctor 2.1 – signal flow</title>
-<desc id="desc">DAW audio is classified into four exclusive sources. Each has separate repair and equalization, including Definition on supported macOS Residual configurations; aligned source levels are recombined, shared Noise Floor is applied, segment edits are finished and the output returns to the DAW. Timeline and local ASR are optional analysis and control paths, not audio processing stages.</desc>
+<desc id="desc">DAW audio is classified into four exclusive sources. Each has separate repair and equalization, including Definition Formant Shaper (inter-harmonic haze reduction) before EQ on supported macOS Residual configurations; aligned source levels are recombined, shared Noise Floor is applied, segment edits are finished and the output returns to the DAW. Timeline and local ASR are optional analysis and control paths, not audio processing stages.</desc>
 <defs>
  <marker id="arrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 4L0 8Z" fill="#535c63"/></marker>
  <marker id="controlArrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#7e8790"/></marker>
@@ -75,8 +75,9 @@
 <rect x="314" y="352" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#7086a0"/>
 <text x="427" y="377" text-anchor="middle" class="unit">Vowel / Throat Smooth</text>
 <path d="M427 391V404" class="audio"/>
-<rect x="314" y="404" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#7086a0"/>
-<text x="427" y="429" text-anchor="middle" class="unit">Definition (macOS)</text>
+<rect x="314" y="404" width="226" height="39" rx="4" class="module" style="fill:#d7f0e7;stroke:#26836a;stroke-width:1.8"/>
+<text x="427" y="421" text-anchor="middle" class="unit">Definition (macOS)</text>
+<text x="427" y="436" text-anchor="middle" class="small" style="fill:#176a55;font-size:12px">Formant Shaper · Haze reduction</text>
 <path d="M427 443V456" class="audio"/>
 <rect x="314" y="456" width="226" height="39" rx="4" class="module" style="fill:#fff;stroke:#7086a0"/>
 <text x="427" y="481" text-anchor="middle" class="unit">EQ</text>
