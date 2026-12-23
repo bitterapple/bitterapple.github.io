@@ -64,9 +64,9 @@
   summary: Free dialogue cleanup plug-in with four-source processing, editable timeline and custom lanes, local speech recognition and Live Mode.
   icon: /support/dialoguedoctor/img/icon.jpg
   url: /support/dialoguedoctor/
-  latest_order: -211
-  latest_date: "2026-12-18"
-  latest_summary: "Redesigned dialogue cleanup with separate lanes for sibilance, residual noise, consonants and breaths. First preview after an edit prepares faster."
+  latest_order: -212
+  latest_date: "2026-12-24"
+  latest_summary: "Version 2.1.0 fixes a macOS speech recognition launch issue that could cause a burst of noise or AAE -9173 when stopping Pro Tools. Adds macOS Definition before EQ on supported configurations, per-lane Solo and Bypass, and gentler default vowel processing."
 
 - slug: texturematch
   title: TextureMatch

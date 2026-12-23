@@ -16,7 +16,7 @@ favicon: "/support/dialoguedoctor/img/icon.jpg"
           </div>
           <div class="card" style="margin:0">
             <h3>Residual</h3>
-            <p class="muted">Treat the remaining voice with Lip Click repair, Vowel / Throat Smooth and EQ. Reduce mouth clicks and roughness in voiced sounds while preserving the character of the speaker.</p>
+            <p class="muted">Treat the remaining voice with Lip Click repair, Vowel / Throat Smooth and EQ. On macOS, Definition reduces inter-harmonic roughness before EQ in supported 48 or 96 kHz configurations; use Amount to adjust its strength.</p>
           </div>
           <div class="card" style="margin:0">
             <h3>Consonant</h3>
@@ -40,7 +40,7 @@ favicon: "/support/dialoguedoctor/img/icon.jpg"
           </div>
           <div class="card" style="margin:0">
             <h3>Custom lanes — Residual 2 and beyond</h3>
-            <p class="muted">Copy an existing source lane, give it a new name and set its processing separately. For example, move only troublesome vowel segments to Residual 2, leaving the original Residual lane with gentler settings. Custom lanes can also be created from Sibilance, Consonant or Breath.</p>
+            <p class="muted">Copy an existing source lane, give it a new name and set its processing separately. For example, move only troublesome vowel segments to Residual 2, leaving the original Residual lane with gentler settings. Custom lanes can also be created from Sibilance, Consonant or Breath. Solo isolates a lane for monitoring; Bypass plays the aligned original audio for that lane without its processing.</p>
           </div>
           <div class="card" style="margin:0">
             <h3>Final Mix</h3>
@@ -62,6 +62,13 @@ favicon: "/support/dialoguedoctor/img/icon.jpg"
 
 <section class="section" id="release-history">
         {% include plugin-release-entry.html slug="dialoguedoctor" %}
+        <div class="card" style="margin:0 0 14px">
+          <div class="muted" style="font-size:13px">
+            <strong>2.0.0</strong>
+            <span style="opacity:0.6;padding:0 6px">•</span>
+            <span>Redesigned dialogue cleanup with separate lanes for sibilance, residual noise, consonants and breaths. First preview after an edit prepares faster.</span>
+          </div>
+        </div>
         <div class="card" style="margin:0">
           <div class="muted" style="font-size:13px">
             <strong>1.5.1</strong>

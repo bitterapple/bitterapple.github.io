@@ -21,13 +21,13 @@
     },
     "dialoguedoctor": {
       "name": "DialogueDoctor",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "images": [
         "/support/dialoguedoctor/img/trace-20261217.png"
       ],
       "mac_route": "/download/dialoguedoctor/macos/",
       "win_route": "/download/dialoguedoctor/windows-vst3/",
-      "mac_min": "11"
+      "mac_min": "14"
     },
     "distance": {
       "name": "Distance",
