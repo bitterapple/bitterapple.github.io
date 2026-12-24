@@ -35,7 +35,7 @@
     "Please include your OS, host version, and a short description or screenshot of the issue."
   ],
   "source_summary": "Free dialogue cleanup plug-in with four-source processing, editable timeline and custom lanes, local speech recognition and Live Mode.",
-  "source_update": "Version 2.1.0 fixes a macOS speech recognition launch issue that could cause a burst of noise or AAE -9173 when stopping Pro Tools. Adds macOS Definition before EQ on supported configurations, per-lane Solo and Bypass, and gentler default vowel processing.",
+  "source_update": "Version 2.2.0 adds Nasal Noise Remover with Show Mask and a unified Lane DSP / Global DSP panel on macOS and Windows. DAW Locate via MMC or MTC and Definition are available on macOS.",
   "locales": {
     "ja": [
       "4つのSourceに分類してセリフを整える",

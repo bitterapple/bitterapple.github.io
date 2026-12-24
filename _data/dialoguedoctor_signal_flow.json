@@ -8,7 +8,36 @@
     "definition_before": "Before: diffuse energy between harmonic ridges.",
     "definition_after": "After: the same ridge structure, with less energy between the ridges.",
     "definition_note": "Measured spectrogram of a synthetic voiced signal with added noise, processed by the Definition DSP alone (48 kHz, designated Residual region). Both panels use identical scales. Actual recordings and Amount settings may give different results.",
-    "definition_location": "Definition sits in the Residual path, before EQ. Adjust Amount to control intensity. Available in supported macOS 48/96 kHz configurations."
+    "definition_location": "Definition sits in the Residual path, before EQ. Adjust Amount to control intensity. Available in supported macOS 48/96 kHz configurations.",
+    "nasal_title": "New in 2.2 · Nasal Noise Remover",
+    "nasal_intro": "Reduces unwanted nasal-like noise in Timeline playback while aiming to retain natural speech. Open Global DSP and select Nasal Noise Remover; enable it and adjust Sensitivity and Amount. It is off by default. Noise Floor also lives in Global DSP.",
+    "locate_title": "DAW Locate from the minimap or transcript",
+    "locate_intro": "On macOS, select PTSL, MMC or MTC in Settings → DAW Locate. MMC device ID defaults to 127 (all devices) and can be changed; configure a dedicated MIDI input in the host. MMC Locate has been tested in Pro Tools; other hosts depend on their support and settings.",
+    "history_21": "Version 2.1.0 fixes a macOS speech recognition launch issue that could cause a burst of noise or AAE -9173 when stopping Pro Tools. Adds macOS Definition before EQ on supported configurations, per-lane Solo and Bypass, and gentler default vowel processing.",
+    "guide_title": "How to locate in your DAW (macOS)",
+    "guide_setup": "1. Configure Dialogue Doctor and Pro Tools",
+    "guide_steps": [
+      "Insert Dialogue Doctor on an audio track in Timeline Mode. Play the desired passage to capture its timeline, then stop.",
+      "In the plug-in, open Settings → DAW Locate → MMC Locate. This creates a virtual MIDI source named DialogueDoctor Locate (Pro Tools), or the corresponding host name shown in the menu.",
+      "In Pro Tools, open Setup → MIDI → Input Devices and enable the DialogueDoctor Locate source. Leave unrelated device settings unchanged.",
+      "Open Setup → Peripherals → Machine Control. In MIDI Machine Control Remote (Slave), check Enable and set the ID to 127. If using a specific ID instead, match Settings → DAW Locate → MIDI device ID in Dialogue Doctor. Do not enable MMC Master or change synchronization sources for this setup."
+    ],
+    "guide_use": "2. Jump to the desired position",
+    "guide_actions": [
+      "Minimap: hold Command (⌘) and click a position in the small overview at the top of the timeline, next to Follow. A normal click only navigates within the plug-in.",
+      "ASR: right-click a recognized word in the Transcript row and select Locate in DAW. You can use Find to narrow the transcript first. The cursor moves to the start of the selected word.",
+      "The plug-in sends a position command only after playback or recording has stopped. It does not start playback, select a region, or edit audio."
+    ],
+    "guide_clock": "3. Timecode and other hosts",
+    "guide_clock_text": "Pro Tools supplies the session start timecode and frame rate when available. If the position is offset or the status asks for timecode, choose Settings → DAW Locate → Set session start timecode… and enter the DAW session start (not the current cursor) in HH:MM:SS:FF.SS, with the matching frame rate (24, 25, 29.97 DF or 30). For example, a 30 fps session starting at 01:00:00:00 uses 01:00:00:00.00. Manual timecode applies to this session only; Use host timecode clears it. Other hosts require explicit session timecode. MMC supports subframes, while MTC Full Frame rounds to a frame; actual DAW precision varies.",
+    "guide_hosts": [
+      "Pro Tools Studio / Ultimate: MMC Locate, as above (verified in Pro Tools 2023.3). PTSL (Pro Tools) remains an alternative where the required host scripting commands are supported.",
+      "Logic Pro: select MTC Full Frame in Dialogue Doctor; in Logic, open File → Project Settings → Synchronization → MIDI and enable Listen to MIDI Machine Control (MMC) input. Apple documents Full Frame relocation while stopped.",
+      "REAPER: select MMC Locate and enable the dedicated MIDI input for control messages in Preferences → Audio → MIDI Devices.",
+      "Cubase / Nuendo: select MMC Locate and enable MMC slave under Transport synchronization / Machine Control, using the dedicated source as MMC Input and a matching ID."
+    ],
+    "guide_limit": "Logic, REAPER and Cubase/Nuendo are documented host-side setup candidates, not yet end-to-end verified with Dialogue Doctor; other hosts, unsupported timecode formats and Live Mode are not supported by this Locate implementation. If MIDI: sent appears but the cursor does not move, check the host input, MMC Remote/Slave settings, ID and timecode. No external MIDI hardware or IAC loopback is required on macOS.",
+    "nasal_mask_intro": "Enable Show Mask in Nasal Noise Remover to see the positions where processing actually changed the audio, in 5 ms cells. Play the passage first. Purple bands are the applied mask, not predicted future edits. Changing sensitivity or amount clears the old witness; replay to refresh it. The bounded history covers approximately 43 minutes 41 seconds of source timeline cells."
   },
   "ja": {
     "title": "信号の流れ",
@@ -19,7 +48,36 @@
     "definition_before": "処理前：倍音の筋の間にモヤが広がる。",
     "definition_after": "処理後：倍音の筋を保ちながら、間のモヤを低減。",
     "definition_note": "合成有声音にノイズを加え、DefinitionのDSPのみを適用した実測スペクトログラムです（48 kHz、Residual区間を指定）。両図は同一スケールです。実際の録音素材やAmountにより効果は異なります。",
-    "definition_location": "ResidualのEQ前に配置されています。Amountで処理量を調整できます。対応するmacOSの48/96 kHz構成で利用できます。"
+    "definition_location": "ResidualのEQ前に配置されています。Amountで処理量を調整できます。対応するmacOSの48/96 kHz構成で利用できます。",
+    "nasal_title": "2.2の新機能 · Nasal Noise Remover",
+    "nasal_intro": "Timeline再生で、自然な発話を保ちながら不要な鼻音状ノイズを抑えます。Global DSPでNasal Noise Removerを選び、有効にしてSensitivityとAmountを調整します。初期状態はOFFです。Noise FloorもGlobal DSPに移動しました。",
+    "locate_title": "ミニマップ・文字起こしからDAWロケート",
+    "locate_intro": "macOSではSettings → DAW LocateでPTSL、MMC、MTCを選択できます。MMCデバイスIDは初期値127（全デバイス）で変更可能です。ホスト側で専用MIDI入力を設定してください。MMCはPro Toolsで実機確認済みで、ほかのDAWは対応状況と設定に依存します。",
+    "history_21": "バージョン2.1.0では、macOSの音声認識起動処理を修正し、Pro Tools停止時にノイズやAAE -9173が発生する問題に対処しました。macOSの対応構成でEQ前のDefinitionを追加し、レーン別Solo・Bypassを追加し、母音処理の初期値を穏やかにしました。",
+    "guide_title": "DAWロケートの設定・操作方法（macOS）",
+    "guide_setup": "1. Dialogue DoctorとPro Toolsを設定",
+    "guide_steps": [
+      "オーディオトラックにDialogue Doctorをインサートし、Timeline Modeで対象箇所を再生して波形を取り込んだら停止します。",
+      "プラグインのSettings → DAW Locate → MMC Locateを選択します。DialogueDoctor Locate (Pro Tools)という仮想MIDI入力が作られます（名称はホストにより異なり、同メニューの末尾で確認できます）。",
+      "Pro ToolsのSetup → MIDI → Input Devicesを開き、DialogueDoctor Locateの入力にチェックを入れます。ほかのMIDIデバイスは変更しません。",
+      "Setup → Peripherals → Machine Controlを開き、MIDI Machine Control Remote (Slave)のEnableにチェックを入れ、IDを127に設定します。個別IDを使う場合はDialogue DoctorのSettings → DAW Locate → MIDI device IDと揃えます。この設定のためにMMC Masterを有効にしたり同期ソースを切り替えたりする必要はありません。"
+    ],
+    "guide_use": "2. 目的の位置へ移動",
+    "guide_actions": [
+      "ミニマップ：タイムライン上部のFollow横にある小さな全体表示でCommand（⌘）キーを押しながら目的の位置をクリック。通常のクリックはプラグイン内の表示移動のみです。",
+      "ASR：Transcript欄の認識済みの単語を右クリックしてLocate in DAWを選択します。Findで検索した後でも使えます。単語の先頭にロケートします。",
+      "再生・録音が停止しているときだけ位置移動を送ります。自動再生・リージョン選択・オーディオ編集は行いません。"
+    ],
+    "guide_clock": "3. タイムコードとその他のDAW",
+    "guide_clock_text": "Pro Toolsからセッション開始タイムコードとフレームレートを取得できる場合は自動設定されます。位置がずれるかタイムコードの設定を求められた場合、Settings → DAW Locate → Set session start timecode…で現在のカーソルではなくセッション開始位置をHH:MM:SS:FF.SS形式で入力し、24、25、29.97 DF、30のうち同じフレームレートを選択します。例：30 fpsで開始位置が01:00:00:00なら01:00:00:00.00。手動設定はそのセッションのみ有効で、Use host timecodeで解除できます。それ以外のDAWでは手動設定が必要です。MMCはサブフレームを含められ、MTC Full Frameはフレーム単位に丸められます。実際の精度はDAWに依存します。",
+    "guide_hosts": [
+      "Pro Tools Studio / Ultimate：上記のMMC Locate（Pro Tools 2023.3で実機確認）。必要なホストスクリプト命令に対応する環境ではPTSL (Pro Tools)も選択可能です。",
+      "Logic Pro：Dialogue DoctorでMTC Full Frame、Logicのファイル → プロジェクト設定 → 同期 → MIDIでListen to MIDI Machine Control (MMC) inputを有効にします。Appleのマニュアルでは停止中のFull Frameによる移動に対応しています。",
+      "REAPER：MMC Locateを選び、Preferences → Audio → MIDI Devicesで専用MIDI入力のコントロールメッセージを有効にします。",
+      "Cubase / Nuendo：MMC Locateを選び、トランスポートの同期設定 → Machine ControlでMMC Slaveを有効にし、専用入力とIDを指定します。"
+    ],
+    "guide_limit": "Logic、REAPER、Cubase/Nuendoはホスト側の設定例であり、Dialogue Doctorとの実機動作は未検証です。その他のDAW、非対応タイムコード、Live Modeでのロケートは対象外です。MIDI: sentと表示されてもDAWが移動しない場合は、MIDI入力・MMC Remote/Slave・ID・タイムコードを確認してください。macOSでは外部MIDI機器やIACの設定は不要です。",
+    "nasal_mask_intro": "Nasal Noise RemoverのShow MaskをONにすると、実際に音声が変化した箇所を5ms単位の紫色の帯で表示します。まず対象箇所を再生してください。予測だけの箇所ではなく実際の処理範囲です。SensitivityやAmountを変更した場合は以前の表示を消去するため、再生し直すと更新されます。履歴は約43分41秒のセルを保持します。"
   },
   "de": {
     "title": "Signalfluss",
@@ -30,7 +88,36 @@
     "definition_before": "Vorher: diffuse Energie zwischen den Harmonischen.",
     "definition_after": "Nachher: gleiche harmonische Struktur, weniger Energie dazwischen.",
     "definition_note": "Gemessenes Spektrogramm eines synthetischen stimmhaften Signals mit Rauschen, nur mit dem Definition-DSP bearbeitet (48 kHz, festgelegter Residual-Bereich). Beide Felder verwenden dieselbe Skala. Die Wirkung hängt von Aufnahme und Amount ab.",
-    "definition_location": "Definition liegt im Residual-Pfad vor dem EQ. Amount regelt die Stärke. Verfügbar in unterstützten macOS-Konfigurationen mit 48/96 kHz."
+    "definition_location": "Definition liegt im Residual-Pfad vor dem EQ. Amount regelt die Stärke. Verfügbar in unterstützten macOS-Konfigurationen mit 48/96 kHz.",
+    "nasal_title": "Neu in 2.2 · Nasal Noise Remover",
+    "nasal_intro": "Reduziert unerwünschte nasal klingende Geräusche bei der Timeline-Wiedergabe und soll natürliche Sprache erhalten. Global DSP öffnen, Nasal Noise Remover auswählen, aktivieren und Sensitivity sowie Amount einstellen. Standardmäßig deaktiviert. Noise Floor befindet sich ebenfalls unter Global DSP.",
+    "locate_title": "DAW Locate über Minimap und Transkript",
+    "locate_intro": "Unter macOS in Settings → DAW Locate PTSL, MMC oder MTC auswählen. Die MMC-Geräte-ID ist standardmäßig 127 (alle Geräte) und einstellbar. Einen separaten MIDI-Eingang im Host konfigurieren. MMC wurde in Pro Tools getestet; andere Hosts hängen von deren Unterstützung und Einstellungen ab.",
+    "history_21": "Version 2.1.0 behebt ein Problem beim Start der Spracherkennung unter macOS, das beim Stoppen von Pro Tools ein Störgeräusch oder AAE -9173 auslösen konnte. Neu sind Definition vor dem EQ unter macOS für unterstützte Konfigurationen, Solo und Bypass pro Spur sowie sanftere Vokal-Standardeinstellungen.",
+    "guide_title": "DAW-Locate einrichten und verwenden (macOS)",
+    "guide_setup": "1. Dialogue Doctor und Pro Tools konfigurieren",
+    "guide_steps": [
+      "Dialogue Doctor als Insert auf einer Audiospur im Timeline Mode verwenden, die gewünschte Passage abspielen und stoppen.",
+      "Settings → DAW Locate → MMC Locate wählen. Der virtuelle MIDI-Eingang heißt DialogueDoctor Locate (Pro Tools) bzw. trägt den im Menü angezeigten Hostnamen.",
+      "In Pro Tools unter Setup → MIDI → Input Devices die Quelle DialogueDoctor Locate aktivieren. Andere MIDI-Geräte unverändert lassen.",
+      "Setup → Peripherals → Machine Control: MIDI Machine Control Remote (Slave) → Enable aktivieren, ID 127. Bei einer anderen ID muss MIDI device ID im Plug-in übereinstimmen. MMC Master und Synchronisationsquellen nicht ändern."
+    ],
+    "guide_use": "2. Position ansteuern",
+    "guide_actions": [
+      "Minimap: Command (⌘) gedrückt halten und auf die gewünschte Position in der kleinen Übersicht klicken. Ein normaler Klick navigiert nur im Plug-in.",
+      "ASR: Mit der rechten Maustaste auf ein erkanntes Wort in der Transcript-Zeile klicken und Locate in DAW auswählen. Find kann zuvor verwendet werden. Die Position ist der Wortanfang.",
+      "Nur bei gestoppter Wiedergabe/Aufnahme; kein automatischer Wiedergabestart, keine Bereichsauswahl oder Audiobearbeitung."
+    ],
+    "guide_clock": "3. Timecode und weitere Hosts",
+    "guide_clock_text": "Pro Tools liefert Start-Timecode und Bildrate, sofern verfügbar. Bei einem Versatz Settings → DAW Locate → Set session start timecode… wählen und den Session-Start, nicht die Cursorposition, als HH:MM:SS:FF.SS mit 24, 25, 29.97 DF oder 30 fps eingeben (z. B. 01:00:00:00.00). Gilt nur für diese Session; Use host timecode setzt zurück. Andere Hosts benötigen die manuelle Angabe. MMC kann Subframes übertragen, MTC Full Frame rundet auf einen Frame.",
+    "guide_hosts": [
+      "Pro Tools Studio / Ultimate: MMC Locate wie oben (in 2023.3 getestet); PTSL (Pro Tools) bei unterstützten Skriptbefehlen.",
+      "Logic Pro: MTC Full Frame wählen; File → Project Settings → Synchronization → MIDI → Listen to MIDI Machine Control (MMC) input aktivieren.",
+      "REAPER: MMC Locate; Preferences → Audio → MIDI Devices, dedizierten Eingang für Steuerungsnachrichten aktivieren.",
+      "Cubase / Nuendo: MMC Locate; Synchronisation → Machine Control, MMC Slave aktivieren, dedizierten Eingang und passende ID wählen."
+    ],
+    "guide_limit": "Weitere Hosts sind dokumentierte Konfigurationsbeispiele, nicht mit Dialogue Doctor praktisch verifiziert. Nicht unterstützte Hosts, Timecodes und Live Mode sind ausgeschlossen. Bei MIDI: sent ohne Bewegung Eingang, MMC Remote/Slave, ID und Timecode prüfen. Keine externe MIDI-Hardware oder IAC-Verbindung erforderlich.",
+    "nasal_mask_intro": "Show Mask in Nasal Noise Remover zeigt die tatsächlich veränderten Audiopositionen in 5-ms-Zellen als violette Bereiche. Zuerst abspielen. Änderungen an Sensitivity oder Amount leeren die alte Anzeige; erneut abspielen. Der begrenzte Verlauf umfasst etwa 43 min 41 s."
   },
   "fr": {
     "title": "Flux du signal",
@@ -41,7 +128,36 @@
     "definition_before": "Avant : énergie diffuse entre les harmoniques.",
     "definition_after": "Après : même structure harmonique, moins d’énergie entre les harmoniques.",
     "definition_note": "Spectrogramme mesuré d’un signal voisé synthétique additionné de bruit, traité uniquement par le DSP Definition (48 kHz, zone Residual désignée). Même échelle pour les deux panneaux. Le résultat dépend de l’enregistrement et d’Amount.",
-    "definition_location": "Definition se trouve dans la voie Residual, avant l’EQ. Amount règle l’intensité. Disponible sur les configurations macOS 48/96 kHz prises en charge."
+    "definition_location": "Definition se trouve dans la voie Residual, avant l’EQ. Amount règle l’intensité. Disponible sur les configurations macOS 48/96 kHz prises en charge.",
+    "nasal_title": "Nouveauté 2.2 · Nasal Noise Remover",
+    "nasal_intro": "Atténue les bruits à caractère nasal indésirables pendant la lecture Timeline, en visant à préserver la parole naturelle. Dans Global DSP, choisir Nasal Noise Remover, l’activer et ajuster Sensitivity et Amount. Désactivé par défaut. Noise Floor se trouve aussi dans Global DSP.",
+    "locate_title": "Localisation DAW depuis la minicarte ou la transcription",
+    "locate_intro": "Sous macOS, choisir PTSL, MMC ou MTC dans Settings → DAW Locate. L’identifiant MMC vaut 127 (tous les appareils) par défaut et peut être modifié. Configurer une entrée MIDI dédiée dans la station. MMC a été testé dans Pro Tools ; les autres hôtes dépendent de leur compatibilité et de leurs réglages.",
+    "history_21": "La version 2.1.0 corrige un problème de lancement de la reconnaissance vocale sous macOS qui pouvait provoquer un bruit soudain ou l’erreur AAE -9173 à l’arrêt de Pro Tools. Elle ajoute Definition avant l’EQ sous macOS sur les configurations compatibles, Solo et Bypass par piste, ainsi que des réglages de voyelles plus doux par défaut.",
+    "guide_title": "Configurer et utiliser la localisation DAW (macOS)",
+    "guide_setup": "1. Configurer Dialogue Doctor et Pro Tools",
+    "guide_steps": [
+      "Insérer Dialogue Doctor sur une piste audio en Timeline Mode, lire le passage puis arrêter.",
+      "Dans Settings → DAW Locate, choisir MMC Locate. La source MIDI virtuelle porte le nom DialogueDoctor Locate (Pro Tools) ou le nom de l’hôte indiqué dans le menu.",
+      "Dans Pro Tools, ouvrir Setup → MIDI → Input Devices et activer la source DialogueDoctor Locate. Ne pas modifier les autres appareils.",
+      "Dans Setup → Peripherals → Machine Control, activer MIDI Machine Control Remote (Slave), ID 127. Pour un autre ID, régler le même MIDI device ID dans le plug-in. Ne pas activer MMC Master ni modifier les sources de synchronisation."
+    ],
+    "guide_use": "2. Aller à la position souhaitée",
+    "guide_actions": [
+      "Minicarte : maintenir Commande (⌘) et cliquer sur la position voulue dans la petite vue d’ensemble. Un clic simple ne déplace que la vue du plug-in.",
+      "ASR : clic droit sur un mot reconnu dans Transcript, puis Locate in DAW. Find peut servir à rechercher le mot. La position correspond au début du mot.",
+      "Uniquement à l’arrêt de la lecture ou de l’enregistrement ; aucun démarrage, sélection de région ou montage audio automatique."
+    ],
+    "guide_clock": "3. Timecode et autres hôtes",
+    "guide_clock_text": "Pro Tools fournit le timecode de départ et la cadence si disponibles. En cas de décalage, Settings → DAW Locate → Set session start timecode… : indiquer le début de session, pas le curseur, au format HH:MM:SS:FF.SS avec 24, 25, 29.97 DF ou 30 i/s (ex. 01:00:00:00.00). Réglage propre à la session ; Use host timecode l’annule. Saisie manuelle pour les autres hôtes. MMC peut transmettre les sous-images ; MTC Full Frame arrondit à l’image.",
+    "guide_hosts": [
+      "Pro Tools Studio / Ultimate : MMC Locate ci-dessus (testé en 2023.3) ; PTSL (Pro Tools) si les commandes de script sont prises en charge.",
+      "Logic Pro : MTC Full Frame ; File → Project Settings → Synchronization → MIDI, cocher Listen to MIDI Machine Control (MMC) input.",
+      "REAPER : MMC Locate ; Preferences → Audio → MIDI Devices, activer l’entrée dédiée pour les messages de contrôle.",
+      "Cubase / Nuendo : MMC Locate ; synchronisation → Machine Control, activer MMC Slave avec l’entrée dédiée et le même ID."
+    ],
+    "guide_limit": "Les autres hôtes sont des exemples de réglage documentés, non vérifiés avec Dialogue Doctor. Les hôtes/timecodes incompatibles et Live Mode sont exclus. Si MIDI: sent apparaît sans déplacement, vérifier l’entrée, MMC Remote/Slave, ID et timecode. Aucun matériel MIDI externe ni IAC requis.",
+    "nasal_mask_intro": "Show Mask affiche en violet les positions réellement modifiées, par cellules de 5 ms. Lire d’abord le passage. Toute modification de Sensitivity ou Amount efface l’ancienne trace : relire pour la mettre à jour. L’historique limité couvre environ 43 min 41 s."
   },
   "es": {
     "title": "Flujo de señal",
@@ -52,7 +168,36 @@
     "definition_before": "Antes: energía difusa entre los armónicos.",
     "definition_after": "Después: misma estructura armónica, menos energía entre los armónicos.",
     "definition_note": "Espectrograma medido de una señal sonora sintética con ruido añadido, procesada únicamente por el DSP de Definition (48 kHz, región Residual designada). Misma escala en ambos paneles. El resultado depende de la grabación y de Amount.",
-    "definition_location": "Definition se encuentra en la ruta Residual antes del EQ. Amount regula la intensidad. Disponible en configuraciones macOS compatibles de 48/96 kHz."
+    "definition_location": "Definition se encuentra en la ruta Residual antes del EQ. Amount regula la intensidad. Disponible en configuraciones macOS compatibles de 48/96 kHz.",
+    "nasal_title": "Nuevo en 2.2 · Nasal Noise Remover",
+    "nasal_intro": "Atenúa el ruido nasal no deseado durante la reproducción Timeline procurando conservar la voz natural. En Global DSP, selecciona Nasal Noise Remover, actívalo y ajusta Sensitivity y Amount. Está desactivado por defecto. Noise Floor también está en Global DSP.",
+    "locate_title": "Localización en el DAW desde el minimapa o la transcripción",
+    "locate_intro": "En macOS, selecciona PTSL, MMC o MTC en Settings → DAW Locate. El ID MMC predeterminado es 127 (todos los dispositivos) y se puede cambiar. Configura una entrada MIDI dedicada en el host. MMC se ha probado en Pro Tools; otros hosts dependen de su compatibilidad y ajustes.",
+    "history_21": "La versión 2.1.0 corrige un problema de inicio del reconocimiento de voz en macOS que podía provocar un ruido repentino o el error AAE -9173 al detener Pro Tools. Añade Definition antes del EQ en macOS en configuraciones compatibles, Solo y Bypass por pista y ajustes de vocales más suaves por defecto.",
+    "guide_title": "Configurar y usar la localización del DAW (macOS)",
+    "guide_setup": "1. Configurar Dialogue Doctor y Pro Tools",
+    "guide_steps": [
+      "Inserta Dialogue Doctor en una pista de audio en Timeline Mode, reproduce el pasaje y detén la reproducción.",
+      "En Settings → DAW Locate selecciona MMC Locate. Se crea la fuente MIDI virtual DialogueDoctor Locate (Pro Tools) o el nombre del host indicado en el menú.",
+      "En Pro Tools, abre Setup → MIDI → Input Devices y habilita la fuente DialogueDoctor Locate. No cambies los demás dispositivos.",
+      "En Setup → Peripherals → Machine Control, activa MIDI Machine Control Remote (Slave), con ID 127. Si usas otro ID, haz coincidir MIDI device ID en el plug-in. No actives MMC Master ni cambies la sincronización."
+    ],
+    "guide_use": "2. Ir a la posición deseada",
+    "guide_actions": [
+      "Minimapa: mantén pulsado Command (⌘) y haz clic en el punto deseado de la vista general. Un clic normal solo navega dentro del plug-in.",
+      "ASR: clic derecho en una palabra reconocida de Transcript y elige Locate in DAW. Puedes buscar primero con Find. Se localiza el inicio de la palabra.",
+      "Solo con reproducción/grabación detenidas; no inicia reproducción, selecciona regiones ni edita audio."
+    ],
+    "guide_clock": "3. Código de tiempo y otros hosts",
+    "guide_clock_text": "Pro Tools proporciona el inicio de sesión y la frecuencia de cuadros si están disponibles. Si hay desfase, en Settings → DAW Locate → Set session start timecode… introduce el inicio de sesión, no el cursor, HH:MM:SS:FF.SS a 24, 25, 29.97 DF o 30 fps (p. ej. 01:00:00:00.00). Solo afecta a esta sesión; Use host timecode lo desactiva. Otros hosts requieren ajuste manual. MMC admite subcuadros; MTC Full Frame redondea al cuadro.",
+    "guide_hosts": [
+      "Pro Tools Studio / Ultimate: MMC Locate como arriba (probado en 2023.3); PTSL (Pro Tools) si admite los comandos de script.",
+      "Logic Pro: MTC Full Frame; File → Project Settings → Synchronization → MIDI, habilita Listen to MIDI Machine Control (MMC) input.",
+      "REAPER: MMC Locate; Preferences → Audio → MIDI Devices, habilita la entrada dedicada para mensajes de control.",
+      "Cubase / Nuendo: MMC Locate; sincronización → Machine Control, activa MMC Slave con la entrada dedicada y el mismo ID."
+    ],
+    "guide_limit": "Los otros hosts son ejemplos documentados, no verificados con Dialogue Doctor. No se admiten hosts o códigos incompatibles ni Live Mode. Si aparece MIDI: sent sin movimiento, verifica entrada, MMC Remote/Slave, ID y código de tiempo. No requiere hardware MIDI externo ni IAC.",
+    "nasal_mask_intro": "Show Mask muestra en violeta las posiciones realmente modificadas, en celdas de 5 ms. Reproduce primero el pasaje. Cambiar Sensitivity o Amount borra el registro anterior; vuelve a reproducir. El historial limitado abarca unos 43 min 41 s."
   },
   "pt": {
     "title": "Fluxo do sinal",
@@ -63,7 +208,36 @@
     "definition_before": "Antes: energia difusa entre os harmônicos.",
     "definition_after": "Depois: mesma estrutura harmônica, menos energia entre os harmônicos.",
     "definition_note": "Espectrograma medido de um sinal sonoro sintético com ruído acrescentado, processado apenas pelo DSP de Definition (48 kHz, região Residual designada). Ambos os painéis usam a mesma escala. O resultado depende da gravação e de Amount.",
-    "definition_location": "Definition fica no caminho Residual antes do EQ. Amount ajusta a intensidade. Disponível em configurações macOS de 48/96 kHz compatíveis."
+    "definition_location": "Definition fica no caminho Residual antes do EQ. Amount ajusta a intensidade. Disponível em configurações macOS de 48/96 kHz compatíveis.",
+    "nasal_title": "Novidade em 2.2 · Nasal Noise Remover",
+    "nasal_intro": "Atenua ruídos nasais indesejados durante a reprodução Timeline, procurando preservar a fala natural. Em Global DSP, selecione Nasal Noise Remover, ative e ajuste Sensitivity e Amount. Está desativado por predefinição. Noise Floor também está em Global DSP.",
+    "locate_title": "Localização na DAW pelo minimapa ou pela transcrição",
+    "locate_intro": "No macOS, selecione PTSL, MMC ou MTC em Settings → DAW Locate. O ID MMC predefinido é 127 (todos os dispositivos) e pode ser alterado. Configure uma entrada MIDI dedicada no anfitrião. MMC foi testado no Pro Tools; outros anfitriões dependem do suporte e das definições.",
+    "history_21": "A versão 2.1.0 corrige um problema no arranque do reconhecimento de fala no macOS que podia causar ruído súbito ou o erro AAE -9173 ao parar o Pro Tools. Inclui Definition antes do EQ no macOS em configurações compatíveis, Solo e Bypass por faixa e ajustes iniciais de vogais mais suaves.",
+    "guide_title": "Configurar e usar a localização na DAW (macOS)",
+    "guide_setup": "1. Configurar Dialogue Doctor e Pro Tools",
+    "guide_steps": [
+      "Insira Dialogue Doctor numa pista de áudio no Timeline Mode, reproduza a passagem e pare.",
+      "Em Settings → DAW Locate, selecione MMC Locate. É criada uma fonte MIDI virtual DialogueDoctor Locate (Pro Tools) ou com o nome do anfitrião indicado no menu.",
+      "No Pro Tools, abra Setup → MIDI → Input Devices e ative DialogueDoctor Locate. Não altere os outros dispositivos.",
+      "Em Setup → Peripherals → Machine Control, ative MIDI Machine Control Remote (Slave), ID 127. Se usar outro ID, iguale MIDI device ID no plug-in. Não ative MMC Master nem altere fontes de sincronização."
+    ],
+    "guide_use": "2. Ir à posição pretendida",
+    "guide_actions": [
+      "Minimapa: mantenha Command (⌘) premido e clique na posição na vista geral. Um clique normal só navega no plug-in.",
+      "ASR: clique com o botão direito numa palavra reconhecida em Transcript e selecione Locate in DAW. Pode procurar primeiro com Find. A posição é o início da palavra.",
+      "Apenas com reprodução/gravação paradas; não inicia reprodução, seleciona regiões nem edita áudio."
+    ],
+    "guide_clock": "3. Timecode e outros anfitriões",
+    "guide_clock_text": "Pro Tools fornece o timecode de início e a taxa de fotogramas se disponíveis. Em caso de desvio, use Settings → DAW Locate → Set session start timecode… para introduzir o início da sessão, não o cursor, HH:MM:SS:FF.SS com 24, 25, 29.97 DF ou 30 fps (ex. 01:00:00:00.00). Só vale para esta sessão; Use host timecode anula. Outros anfitriões exigem ajuste manual. MMC suporta subfotogramas; MTC Full Frame arredonda ao fotograma.",
+    "guide_hosts": [
+      "Pro Tools Studio / Ultimate: MMC Locate como acima (testado em 2023.3); PTSL (Pro Tools) se os comandos de script forem suportados.",
+      "Logic Pro: MTC Full Frame; File → Project Settings → Synchronization → MIDI, ative Listen to MIDI Machine Control (MMC) input.",
+      "REAPER: MMC Locate; Preferences → Audio → MIDI Devices, ative a entrada dedicada para mensagens de controlo.",
+      "Cubase / Nuendo: MMC Locate; sincronização → Machine Control, ative MMC Slave com a entrada dedicada e ID correspondente."
+    ],
+    "guide_limit": "Os outros anfitriões são exemplos documentados, ainda não verificados com Dialogue Doctor. Anfitriões ou timecodes incompatíveis e Live Mode estão excluídos. Se MIDI: sent aparecer sem deslocação, confirme entrada, MMC Remote/Slave, ID e timecode. Não requer hardware MIDI externo nem IAC.",
+    "nasal_mask_intro": "Show Mask mostra a violeta as posições efetivamente alteradas, em células de 5 ms. Reproduza primeiro a passagem. Alterar Sensitivity ou Amount limpa o registo; volte a reproduzir. O histórico limitado cobre cerca de 43 min 41 s."
   },
   "ru": {
     "title": "Схема прохождения сигнала",
@@ -74,7 +248,36 @@
     "definition_before": "До: рассеянная энергия между гармониками.",
     "definition_after": "После: та же гармоническая структура, меньше энергии между гармониками.",
     "definition_note": "Измеренная спектрограмма синтетического звонкого сигнала с добавленным шумом, обработанного только DSP Definition (48 кГц, заданная область Residual). Масштаб обеих панелей одинаков. Результат зависит от записи и Amount.",
-    "definition_location": "Definition расположен в тракте Residual перед EQ. Amount регулирует интенсивность. Доступно в поддерживаемых конфигурациях macOS 48/96 кГц."
+    "definition_location": "Definition расположен в тракте Residual перед EQ. Amount регулирует интенсивность. Доступно в поддерживаемых конфигурациях macOS 48/96 кГц.",
+    "nasal_title": "Новое в 2.2 · Nasal Noise Remover",
+    "nasal_intro": "Уменьшает нежелательные призвуки носового характера при воспроизведении Timeline, стремясь сохранить естественную речь. В Global DSP выберите Nasal Noise Remover, включите его и настройте Sensitivity и Amount. По умолчанию выключен. Noise Floor также находится в Global DSP.",
+    "locate_title": "Переход в DAW с мини-карты или из расшифровки",
+    "locate_intro": "В macOS выберите PTSL, MMC или MTC в Settings → DAW Locate. ID MMC по умолчанию 127 (все устройства), его можно изменить. Настройте отдельный MIDI-вход в хосте. MMC проверен в Pro Tools; работа в других хостах зависит от поддержки и настроек.",
+    "history_21": "В версии 2.1.0 устранена проблема запуска распознавания речи в macOS, которая могла приводить к резкому шуму или ошибке AAE -9173 при остановке Pro Tools. Добавлены Definition перед EQ в поддерживаемых конфигурациях macOS, Solo и Bypass для отдельных дорожек и более мягкие настройки обработки гласных по умолчанию.",
+    "guide_title": "Настройка и использование перехода в DAW (macOS)",
+    "guide_setup": "1. Настройте Dialogue Doctor и Pro Tools",
+    "guide_steps": [
+      "Вставьте Dialogue Doctor на аудиодорожку в Timeline Mode, воспроизведите нужный фрагмент и остановитесь.",
+      "Выберите Settings → DAW Locate → MMC Locate. Создаётся виртуальный MIDI-источник DialogueDoctor Locate (Pro Tools) или с именем хоста из меню.",
+      "В Pro Tools откройте Setup → MIDI → Input Devices и включите DialogueDoctor Locate. Не изменяйте другие устройства.",
+      "В Setup → Peripherals → Machine Control включите MIDI Machine Control Remote (Slave), ID 127. Для отдельного ID укажите тот же MIDI device ID в плагине. Не включайте MMC Master и не меняйте источники синхронизации."
+    ],
+    "guide_use": "2. Перейдите к нужной позиции",
+    "guide_actions": [
+      "Мини-карта: удерживайте Command (⌘) и щёлкните нужную позицию на обзорной шкале. Обычный щелчок перемещает только вид плагина.",
+      "ASR: щёлкните правой кнопкой распознанное слово в Transcript и выберите Locate in DAW. Можно предварительно найти слово через Find. Переход выполняется к началу слова.",
+      "Только после остановки воспроизведения/записи; без автоматического запуска, выделения региона или редактирования аудио."
+    ],
+    "guide_clock": "3. Таймкод и другие хосты",
+    "guide_clock_text": "Pro Tools передаёт начальный таймкод и частоту кадров, если они доступны. При смещении выберите Settings → DAW Locate → Set session start timecode… и укажите начало сессии, не курсор, в формате HH:MM:SS:FF.SS с 24, 25, 29.97 DF или 30 кадров/с (например 01:00:00:00.00). Настройка действует только для сессии; Use host timecode сбрасывает её. Другим хостам нужна ручная настройка. MMC передаёт субкадры, MTC Full Frame округляет до кадра.",
+    "guide_hosts": [
+      "Pro Tools Studio / Ultimate: MMC Locate как выше (проверено в 2023.3); PTSL (Pro Tools) при поддержке команд сценариев.",
+      "Logic Pro: MTC Full Frame; File → Project Settings → Synchronization → MIDI, включите Listen to MIDI Machine Control (MMC) input.",
+      "REAPER: MMC Locate; Preferences → Audio → MIDI Devices, включите отдельный вход для сообщений управления.",
+      "Cubase / Nuendo: MMC Locate; синхронизация → Machine Control, включите MMC Slave, выделенный вход и соответствующий ID."
+    ],
+    "guide_limit": "Другие хосты — документированные примеры, не проверенные с Dialogue Doctor. Неподдерживаемые хосты, таймкоды и Live Mode исключены. При MIDI: sent без перемещения проверьте вход, MMC Remote/Slave, ID и таймкод. Внешнее MIDI-оборудование и IAC не нужны.",
+    "nasal_mask_intro": "Show Mask выделяет фиолетовым фактически изменённые участки в ячейках по 5 мс. Сначала воспроизведите фрагмент. Изменение Sensitivity или Amount очищает старую разметку; повторите воспроизведение. История ограничена примерно 43 мин 41 с."
   },
   "ko": {
     "title": "신호 흐름",
@@ -85,7 +288,36 @@
     "definition_before": "처리 전: 배음 사이에 퍼진 에너지.",
     "definition_after": "처리 후: 배음 구조는 유지하고 사이의 에너지를 감소.",
     "definition_note": "합성 유성음에 노이즈를 더한 후 Definition DSP만 적용한 측정 스펙트로그램입니다(48 kHz, Residual 구간 지정). 두 패널의 스케일은 동일합니다. 실제 녹음 및 Amount 설정에 따라 효과가 달라집니다.",
-    "definition_location": "Definition은 Residual 경로의 EQ 앞에 배치됩니다. Amount로 강도를 조절합니다. 지원되는 macOS 48/96 kHz 구성에서 사용 가능합니다."
+    "definition_location": "Definition은 Residual 경로의 EQ 앞에 배치됩니다. Amount로 강도를 조절합니다. 지원되는 macOS 48/96 kHz 구성에서 사용 가능합니다.",
+    "nasal_title": "2.2의 새로운 기능 · Nasal Noise Remover",
+    "nasal_intro": "Timeline 재생에서 자연스러운 발화를 유지하면서 불필요한 비음성 잡음을 줄입니다. Global DSP에서 Nasal Noise Remover를 선택하고 활성화한 뒤 Sensitivity와 Amount를 조절합니다. 기본값은 꺼짐입니다. Noise Floor도 Global DSP에 있습니다.",
+    "locate_title": "미니맵 또는 음성 인식 텍스트에서 DAW 위치 이동",
+    "locate_intro": "macOS에서는 Settings → DAW Locate에서 PTSL, MMC 또는 MTC를 선택합니다. MMC 장치 ID 기본값은 127(모든 장치)이며 변경할 수 있습니다. 호스트에서 전용 MIDI 입력을 설정하세요. MMC는 Pro Tools에서 확인했으며 다른 호스트는 지원 여부와 설정에 따라 달라집니다.",
+    "history_21": "2.1.0에서는 macOS 음성 인식 실행 과정에서 Pro Tools 정지 시 갑작스러운 소음이나 AAE -9173 오류가 발생할 수 있던 문제를 수정했습니다. macOS의 지원되는 구성에서 EQ 앞의 Definition을 추가하고, 레인별 Solo 및 Bypass를 추가하고 모음 처리 기본값을 완화했습니다.",
+    "guide_title": "DAW 위치 이동 설정 및 사용법 (macOS)",
+    "guide_setup": "1. Dialogue Doctor와 Pro Tools 설정",
+    "guide_steps": [
+      "오디오 트랙에 Dialogue Doctor를 삽입하고 Timeline Mode에서 해당 부분을 재생한 후 정지합니다.",
+      "Settings → DAW Locate → MMC Locate를 선택합니다. DialogueDoctor Locate (Pro Tools) 또는 메뉴에 표시된 호스트 이름의 가상 MIDI 소스가 생성됩니다.",
+      "Pro Tools의 Setup → MIDI → Input Devices에서 DialogueDoctor Locate를 활성화합니다. 다른 MIDI 장치는 변경하지 않습니다.",
+      "Setup → Peripherals → Machine Control에서 MIDI Machine Control Remote (Slave)를 Enable, ID 127로 설정합니다. 다른 ID를 사용한다면 플러그인의 MIDI device ID와 일치시킵니다. MMC Master 또는 동기화 소스는 변경하지 않습니다."
+    ],
+    "guide_use": "2. 원하는 위치로 이동",
+    "guide_actions": [
+      "미니맵: Command (⌘) 키를 누른 채 작은 전체 보기에서 원하는 위치를 클릭합니다. 일반 클릭은 플러그인 내부의 보기만 이동합니다.",
+      "ASR: Transcript의 인식된 단어를 우클릭하고 Locate in DAW를 선택합니다. Find로 먼저 검색할 수 있습니다. 단어 시작점으로 이동합니다.",
+      "재생/녹음 정지 상태에서만 위치 명령을 보내며 재생 시작, 구간 선택, 오디오 편집은 하지 않습니다."
+    ],
+    "guide_clock": "3. 타임코드 및 다른 호스트",
+    "guide_clock_text": "Pro Tools는 가능한 경우 세션 시작 타임코드와 프레임률을 제공합니다. 위치가 다르면 Settings → DAW Locate → Set session start timecode…에서 현재 커서가 아닌 세션 시작을 HH:MM:SS:FF.SS 형식과 24, 25, 29.97 DF, 30 fps로 입력합니다(예: 01:00:00:00.00). 해당 세션에만 적용되며 Use host timecode로 해제합니다. 다른 호스트는 수동 입력이 필요합니다. MMC는 서브프레임을 전달할 수 있고 MTC Full Frame은 프레임 단위로 반올림됩니다.",
+    "guide_hosts": [
+      "Pro Tools Studio / Ultimate: 위의 MMC Locate(2023.3 확인); 스크립트 명령 지원 시 PTSL (Pro Tools) 사용 가능.",
+      "Logic Pro: MTC Full Frame; File → Project Settings → Synchronization → MIDI에서 Listen to MIDI Machine Control (MMC) input 활성화.",
+      "REAPER: MMC Locate; Preferences → Audio → MIDI Devices에서 전용 입력의 제어 메시지 활성화.",
+      "Cubase / Nuendo: MMC Locate; 동기화 → Machine Control에서 MMC Slave를 활성화하고 전용 입력과 일치하는 ID 선택."
+    ],
+    "guide_limit": "다른 호스트의 설정은 공식 문서 기반이며 Dialogue Doctor 실기기 검증은 완료되지 않았습니다. 지원하지 않는 호스트/타임코드와 Live Mode는 제외됩니다. MIDI: sent 후 이동하지 않으면 입력, MMC Remote/Slave, ID, 타임코드를 확인하세요. 외부 MIDI 장치나 IAC는 필요 없습니다.",
+    "nasal_mask_intro": "Show Mask를 켜면 실제 처리로 변경된 위치가 5ms 단위의 보라색 영역으로 표시됩니다. 먼저 재생하세요. Sensitivity 또는 Amount를 변경하면 이전 표시가 지워지므로 다시 재생합니다. 약 43분 41초의 제한된 이력을 유지합니다."
   },
   "zh-Hans": {
     "title": "信号流程",
@@ -96,7 +328,36 @@
     "definition_before": "处理前：谐波条纹之间存在弥散能量。",
     "definition_after": "处理后：保留谐波结构，减少条纹之间的能量。",
     "definition_note": "为合成浊音添加噪声后，仅使用 Definition DSP 处理所得的实测频谱图（48 kHz，指定 Residual 区间）。两幅图使用相同刻度。实际效果随录音素材和 Amount 设置而异。",
-    "definition_location": "Definition 位于 Residual 路径的 EQ 之前。使用 Amount 调节强度。适用于受支持的 macOS 48/96 kHz 配置。"
+    "definition_location": "Definition 位于 Residual 路径的 EQ 之前。使用 Amount 调节强度。适用于受支持的 macOS 48/96 kHz 配置。",
+    "nasal_title": "2.2 新功能 · Nasal Noise Remover",
+    "nasal_intro": "在 Timeline 播放中减少不必要的鼻音状噪声，尽量保留自然语音。在 Global DSP 中选择 Nasal Noise Remover，启用后调整 Sensitivity 与 Amount。默认关闭。Noise Floor 同样位于 Global DSP。",
+    "locate_title": "从小地图或转录文本定位 DAW",
+    "locate_intro": "在 macOS 中通过 Settings → DAW Locate 选择 PTSL、MMC 或 MTC。MMC 设备 ID 默认 127（所有设备），可更改。请在宿主中配置专用 MIDI 输入。MMC 已在 Pro Tools 中验证，其他宿主取决于支持情况与设置。",
+    "history_21": "2.1.0 修复了 macOS 语音识别启动时可能导致 Pro Tools 停止播放出现突发噪声或 AAE -9173 错误的问题。在 macOS 支持的配置中增加 EQ 前的 Definition，并增加轨道级 Solo 和 Bypass，并采用更温和的元音处理默认值。",
+    "guide_title": "设置和使用 DAW 定位（macOS）",
+    "guide_setup": "1. 设置 Dialogue Doctor 和 Pro Tools",
+    "guide_steps": [
+      "在音频轨道插入 Dialogue Doctor，使用 Timeline Mode 播放目标片段并停止。",
+      "选择 Settings → DAW Locate → MMC Locate。会创建名为 DialogueDoctor Locate (Pro Tools) 或菜单所示宿主名称的虚拟 MIDI 源。",
+      "在 Pro Tools 的 Setup → MIDI → Input Devices 中启用 DialogueDoctor Locate，不更改其他设备。",
+      "在 Setup → Peripherals → Machine Control 中启用 MIDI Machine Control Remote (Slave)，ID 为 127。如果使用独立 ID，请与插件 MIDI device ID 一致。不必启用 MMC Master 或更改同步源。"
+    ],
+    "guide_use": "2. 跳转到目标位置",
+    "guide_actions": [
+      "小地图：按住 Command (⌘) 并点击小型总览中的目标位置。普通点击仅调整插件内部视图。",
+      "ASR：右键点击 Transcript 中已识别的单词，选择 Locate in DAW。可先通过 Find 搜索，定位至单词起点。",
+      "仅在停止播放或录音时发送定位命令，不自动启动播放、选择区域或编辑音频。"
+    ],
+    "guide_clock": "3. 时间码及其他宿主",
+    "guide_clock_text": "Pro Tools 在可用时提供会话开始时间码和帧率。如有偏移，在 Settings → DAW Locate → Set session start timecode… 输入会话起点，而非当前光标，格式为 HH:MM:SS:FF.SS，并选择 24、25、29.97 DF 或 30 fps（例如 01:00:00:00.00）。仅适用于当前会话，Use host timecode 可取消。其他宿主需手动输入。MMC 可发送子帧，MTC Full Frame 按帧取整。",
+    "guide_hosts": [
+      "Pro Tools Studio / Ultimate：上述 MMC Locate（2023.3 已验证）；支持脚本命令时可使用 PTSL (Pro Tools)。",
+      "Logic Pro：选择 MTC Full Frame，在 File → Project Settings → Synchronization → MIDI 启用 Listen to MIDI Machine Control (MMC) input。",
+      "REAPER：选择 MMC Locate，在 Preferences → Audio → MIDI Devices 启用专用输入的控制消息。",
+      "Cubase / Nuendo：选择 MMC Locate，在同步 → Machine Control 中启用 MMC Slave，选择专用输入与对应 ID。"
+    ],
+    "guide_limit": "其他宿主的设置例子基于官方文档，但尚未与 Dialogue Doctor 实机联测。不支持的宿主、时间码及 Live Mode 不适用。如果出现 MIDI: sent 但未定位，请检查输入、MMC Remote/Slave、ID 和时间码。无需外部 MIDI 硬件或 IAC。",
+    "nasal_mask_intro": "启用 Show Mask 后，以紫色的 5 ms 单元显示实际处理改变的位置。请先播放目标片段。调整 Sensitivity 或 Amount 会清除旧记录，重新播放即可刷新。有限历史约为 43 分 41 秒。"
   },
   "zh-Hant": {
     "title": "訊號流程",
@@ -107,6 +368,35 @@
     "definition_before": "處理前：諧波條紋之間存在瀰散能量。",
     "definition_after": "處理後：保留諧波結構，減少條紋之間的能量。",
     "definition_note": "為合成濁音加入雜訊後，僅使用 Definition DSP 處理所得的實測頻譜圖（48 kHz，指定 Residual 區間）。兩幅圖使用相同刻度。實際效果隨錄音素材和 Amount 設定而異。",
-    "definition_location": "Definition 位於 Residual 路徑的 EQ 之前。使用 Amount 調整強度。適用於受支援的 macOS 48/96 kHz 設定。"
+    "definition_location": "Definition 位於 Residual 路徑的 EQ 之前。使用 Amount 調整強度。適用於受支援的 macOS 48/96 kHz 設定。",
+    "nasal_title": "2.2 新功能 · Nasal Noise Remover",
+    "nasal_intro": "在 Timeline 播放中減少不必要的鼻音狀雜訊，盡量保留自然語音。在 Global DSP 中選擇 Nasal Noise Remover，啟用後調整 Sensitivity 與 Amount。預設關閉。Noise Floor 同樣位於 Global DSP。",
+    "locate_title": "從小地圖或轉錄文字定位 DAW",
+    "locate_intro": "在 macOS 中透過 Settings → DAW Locate 選擇 PTSL、MMC 或 MTC。MMC 裝置 ID 預設 127（所有裝置），可更改。請在宿主中設定專用 MIDI 輸入。MMC 已在 Pro Tools 中驗證，其他宿主取決於支援情況與設定。",
+    "history_21": "2.1.0 修正了 macOS 語音辨識啟動時可能導致 Pro Tools 停止播放出現突發雜訊或 AAE -9173 錯誤的問題。在 macOS 支援的配置中新增 EQ 前的 Definition，並新增音軌級 Solo 和 Bypass，並採用更溫和的母音處理預設值。",
+    "guide_title": "設定與使用 DAW 定位（macOS）",
+    "guide_setup": "1. 設定 Dialogue Doctor 與 Pro Tools",
+    "guide_steps": [
+      "在音訊軌道插入 Dialogue Doctor，使用 Timeline Mode 播放目標片段後停止。",
+      "選擇 Settings → DAW Locate → MMC Locate。會建立名為 DialogueDoctor Locate (Pro Tools) 或選單所示宿主名稱的虛擬 MIDI 來源。",
+      "在 Pro Tools 的 Setup → MIDI → Input Devices 啟用 DialogueDoctor Locate，不變更其他裝置。",
+      "在 Setup → Peripherals → Machine Control 啟用 MIDI Machine Control Remote (Slave)，ID 為 127。若使用個別 ID，請與外掛 MIDI device ID 相符。毋須啟用 MMC Master 或變更同步來源。"
+    ],
+    "guide_use": "2. 跳至目標位置",
+    "guide_actions": [
+      "小地圖：按住 Command (⌘) 並點擊小型總覽中的目標位置。一般點擊僅移動外掛內部檢視。",
+      "ASR：右鍵點擊 Transcript 中已辨識的單字，選擇 Locate in DAW。可先透過 Find 搜尋，定位至單字起點。",
+      "僅於停止播放或錄音時傳送定位命令，不會自動開始播放、選取區域或編輯音訊。"
+    ],
+    "guide_clock": "3. 時間碼與其他宿主",
+    "guide_clock_text": "Pro Tools 在可用時提供工作階段起始時間碼與影格率。如有偏移，在 Settings → DAW Locate → Set session start timecode… 輸入工作階段起點，而非目前游標，格式 HH:MM:SS:FF.SS，選擇 24、25、29.97 DF 或 30 fps（例如 01:00:00:00.00）。僅適用於此工作階段，Use host timecode 可取消。其他宿主需手動設定。MMC 可傳送子影格，MTC Full Frame 取整至影格。",
+    "guide_hosts": [
+      "Pro Tools Studio / Ultimate：上述 MMC Locate（2023.3 已驗證）；支援腳本指令時可使用 PTSL (Pro Tools)。",
+      "Logic Pro：選擇 MTC Full Frame，在 File → Project Settings → Synchronization → MIDI 啟用 Listen to MIDI Machine Control (MMC) input。",
+      "REAPER：選擇 MMC Locate，在 Preferences → Audio → MIDI Devices 啟用專用輸入的控制訊息。",
+      "Cubase / Nuendo：選擇 MMC Locate，在同步 → Machine Control 啟用 MMC Slave，選擇專用輸入與相符 ID。"
+    ],
+    "guide_limit": "其他宿主設定範例以官方文件為基礎，尚未與 Dialogue Doctor 實機聯測。不支援的宿主、時間碼及 Live Mode 不適用。若顯示 MIDI: sent 但未定位，請確認輸入、MMC Remote/Slave、ID 及時間碼。不需外部 MIDI 硬體或 IAC。",
+    "nasal_mask_intro": "啟用 Show Mask 後，以紫色的 5 ms 單元顯示實際處理改變的位置。請先播放目標片段。調整 Sensitivity 或 Amount 會清除舊紀錄，重新播放即可更新。有限歷史約為 43 分 41 秒。"
   }
 }

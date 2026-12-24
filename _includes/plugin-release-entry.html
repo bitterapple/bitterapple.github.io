@@ -7,3 +7,11 @@
   <p class="muted" style="margin:0"><strong>v{{ history_release.version | escape }}</strong> · <time datetime="{{ history_product.latest_date | escape }}">{{ history_product.latest_date | escape }}</time></p>
   <p class="muted" style="margin:6px 0 0">{% include i18n-product-text.html entry=history_product field='update' %}</p>
 </div>
+
+{% if include.slug == 'dialoguedoctor' %}
+{% assign dd_history = site.data.dialoguedoctor_signal_flow[history_lang] | default: site.data.dialoguedoctor_signal_flow.en %}
+<div class="card" style="margin:0 0 14px">
+  <p class="muted" style="margin:0"><strong>v2.1.0</strong></p>
+  <p class="muted" style="margin:6px 0 0">{{ dd_history.history_21 | escape }}</p>
+</div>
+{% endif %}

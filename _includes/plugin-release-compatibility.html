@@ -17,7 +17,7 @@
     {% endif %}
     {% if compatibility_win.download_target %}
     <div class="card">
-      <h3>{{ compatibility_win.download_os | escape }}</h3>
+      <h3>{{ compatibility_win.download_os | escape }}{% if compatibility.win_version and compatibility.win_version != compatibility.version %} · v{{ compatibility.win_version | escape }}{% endif %}</h3>
       <p><strong>{{ compatibility_win.download_format | escape }}</strong> · {{ compatibility_win.download_package | escape }}</p>
       <p class="muted">{{ compatibility_text[3] | escape }}</p>
     </div>

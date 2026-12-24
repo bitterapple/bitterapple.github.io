@@ -142,12 +142,13 @@ def source_check(support, releases, languages):
             errors.append(slug + ": update feed version mismatch")
         for field, package in (("mac_route", "PKG"), ("win_route", "ZIP")):
             meta = fields(ROOT / release[field].lstrip("/") / "index.html")
-            if meta.get("download_version") != release["version"] or meta.get("download_package") != package:
+            platform_version = release.get("win_version", release["version"]) if field == "win_route" else release["version"]
+            if meta.get("download_version") != platform_version or meta.get("download_package") != package:
                 errors.append(slug + ": download metadata mismatch " + field)
             if not meta.get("download_format") or not meta.get("download_target"):
                 errors.append(slug + ": missing download target/format " + field)
             for version in re.findall(r"\b\d+\.\d+\.\d+\b", meta.get("description", "")):
-                if version != release["version"]:
+                if version != platform_version:
                     errors.append(slug + ": stale download description " + field)
     print(f"Source: {len(support)} products; {len(releases)} shared plug-in layouts")
     return errors

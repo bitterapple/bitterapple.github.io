@@ -18,14 +18,49 @@
   <p class="muted">{{ flow_copy.definition_location | escape }}</p>
 </section>
 
+<section class="section" id="nasal-noise-remover">
+  <h2>{{ flow_copy.nasal_title | escape }}</h2>
+  <p class="muted">{{ flow_copy.nasal_intro | escape }}</p>
+  <p class="muted">{{ flow_copy.nasal_mask_intro | escape }}</p>
+  <figure style="margin:18px 0">
+    <img src="{{ '/support/dialoguedoctor/img/nasal-global-dsp-2.2.png' | relative_url }}" alt="Nasal Noise Remover · Global DSP" width="1116" height="914" style="display:block;width:100%;height:auto;border-radius:8px" loading="lazy" />
+  </figure>
+  <h3>{{ flow_copy.locate_title | escape }}</h3>
+  <p class="muted">{{ flow_copy.locate_intro | escape }}</p>
+</section>
+
+<section class="section" id="daw-locate">
+  <h2>{{ flow_copy.guide_title | escape }}</h2>
+  <h3>{{ flow_copy.guide_setup | escape }}</h3>
+  <ol class="muted" style="line-height:1.65;padding-left:1.6em">
+    {% for step in flow_copy.guide_steps %}<li>{{ step | escape }}</li>{% endfor %}
+  </ol>
+  <h3>{{ flow_copy.guide_use | escape }}</h3>
+  <ul class="muted" style="line-height:1.65;padding-left:1.6em">
+    {% for step in flow_copy.guide_actions %}<li>{{ step | escape }}</li>{% endfor %}
+  </ul>
+  <h3>{{ flow_copy.guide_clock | escape }}</h3>
+  <p class="muted">{{ flow_copy.guide_clock_text | escape }}</p>
+  <ul class="muted" style="line-height:1.65;padding-left:1.6em">
+    {% for host in flow_copy.guide_hosts %}<li>{{ host | escape }}</li>{% endfor %}
+  </ul>
+  <p class="muted">{{ flow_copy.guide_limit | escape }}</p>
+  <p class="muted" style="font-size:13px">
+    <a href="https://resources.avid.com/SupportFiles/PT/Pro_Tools_Reference_Guide_2023.3.pdf#page=184" target="_blank" rel="noopener">Pro Tools 2023.3 Reference Guide</a> ·
+    <a href="https://support.apple.com/guide/logicpro/lgcp72142361/mac" target="_blank" rel="noopener">Logic Pro MIDI Synchronization</a> ·
+    <a href="https://dlx.reaper.fm/userguide/" target="_blank" rel="noopener">REAPER User Guide</a> ·
+    <a href="https://www.steinberg.help/r/cubase-pro/16.0/en/cubase_nuendo/topics/settings_dialog/settings_dialog_transport_external_sync_machine_control_tab_r.html" target="_blank" rel="noopener">Cubase Machine Control</a>
+  </p>
+</section>
+
 <section class="section" id="signal-flow">
   <h2>{{ flow_copy.title | escape }}</h2>
   <figure style="margin:18px 0 0">
     <div style="overflow-x:auto;border:1px solid var(--border)">
-      <a href="{{ '/support/dialoguedoctor/img/signal-flow-2.1.svg' | relative_url }}" aria-label="{{ flow_copy.expand | escape }}" style="display:block">
-        <img src="{{ '/support/dialoguedoctor/img/signal-flow-2.1.svg' | relative_url }}" alt="{{ flow_copy.caption | escape }}" width="1120" height="866" style="display:block;width:100%;min-width:760px;height:auto" loading="lazy" />
+      <a href="{{ '/support/dialoguedoctor/img/signal-flow-2.2.svg' | relative_url }}" aria-label="{{ flow_copy.expand | escape }}" style="display:block">
+        <img src="{{ '/support/dialoguedoctor/img/signal-flow-2.2.svg' | relative_url }}" alt="{{ flow_copy.caption | escape }}" width="1120" height="866" style="display:block;width:100%;min-width:760px;height:auto" loading="lazy" />
       </a>
     </div>
-    <figcaption style="margin-top:10px">{{ flow_copy.caption | escape }} <a href="{{ '/support/dialoguedoctor/img/signal-flow-2.1.svg' | relative_url }}">{{ flow_copy.expand | escape }}</a></figcaption>
+    <figcaption style="margin-top:10px">{{ flow_copy.caption | escape }} <a href="{{ '/support/dialoguedoctor/img/signal-flow-2.2.svg' | relative_url }}">{{ flow_copy.expand | escape }}</a></figcaption>
   </figure>
 </section>
