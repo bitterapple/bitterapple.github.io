@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="610" viewBox="0 0 1120 610" role="img" aria-labelledby="title desc">
-<title id="title">TextureMatch 1.3 – signal flow</title>
-<desc id="desc">The dry Target DAW input is captured separately for Target Learn. Reference file or sidechain is analyzed and compared with the Target profile to create a Match model. Channel-mode spectral analysis combines EQ, Dynamic EQ, transient and residual, compression and expansion, envelope, sibilance and high-frequency corrections into one gain, reconstructs the audio, applies experimental harmonic saturation, then adjusts output gain. Analysis and control signals do not mix the Reference audio into the output.</desc>
+<title id="title">TextureMatch 1.4 – signal flow</title>
+<desc id="desc">The dry Target DAW input is captured separately for Target Learn. Reference file or sidechain is analyzed and compared with the Target profile to create a Match model. Channel-mode spectral analysis combines EQ, Dynamic EQ, transient and residual, compression and expansion, envelope, sibilance and high-frequency corrections into one gain, reconstructs the audio, applies optional manual harmonic shaping (Legacy uses the learned density difference), then adjusts output gain. Analysis and control signals do not mix the Reference audio into the output.</desc>
 <defs>
  <marker id="arrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#535c63"/></marker>
  <marker id="controlArrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#7e8790"/></marker>
@@ -73,14 +73,15 @@
  <path d="M326 339H395" class="control"/>
  <!-- Harmonic texture is a distinct post-spectral stage. -->
  <path d="M995 195H1103V464H526V489" class="control"/>
+ <text x="895" y="459" text-anchor="middle" class="small">Legacy drive / density reference</text>
  <path d="M181 443V489" class="audio"/>
  <rect x="36" y="489" width="290" height="55" rx="5" class="box"/>
  <text x="181" y="511" text-anchor="middle" class="unit">Inverse FFT &amp; overlap-add</text>
  <text x="181" y="530" text-anchor="middle" class="small">Return to time-domain audio</text>
  <path d="M326 516.5H395" class="audio"/>
  <rect x="395" y="489" width="262" height="55" rx="5" class="box" style="fill:#f9edd4;stroke:#b17c2a"/>
- <text x="526" y="511" text-anchor="middle" class="title">Harmonic Sat (Exp)</text>
- <text x="526" y="530" text-anchor="middle" class="small">Model-driven texture saturation</text>
+ <text x="526" y="511" text-anchor="middle" class="title">Harmonic</text>
+ <text x="526" y="530" text-anchor="middle" class="small">Soft / Round / Firm · Legacy · BYP</text>
  <path d="M657 516.5H704" class="audio"/>
  <rect x="704" y="489" width="148" height="55" rx="5" class="box"/>
  <text x="778" y="522" text-anchor="middle" class="unit">Output gain</text>

@@ -78,9 +78,9 @@
   summary: Reference-based character matching plug-in that matches more than a static EQ curve.
   icon: /support/texturematch/img/texturematch.png
   url: /support/texturematch/
-  latest_order: -210
-  latest_date: "2026-12-18"
-  latest_summary: "Updated the macOS build environment and plug-in SDKs."
+  latest_order: -213
+  latest_date: "2026-12-24"
+  latest_summary: "Version 1.4.0 adds manual Harmonic shaping with Soft, Round and Firm, a dedicated bypass and live before/after/difference spectra. Legacy mode preserves old sessions. Available for macOS (AAX, AU, VST3) and Windows x64 (VST3)."
 
 - slug: levelrangeeq
   title: Level Range EQ
