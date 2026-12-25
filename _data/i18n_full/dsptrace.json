@@ -66,7 +66,7 @@
     "If you want to suggest analysis workflows or plug-in types that DSPTrace should handle well, feel free to send them."
   ],
   "source_summary": "Beta plug-in analyzer for loading AU/VST processors, sweeping parameters, and turning compressor, EQ, saturation, timing, and automation behavior into repeatable trace graphs.",
-  "source_update": "Updated the macOS build environment and plug-in SDKs.",
+  "source_update": "Reduced CPU load for FFT processing. Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3).",
   "locales": {
     "ja": [
       "目指している機能",

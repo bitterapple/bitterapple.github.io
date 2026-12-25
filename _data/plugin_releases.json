@@ -2,7 +2,7 @@
   "releases": {
     "bandmatrix": {
       "name": "BandMatrix",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "images": [
         "/support/bandmatrix/img/showcase-20261217.png"
       ],
@@ -12,7 +12,7 @@
     },
     "dsptrace": {
       "name": "DSPTrace",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "images": [
         "/support/DSPTrace/img/measured-20261217.png"
       ],
@@ -21,18 +21,18 @@
     },
     "dialoguedoctor": {
       "name": "DialogueDoctor",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "images": [
         "/support/dialoguedoctor/img/trace-20261217.png"
       ],
       "mac_route": "/download/dialoguedoctor/macos/",
       "win_route": "/download/dialoguedoctor/windows-vst3/",
       "mac_min": "14",
-      "win_version": "2.2.0"
+      "win_version": "2.3.0"
     },
     "distance": {
       "name": "Distance",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "images": [
         "/support/distance/img/showcase-20261217.png"
       ],
@@ -42,7 +42,7 @@
     },
     "levelrangeeq": {
       "name": "LevelRangeEQ",
-      "version": "2.5.0",
+      "version": "2.6.0",
       "images": [
         "/support/levelrangeeq/img/showcase-20261217.png"
       ],
@@ -62,7 +62,7 @@
     },
     "phaseslice": {
       "name": "PhaseSlice",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "images": [
         "/support/phaseslice/img/showcase-20261217.png"
       ],
@@ -72,7 +72,7 @@
     },
     "propagation": {
       "name": "Propagation",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "images": [
         "/support/Propagation/img/showcase-20261217.png"
       ],
@@ -82,7 +82,7 @@
     },
     "sourcefield": {
       "name": "SourceField",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "images": [
         "/support/sourcefield/img/showcase-20261217.png"
       ],
@@ -91,7 +91,7 @@
     },
     "spectralleveler": {
       "name": "SpectralLeveler",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "images": [
         "/support/spectralleveler/img/showcase-20261217.png"
       ],
@@ -101,7 +101,7 @@
     },
     "texturematch": {
       "name": "TextureMatch",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "images": [
         "/support/texturematch/img/harmonic-1.4.0.png"
       ],
@@ -110,7 +110,7 @@
     },
     "weavegate": {
       "name": "WeaveGate",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "images": [
         "/support/WeaveGate/img/showcase-20261217.png"
       ],

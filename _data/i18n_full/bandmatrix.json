@@ -58,7 +58,7 @@
     "Please include: OS version, host app version, and a short description (or screenshot) of the issue."
   ],
   "source_summary": "Free variable-band sidechain dynamics plug-in with compression, expansion, flexible matrix routing, and Inverse sidechain mode.",
-  "source_update": "Updated the macOS build environment and plug-in SDKs.",
+  "source_update": "Refined processing that depends on the host buffer size. Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3).",
   "locales": {
     "ja": [
       "主な機能",

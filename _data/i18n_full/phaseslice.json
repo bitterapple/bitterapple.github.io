@@ -47,7 +47,7 @@
     "Please include: OS version, DAW name and version, plug-in format, and a short description or screenshot of the issue."
   ],
   "source_summary": "Free multi-band phase and timing shaper for tightening drums, transients, and frequency-specific timing problems.",
-  "source_update": "Updated the macOS build environment and plug-in SDKs.",
+  "source_update": "Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3).",
   "locales": {
     "ja": [
       "主な機能",

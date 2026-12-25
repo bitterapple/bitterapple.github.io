@@ -57,7 +57,7 @@
     "Please include: OS version, host app / Pro Tools version, and a short description (or screenshot) of the issue."
   ],
   "source_summary": "Real-time spectral dynamics plug-in for smoothing harshness and uneven resonances with frequency, level, sidechain, and inter-band reduction control.",
-  "source_update": "Updated the macOS build environment and plug-in SDKs.",
+  "source_update": "Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3).",
   "locales": {
     "ja": [
       "主な機能",

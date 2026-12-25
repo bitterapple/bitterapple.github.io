@@ -13,6 +13,7 @@
     "nasal_intro": "Reduces unwanted nasal-like noise in Timeline playback while aiming to retain natural speech. Open Global DSP and select Nasal Noise Remover; enable it and adjust Sensitivity and Amount. It is off by default. Noise Floor also lives in Global DSP.",
     "locate_title": "DAW Locate from the minimap or transcript",
     "locate_intro": "On macOS, select PTSL, MMC or MTC in Settings → DAW Locate. MMC device ID defaults to 127 (all devices) and can be changed; configure a dedicated MIDI input in the host. MMC Locate has been tested in Pro Tools; other hosts depend on their support and settings.",
+    "history_22": "Version 2.2.0 adds Nasal Noise Remover with Show Mask and a unified Lane DSP / Global DSP panel on macOS and Windows. DAW Locate via MMC or MTC and Definition are available on macOS.",
     "history_21": "Version 2.1.0 fixes a macOS speech recognition launch issue that could cause a burst of noise or AAE -9173 when stopping Pro Tools. Adds macOS Definition before EQ on supported configurations, per-lane Solo and Bypass, and gentler default vowel processing.",
     "guide_title": "How to locate in your DAW (macOS)",
     "guide_setup": "1. Configure Dialogue Doctor and Pro Tools",
@@ -25,7 +26,7 @@
     "guide_use": "2. Jump to the desired position",
     "guide_actions": [
       "Minimap: hold Command (⌘) and click a position in the small overview at the top of the timeline, next to Follow. A normal click only navigates within the plug-in.",
-      "ASR: right-click a recognized word in the Transcript row and select Locate in DAW. You can use Find to narrow the transcript first. The cursor moves to the start of the selected word.",
+      "ASR: right-click a recognized word in the Transcript row and select Locate in DAW. You can use Find to narrow the transcript first. The cursor moves to the start of the selected word. In 2.3, Command-click also locates directly; Command-Shift-click selects multiple words within the transcript.",
       "The plug-in sends a position command only after playback or recording has stopped. It does not start playback, select a region, or edit audio."
     ],
     "guide_clock": "3. Timecode and other hosts",
@@ -53,6 +54,7 @@
     "nasal_intro": "Timeline再生で、自然な発話を保ちながら不要な鼻音状ノイズを抑えます。Global DSPでNasal Noise Removerを選び、有効にしてSensitivityとAmountを調整します。初期状態はOFFです。Noise FloorもGlobal DSPに移動しました。",
     "locate_title": "ミニマップ・文字起こしからDAWロケート",
     "locate_intro": "macOSではSettings → DAW LocateでPTSL、MMC、MTCを選択できます。MMCデバイスIDは初期値127（全デバイス）で変更可能です。ホスト側で専用MIDI入力を設定してください。MMCはPro Toolsで実機確認済みで、ほかのDAWは対応状況と設定に依存します。",
+    "history_22": "macOS・Windows版2.2.0では、Show Mask付きのNasal Noise Removerを追加し、Lane DSP / Global DSPパネルを整理しました。MMC・MTCによるDAWロケートとDefinitionはmacOSで利用できます。",
     "history_21": "バージョン2.1.0では、macOSの音声認識起動処理を修正し、Pro Tools停止時にノイズやAAE -9173が発生する問題に対処しました。macOSの対応構成でEQ前のDefinitionを追加し、レーン別Solo・Bypassを追加し、母音処理の初期値を穏やかにしました。",
     "guide_title": "DAWロケートの設定・操作方法（macOS）",
     "guide_setup": "1. Dialogue DoctorとPro Toolsを設定",
@@ -65,7 +67,7 @@
     "guide_use": "2. 目的の位置へ移動",
     "guide_actions": [
       "ミニマップ：タイムライン上部のFollow横にある小さな全体表示でCommand（⌘）キーを押しながら目的の位置をクリック。通常のクリックはプラグイン内の表示移動のみです。",
-      "ASR：Transcript欄の認識済みの単語を右クリックしてLocate in DAWを選択します。Findで検索した後でも使えます。単語の先頭にロケートします。",
+      "ASR：Transcript欄の認識済みの単語を右クリックしてLocate in DAWを選択します。Findで検索した後でも使えます。単語の先頭にロケートします。 2.3ではCommand＋クリックでも直接ロケートでき、Command＋Shift＋クリックで文字起こし内の複数単語を選択できます。",
       "再生・録音が停止しているときだけ位置移動を送ります。自動再生・リージョン選択・オーディオ編集は行いません。"
     ],
     "guide_clock": "3. タイムコードとその他のDAW",
@@ -93,6 +95,7 @@
     "nasal_intro": "Reduziert unerwünschte nasal klingende Geräusche bei der Timeline-Wiedergabe und soll natürliche Sprache erhalten. Global DSP öffnen, Nasal Noise Remover auswählen, aktivieren und Sensitivity sowie Amount einstellen. Standardmäßig deaktiviert. Noise Floor befindet sich ebenfalls unter Global DSP.",
     "locate_title": "DAW Locate über Minimap und Transkript",
     "locate_intro": "Unter macOS in Settings → DAW Locate PTSL, MMC oder MTC auswählen. Die MMC-Geräte-ID ist standardmäßig 127 (alle Geräte) und einstellbar. Einen separaten MIDI-Eingang im Host konfigurieren. MMC wurde in Pro Tools getestet; andere Hosts hängen von deren Unterstützung und Einstellungen ab.",
+    "history_22": "Version 2.2.0 ergänzt unter macOS und Windows Nasal Noise Remover mit Show Mask und ein gemeinsames Lane DSP / Global DSP-Bedienfeld. DAW Locate über MMC oder MTC und Definition sind unter macOS verfügbar.",
     "history_21": "Version 2.1.0 behebt ein Problem beim Start der Spracherkennung unter macOS, das beim Stoppen von Pro Tools ein Störgeräusch oder AAE -9173 auslösen konnte. Neu sind Definition vor dem EQ unter macOS für unterstützte Konfigurationen, Solo und Bypass pro Spur sowie sanftere Vokal-Standardeinstellungen.",
     "guide_title": "DAW-Locate einrichten und verwenden (macOS)",
     "guide_setup": "1. Dialogue Doctor und Pro Tools konfigurieren",
@@ -105,7 +108,7 @@
     "guide_use": "2. Position ansteuern",
     "guide_actions": [
       "Minimap: Command (⌘) gedrückt halten und auf die gewünschte Position in der kleinen Übersicht klicken. Ein normaler Klick navigiert nur im Plug-in.",
-      "ASR: Mit der rechten Maustaste auf ein erkanntes Wort in der Transcript-Zeile klicken und Locate in DAW auswählen. Find kann zuvor verwendet werden. Die Position ist der Wortanfang.",
+      "ASR: Mit der rechten Maustaste auf ein erkanntes Wort in der Transcript-Zeile klicken und Locate in DAW auswählen. Find kann zuvor verwendet werden. Die Position ist der Wortanfang. Ab 2.3 ist der direkte Sprung auch per Command-Klick möglich; Command-Umschalt-Klick wählt mehrere Wörter im Transkript aus.",
       "Nur bei gestoppter Wiedergabe/Aufnahme; kein automatischer Wiedergabestart, keine Bereichsauswahl oder Audiobearbeitung."
     ],
     "guide_clock": "3. Timecode und weitere Hosts",
@@ -133,6 +136,7 @@
     "nasal_intro": "Atténue les bruits à caractère nasal indésirables pendant la lecture Timeline, en visant à préserver la parole naturelle. Dans Global DSP, choisir Nasal Noise Remover, l’activer et ajuster Sensitivity et Amount. Désactivé par défaut. Noise Floor se trouve aussi dans Global DSP.",
     "locate_title": "Localisation DAW depuis la minicarte ou la transcription",
     "locate_intro": "Sous macOS, choisir PTSL, MMC ou MTC dans Settings → DAW Locate. L’identifiant MMC vaut 127 (tous les appareils) par défaut et peut être modifié. Configurer une entrée MIDI dédiée dans la station. MMC a été testé dans Pro Tools ; les autres hôtes dépendent de leur compatibilité et de leurs réglages.",
+    "history_22": "La version 2.2.0 ajoute Nasal Noise Remover avec Show Mask et un panneau Lane DSP / Global DSP unifié sous macOS et Windows. Le positionnement dans la DAW via MMC ou MTC et Definition sont disponibles sous macOS.",
     "history_21": "La version 2.1.0 corrige un problème de lancement de la reconnaissance vocale sous macOS qui pouvait provoquer un bruit soudain ou l’erreur AAE -9173 à l’arrêt de Pro Tools. Elle ajoute Definition avant l’EQ sous macOS sur les configurations compatibles, Solo et Bypass par piste, ainsi que des réglages de voyelles plus doux par défaut.",
     "guide_title": "Configurer et utiliser la localisation DAW (macOS)",
     "guide_setup": "1. Configurer Dialogue Doctor et Pro Tools",
@@ -145,7 +149,7 @@
     "guide_use": "2. Aller à la position souhaitée",
     "guide_actions": [
       "Minicarte : maintenir Commande (⌘) et cliquer sur la position voulue dans la petite vue d’ensemble. Un clic simple ne déplace que la vue du plug-in.",
-      "ASR : clic droit sur un mot reconnu dans Transcript, puis Locate in DAW. Find peut servir à rechercher le mot. La position correspond au début du mot.",
+      "ASR : clic droit sur un mot reconnu dans Transcript, puis Locate in DAW. Find peut servir à rechercher le mot. La position correspond au début du mot. Depuis la version 2.3, Commande-clic permet aussi de localiser directement ; Commande-Maj-clic sélectionne plusieurs mots dans le transcript.",
       "Uniquement à l’arrêt de la lecture ou de l’enregistrement ; aucun démarrage, sélection de région ou montage audio automatique."
     ],
     "guide_clock": "3. Timecode et autres hôtes",
@@ -173,6 +177,7 @@
     "nasal_intro": "Atenúa el ruido nasal no deseado durante la reproducción Timeline procurando conservar la voz natural. En Global DSP, selecciona Nasal Noise Remover, actívalo y ajusta Sensitivity y Amount. Está desactivado por defecto. Noise Floor también está en Global DSP.",
     "locate_title": "Localización en el DAW desde el minimapa o la transcripción",
     "locate_intro": "En macOS, selecciona PTSL, MMC o MTC en Settings → DAW Locate. El ID MMC predeterminado es 127 (todos los dispositivos) y se puede cambiar. Configura una entrada MIDI dedicada en el host. MMC se ha probado en Pro Tools; otros hosts dependen de su compatibilidad y ajustes.",
+    "history_22": "La versión 2.2.0 añade Nasal Noise Remover con Show Mask y un panel unificado Lane DSP / Global DSP en macOS y Windows. La localización en el DAW mediante MMC o MTC y Definition están disponibles en macOS.",
     "history_21": "La versión 2.1.0 corrige un problema de inicio del reconocimiento de voz en macOS que podía provocar un ruido repentino o el error AAE -9173 al detener Pro Tools. Añade Definition antes del EQ en macOS en configuraciones compatibles, Solo y Bypass por pista y ajustes de vocales más suaves por defecto.",
     "guide_title": "Configurar y usar la localización del DAW (macOS)",
     "guide_setup": "1. Configurar Dialogue Doctor y Pro Tools",
@@ -185,7 +190,7 @@
     "guide_use": "2. Ir a la posición deseada",
     "guide_actions": [
       "Minimapa: mantén pulsado Command (⌘) y haz clic en el punto deseado de la vista general. Un clic normal solo navega dentro del plug-in.",
-      "ASR: clic derecho en una palabra reconocida de Transcript y elige Locate in DAW. Puedes buscar primero con Find. Se localiza el inicio de la palabra.",
+      "ASR: clic derecho en una palabra reconocida de Transcript y elige Locate in DAW. Puedes buscar primero con Find. Se localiza el inicio de la palabra. En 2.3, Comando-clic también localiza directamente; Comando-Mayús-clic selecciona varias palabras dentro de la transcripción.",
       "Solo con reproducción/grabación detenidas; no inicia reproducción, selecciona regiones ni edita audio."
     ],
     "guide_clock": "3. Código de tiempo y otros hosts",
@@ -213,6 +218,7 @@
     "nasal_intro": "Atenua ruídos nasais indesejados durante a reprodução Timeline, procurando preservar a fala natural. Em Global DSP, selecione Nasal Noise Remover, ative e ajuste Sensitivity e Amount. Está desativado por predefinição. Noise Floor também está em Global DSP.",
     "locate_title": "Localização na DAW pelo minimapa ou pela transcrição",
     "locate_intro": "No macOS, selecione PTSL, MMC ou MTC em Settings → DAW Locate. O ID MMC predefinido é 127 (todos os dispositivos) e pode ser alterado. Configure uma entrada MIDI dedicada no anfitrião. MMC foi testado no Pro Tools; outros anfitriões dependem do suporte e das definições.",
+    "history_22": "A versão 2.2.0 acrescenta Nasal Noise Remover com Show Mask e um painel unificado Lane DSP / Global DSP no macOS e Windows. A localização na DAW via MMC ou MTC e Definition estão disponíveis no macOS.",
     "history_21": "A versão 2.1.0 corrige um problema no arranque do reconhecimento de fala no macOS que podia causar ruído súbito ou o erro AAE -9173 ao parar o Pro Tools. Inclui Definition antes do EQ no macOS em configurações compatíveis, Solo e Bypass por faixa e ajustes iniciais de vogais mais suaves.",
     "guide_title": "Configurar e usar a localização na DAW (macOS)",
     "guide_setup": "1. Configurar Dialogue Doctor e Pro Tools",
@@ -225,7 +231,7 @@
     "guide_use": "2. Ir à posição pretendida",
     "guide_actions": [
       "Minimapa: mantenha Command (⌘) premido e clique na posição na vista geral. Um clique normal só navega no plug-in.",
-      "ASR: clique com o botão direito numa palavra reconhecida em Transcript e selecione Locate in DAW. Pode procurar primeiro com Find. A posição é o início da palavra.",
+      "ASR: clique com o botão direito numa palavra reconhecida em Transcript e selecione Locate in DAW. Pode procurar primeiro com Find. A posição é o início da palavra. Na versão 2.3, Command-clique também permite localizar diretamente; Command-Shift-clique seleciona várias palavras no transcript.",
       "Apenas com reprodução/gravação paradas; não inicia reprodução, seleciona regiões nem edita áudio."
     ],
     "guide_clock": "3. Timecode e outros anfitriões",
@@ -253,6 +259,7 @@
     "nasal_intro": "Уменьшает нежелательные призвуки носового характера при воспроизведении Timeline, стремясь сохранить естественную речь. В Global DSP выберите Nasal Noise Remover, включите его и настройте Sensitivity и Amount. По умолчанию выключен. Noise Floor также находится в Global DSP.",
     "locate_title": "Переход в DAW с мини-карты или из расшифровки",
     "locate_intro": "В macOS выберите PTSL, MMC или MTC в Settings → DAW Locate. ID MMC по умолчанию 127 (все устройства), его можно изменить. Настройте отдельный MIDI-вход в хосте. MMC проверен в Pro Tools; работа в других хостах зависит от поддержки и настроек.",
+    "history_22": "Версия 2.2.0 добавляет Nasal Noise Remover с Show Mask и общую панель Lane DSP / Global DSP в macOS и Windows. Переход к позиции в DAW через MMC или MTC и Definition доступны в macOS.",
     "history_21": "В версии 2.1.0 устранена проблема запуска распознавания речи в macOS, которая могла приводить к резкому шуму или ошибке AAE -9173 при остановке Pro Tools. Добавлены Definition перед EQ в поддерживаемых конфигурациях macOS, Solo и Bypass для отдельных дорожек и более мягкие настройки обработки гласных по умолчанию.",
     "guide_title": "Настройка и использование перехода в DAW (macOS)",
     "guide_setup": "1. Настройте Dialogue Doctor и Pro Tools",
@@ -265,7 +272,7 @@
     "guide_use": "2. Перейдите к нужной позиции",
     "guide_actions": [
       "Мини-карта: удерживайте Command (⌘) и щёлкните нужную позицию на обзорной шкале. Обычный щелчок перемещает только вид плагина.",
-      "ASR: щёлкните правой кнопкой распознанное слово в Transcript и выберите Locate in DAW. Можно предварительно найти слово через Find. Переход выполняется к началу слова.",
+      "ASR: щёлкните правой кнопкой распознанное слово в Transcript и выберите Locate in DAW. Можно предварительно найти слово через Find. Переход выполняется к началу слова. В 2.3 Command-щелчок также выполняет прямой переход; Command-Shift-щелчок выделяет несколько слов в транскрипте.",
       "Только после остановки воспроизведения/записи; без автоматического запуска, выделения региона или редактирования аудио."
     ],
     "guide_clock": "3. Таймкод и другие хосты",
@@ -293,6 +300,7 @@
     "nasal_intro": "Timeline 재생에서 자연스러운 발화를 유지하면서 불필요한 비음성 잡음을 줄입니다. Global DSP에서 Nasal Noise Remover를 선택하고 활성화한 뒤 Sensitivity와 Amount를 조절합니다. 기본값은 꺼짐입니다. Noise Floor도 Global DSP에 있습니다.",
     "locate_title": "미니맵 또는 음성 인식 텍스트에서 DAW 위치 이동",
     "locate_intro": "macOS에서는 Settings → DAW Locate에서 PTSL, MMC 또는 MTC를 선택합니다. MMC 장치 ID 기본값은 127(모든 장치)이며 변경할 수 있습니다. 호스트에서 전용 MIDI 입력을 설정하세요. MMC는 Pro Tools에서 확인했으며 다른 호스트는 지원 여부와 설정에 따라 달라집니다.",
+    "history_22": "macOS 및 Windows 버전 2.2.0에는 Show Mask를 지원하는 Nasal Noise Remover와 통합 Lane DSP / Global DSP 패널이 추가되었습니다. MMC 또는 MTC를 통한 DAW 위치 이동과 Definition은 macOS에서 사용할 수 있습니다.",
     "history_21": "2.1.0에서는 macOS 음성 인식 실행 과정에서 Pro Tools 정지 시 갑작스러운 소음이나 AAE -9173 오류가 발생할 수 있던 문제를 수정했습니다. macOS의 지원되는 구성에서 EQ 앞의 Definition을 추가하고, 레인별 Solo 및 Bypass를 추가하고 모음 처리 기본값을 완화했습니다.",
     "guide_title": "DAW 위치 이동 설정 및 사용법 (macOS)",
     "guide_setup": "1. Dialogue Doctor와 Pro Tools 설정",
@@ -305,7 +313,7 @@
     "guide_use": "2. 원하는 위치로 이동",
     "guide_actions": [
       "미니맵: Command (⌘) 키를 누른 채 작은 전체 보기에서 원하는 위치를 클릭합니다. 일반 클릭은 플러그인 내부의 보기만 이동합니다.",
-      "ASR: Transcript의 인식된 단어를 우클릭하고 Locate in DAW를 선택합니다. Find로 먼저 검색할 수 있습니다. 단어 시작점으로 이동합니다.",
+      "ASR: Transcript의 인식된 단어를 우클릭하고 Locate in DAW를 선택합니다. Find로 먼저 검색할 수 있습니다. 단어 시작점으로 이동합니다. 2.3에서는 Command-클릭으로 바로 이동하고 Command-Shift-클릭으로 전사 내 여러 단어를 선택할 수 있습니다.",
       "재생/녹음 정지 상태에서만 위치 명령을 보내며 재생 시작, 구간 선택, 오디오 편집은 하지 않습니다."
     ],
     "guide_clock": "3. 타임코드 및 다른 호스트",
@@ -333,6 +341,7 @@
     "nasal_intro": "在 Timeline 播放中减少不必要的鼻音状噪声，尽量保留自然语音。在 Global DSP 中选择 Nasal Noise Remover，启用后调整 Sensitivity 与 Amount。默认关闭。Noise Floor 同样位于 Global DSP。",
     "locate_title": "从小地图或转录文本定位 DAW",
     "locate_intro": "在 macOS 中通过 Settings → DAW Locate 选择 PTSL、MMC 或 MTC。MMC 设备 ID 默认 127（所有设备），可更改。请在宿主中配置专用 MIDI 输入。MMC 已在 Pro Tools 中验证，其他宿主取决于支持情况与设置。",
+    "history_22": "macOS 和 Windows 版 2.2.0 新增带 Show Mask 的 Nasal Noise Remover 和统一的 Lane DSP / Global DSP 面板。通过 MMC 或 MTC 进行 DAW 定位以及 Definition 功能适用于 macOS。",
     "history_21": "2.1.0 修复了 macOS 语音识别启动时可能导致 Pro Tools 停止播放出现突发噪声或 AAE -9173 错误的问题。在 macOS 支持的配置中增加 EQ 前的 Definition，并增加轨道级 Solo 和 Bypass，并采用更温和的元音处理默认值。",
     "guide_title": "设置和使用 DAW 定位（macOS）",
     "guide_setup": "1. 设置 Dialogue Doctor 和 Pro Tools",
@@ -345,7 +354,7 @@
     "guide_use": "2. 跳转到目标位置",
     "guide_actions": [
       "小地图：按住 Command (⌘) 并点击小型总览中的目标位置。普通点击仅调整插件内部视图。",
-      "ASR：右键点击 Transcript 中已识别的单词，选择 Locate in DAW。可先通过 Find 搜索，定位至单词起点。",
+      "ASR：右键点击 Transcript 中已识别的单词，选择 Locate in DAW。可先通过 Find 搜索，定位至单词起点。 2.3 还支持 Command 点击直接定位，以及 Command-Shift 点击在转录中选择多个单词。",
       "仅在停止播放或录音时发送定位命令，不自动启动播放、选择区域或编辑音频。"
     ],
     "guide_clock": "3. 时间码及其他宿主",
@@ -373,6 +382,7 @@
     "nasal_intro": "在 Timeline 播放中減少不必要的鼻音狀雜訊，盡量保留自然語音。在 Global DSP 中選擇 Nasal Noise Remover，啟用後調整 Sensitivity 與 Amount。預設關閉。Noise Floor 同樣位於 Global DSP。",
     "locate_title": "從小地圖或轉錄文字定位 DAW",
     "locate_intro": "在 macOS 中透過 Settings → DAW Locate 選擇 PTSL、MMC 或 MTC。MMC 裝置 ID 預設 127（所有裝置），可更改。請在宿主中設定專用 MIDI 輸入。MMC 已在 Pro Tools 中驗證，其他宿主取決於支援情況與設定。",
+    "history_22": "macOS 與 Windows 版 2.2.0 新增支援 Show Mask 的 Nasal Noise Remover 和統一的 Lane DSP / Global DSP 面板。透過 MMC 或 MTC 進行 DAW 定位及 Definition 功能適用於 macOS。",
     "history_21": "2.1.0 修正了 macOS 語音辨識啟動時可能導致 Pro Tools 停止播放出現突發雜訊或 AAE -9173 錯誤的問題。在 macOS 支援的配置中新增 EQ 前的 Definition，並新增音軌級 Solo 和 Bypass，並採用更溫和的母音處理預設值。",
     "guide_title": "設定與使用 DAW 定位（macOS）",
     "guide_setup": "1. 設定 Dialogue Doctor 與 Pro Tools",
@@ -385,7 +395,7 @@
     "guide_use": "2. 跳至目標位置",
     "guide_actions": [
       "小地圖：按住 Command (⌘) 並點擊小型總覽中的目標位置。一般點擊僅移動外掛內部檢視。",
-      "ASR：右鍵點擊 Transcript 中已辨識的單字，選擇 Locate in DAW。可先透過 Find 搜尋，定位至單字起點。",
+      "ASR：右鍵點擊 Transcript 中已辨識的單字，選擇 Locate in DAW。可先透過 Find 搜尋，定位至單字起點。 2.3 也支援 Command 點擊直接定位，以及 Command-Shift 點擊在轉錄中選取多個單字。",
       "僅於停止播放或錄音時傳送定位命令，不會自動開始播放、選取區域或編輯音訊。"
     ],
     "guide_clock": "3. 時間碼與其他宿主",

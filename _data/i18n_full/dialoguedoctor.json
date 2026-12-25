@@ -35,7 +35,7 @@
     "Please include your OS, host version, and a short description or screenshot of the issue."
   ],
   "source_summary": "Free dialogue cleanup plug-in with four-source processing, editable timeline and custom lanes, local speech recognition and Live Mode.",
-  "source_update": "Version 2.2.0 adds Nasal Noise Remover with Show Mask and a unified Lane DSP / Global DSP panel on macOS and Windows. DAW Locate via MMC or MTC and Definition are available on macOS.",
+  "source_update": "Version 2.3.0 improves local ASR so recognized text is preserved, and increases the maximum strength of Nasal Noise Remover. On macOS, Command-click a transcript word to locate in the DAW, and Command-Shift-click to select multiple words. DAW Locate supports 23.976 and 29.97 non-drop-frame timecode.",
   "locales": {
     "ja": [
       "4つのSourceに分類してセリフを整える",

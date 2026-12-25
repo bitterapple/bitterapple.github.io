@@ -74,7 +74,7 @@
     "kjdevapphelp@gmail.com"
   ],
   "source_summary": "Multiband gate and spectral expander for shaping how frequency regions open, close, influence each other, and transition over time.",
-  "source_update": "Updated the macOS build environment and plug-in SDKs.",
+  "source_update": "Improved signal continuity during engine transitions. Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3).",
   "locales": {
     "ja": [
       "主な機能",

@@ -128,7 +128,7 @@
     "Please include: OS version, host DAW, plug-in format, SourceField version, and a short description of what you expected to hear or see."
   ],
   "source_summary": "Free 2D source placement plug-in for ASMR-like mono, stereo, and 5.1 positioning, with blur-based spatial softening, source direction, listener perspective, distance-style tone shaping, motion drift, and input-reactive visual feedback from an XY field.",
-  "source_update": "Updated the macOS build environment and plug-in SDKs.",
+  "source_update": "Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3).",
   "locales": {
     "ja": [
       "主な機能",

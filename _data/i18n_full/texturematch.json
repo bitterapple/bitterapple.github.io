@@ -70,7 +70,7 @@
     "Please include: OS version, host DAW, plug-in format, TextureMatch version, and a short description of what you expected to hear or see."
   ],
   "source_summary": "Reference-based character matching plug-in that matches more than a static EQ curve.",
-  "source_update": "Version 1.4.0 adds manual Harmonic shaping with Soft, Round and Firm, a dedicated bypass and live before/after/difference spectra. Legacy mode preserves old sessions. Available for macOS (AAX, AU, VST3) and Windows x64 (VST3).",
+  "source_update": "Reduced CPU load while preserving equivalent output in regression tests. Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3).",
   "locales": {
     "ja": [
       "主な機能",

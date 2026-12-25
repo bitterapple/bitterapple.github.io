@@ -117,7 +117,7 @@
     "Please include: OS version, host app / Pro Tools version, and a short description (or screenshot) of the issue."
   ],
   "source_summary": "Free IR-inspired algorithmic reverb that turns captured spaces into editable size, density, width, clarity, and motion controls.",
-  "source_update": "Updated the macOS build environment and plug-in SDKs.",
+  "source_update": "Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3).",
   "locales": {
     "ja": [
       "主な機能",
