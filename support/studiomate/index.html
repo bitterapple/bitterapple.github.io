@@ -5,57 +5,60 @@ description: "Studio Mate is an iPad recording-session app for adding synchroniz
 apple_itunes_app: "app-id=6751773140"
 favicon: "/support/img/studiomate_icon.png"
 ---
-      <header class="header">
-        <div
-          style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap"
-        >
-          <img
-            src="../img/studiomate_icon.png"
-            alt="Studio Mate icon"
-            style="
-              width: 64px;
-              height: 64px;
-              border-radius: 14px;
-              border: 1px solid rgba(255, 255, 255, 0.12);
-            "
-            loading="lazy"
-          />
-          <div>
-            <h1 style="margin: 0">Studio Mate</h1>
-            <p class="muted" style="margin: 6px 0 0; font-size: 13px">
-              <strong>Released</strong> — <strong>Version 3.5</strong>.
-            </p>
-          </div>
-        </div>
-        <p>
-          Studio Mate lets you quickly locate your DAW (e.g., Pro Tools) from
-          timecode markers added on top of a PDF. Use scores, scripts, and
-          review PDFs “as is” and cut the back-and-forth between recording,
-          editing, and review. Version 3.5 improves PDF import, sharing, and
-          export, with a page progress bar, resizable thumbnails, and a Pro
-          Tools MIDI Input Devices setup guide in Help / FAQ.
-          <span class="muted"><br />iPad + DAW via MIDI (MTC/MMC).</span>
-        </p>
-
-        <div class="nav">
-          <a class="btn" href="{{ '/' | relative_url }}">← All apps</a>
-          <a
-            class="btn"
-            href="https://apps.apple.com/jp/app/studio-mate/id6751773140"
-            target="_blank"
-            rel="noopener"
-            >View on the App Store</a
-          >
-          <a
-            class="btn"
-            href="mailto:kjdevapphelp@gmail.com?subject=Studio%20Mate%20Support"
-            >Contact support</a
-          >
-        </div>
-      </header>
-
-      <section class="section">
-        <h2>Key features</h2>
+<style>
+.sm-intro { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:24px 36px; align-items:center; }
+.sm-intro > * { min-width:0; }
+.sm-brand { display:flex; align-items:center; gap:12px; }
+.sm-brand img { width:48px;height:48px;flex:none; }
+.sm-brand h1 { margin:0;font-size:clamp(26px,4vw,36px); }
+.sm-intro .sm-headline { margin:20px 0 12px; font-size:clamp(27px,4vw,51px);line-height:1.13;letter-spacing:-.035em; }
+.sm-primary { background:var(--text);color:var(--bg);border-color:var(--text); }
+.sm-primary:hover { background:var(--panel-strong);color:var(--text); }
+.sm-intro figure { margin:0; }
+.sm-intro img { width:100%; height:auto; }
+.sm-intro .sm-brand img { width:48px; height:48px; }
+.sm-steps { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 26px; list-style:none; padding:0;margin:0;max-width:none!important; }
+.sm-steps li { margin:0!important; border-top:1px solid var(--border);padding-top:14px; }
+.sm-steps h3 { margin:0 0 8px;font-size:18px; }
+.sm-steps p { margin:0; }
+.sm-quicklinks { display:flex; flex-wrap:wrap; gap:8px 20px; margin:16px 0 0; }
+.sm-quicklinks a { font-size:14px; }
+.sm-details { border-top:1px solid var(--border); padding:15px 0; margin:0; }
+.sm-details > summary { cursor:pointer; font-size:18px;font-weight:600; }
+.sm-details[open] > summary { margin-bottom:14px; }
+.sm-details .section { padding:16px 0; border:0; }
+.sm-features .grid > div { border-top:1px solid var(--border);padding-top:14px; }
+.sm-features ul { margin:0;padding-left:20px; }
+@media (max-width:700px) { .sm-intro,.sm-steps { grid-template-columns:1fr; } .sm-intro figure { max-width:520px; } }
+</style>
+<header class="header sm-intro">
+<div>
+  <div class="sm-brand"><img src="../img/studiomate_icon.png" alt="Studio Mate icon" width="48" height="48"><h1>Studio Mate</h1></div>
+  <p class="muted" style="font-size:13px">iPad + DAW via MIDI (MTC/MMC).</p>
+  <h2 class="sm-headline">Tap a score or script. Return to the same take.</h2>
+  <p>For recording engineers, directors and editors: mark the PDF during a session, then jump back to that exact time in Pro Tools or another MIDI-compatible DAW. No searching the timeline by hand.</p>
+  <div class="nav">
+    <a class="btn sm-primary" href="https://apps.apple.com/jp/app/studio-mate/id6751773140" target="_blank" rel="noopener">View on the App Store</a>
+    <a class="btn" href="mailto:kjdevapphelp@gmail.com?subject=Studio%20Mate%20Support">Contact support</a>
+  </div>
+  <p class="muted" style="font-size:13px">Current version: 3.8<br>Requires iPadOS 15.6 or later.</p>
+  <div class="sm-quicklinks">
+    <a href="#setup">Connection and setup</a><a href="#release-notes">Release history</a><a href="{{ '/' | relative_url }}">← All apps</a>
+  </div>
+</div>
+<figure>
+  <img src="img/IMG_6668.JPG" alt="Studio Mate overview comic: record in DAW, tap to add marker, tap marker later on iPad, locate the same spot in the DAW" width="1536" height="1024">
+  <figcaption class="muted">Record in your DAW → add markers in the PDF → tap a marker later → your DAW locates to the same time.</figcaption>
+</figure>
+</header>
+<section class="section" id="workflow"><h2>How it works (quick overview)</h2>
+<ol class="sm-steps">
+<li><h3>1. Record</h3><p>With your DAW running, follow the score or script on iPad.</p></li>
+<li><h3>2. Mark the PDF</h3><p>Tap the page to capture the current DAW timecode; keep OK/NG notes right beside it.</p></li>
+<li><h3>3. Locate and review</h3><p>Stop the DAW and tap the saved timecode marker to return to that point.</p></li>
+</ol></section>
+<section class="section sm-features"><div class="grid">
+<div><h2>Key features</h2>
         <ul
           class="muted"
           style="margin: 0; padding-left: 18px; font-size: 13px"
@@ -66,10 +69,8 @@ favicon: "/support/img/studiomate_icon.png"
           <li>Adjust pre-roll for talent or orchestra sessions.</li>
           <li>Use the built-in stopwatch to mark elapsed time without a DAW link.</li>
         </ul>
-      </section>
-
-      <section class="section">
-        <h2>Great for</h2>
+      </div>
+<div><h2>Great for</h2>
         <ul
           class="muted"
           style="margin: 0; padding-left: 18px; font-size: 13px"
@@ -80,30 +81,10 @@ favicon: "/support/img/studiomate_icon.png"
           <li><strong>BGM / SE spotting:</strong> Mark timecode on a notes PDF and return during review.</li>
           <li><strong>Review sharing:</strong> Keep direction notes in the PDF for the next stage.</li>
         </ul>
-      </section>
-
-      <section class="section">
-        <h2>How it works (quick overview)</h2>
-        <figure style="margin: 12px 0 0">
-          <img
-            src="img/IMG_6668.JPG"
-            alt="Studio Mate overview comic: record in DAW, tap to add marker, tap marker later on iPad, locate the same spot in the DAW"
-            style="
-              width: 100%;
-              border-radius: 14px;
-              border: 1px solid rgba(255, 255, 255, 0.12);
-            "
-            loading="lazy"
-          />
-          <figcaption class="muted" style="margin-top: 8px; font-size: 12px">
-            Record in your DAW → add markers in the PDF → tap a marker later →
-            your DAW locates to the same time.
-          </figcaption>
-        </figure>
-      </section>
-
-      <section class="section">
-        <h2>Before you start</h2>
+      </div>
+</div></section>
+      <section class="section" id="setup">
+        <details class="sm-details"><summary>Connection and setup</summary>
         <p class="muted">
           Please set up a <strong>MIDI connection</strong> between your DAW and
           this app.
@@ -168,9 +149,8 @@ favicon: "/support/img/studiomate_icon.png"
           Note: wireless MIDI can work, but USB tends to be more stable if your
           iPad sleeps.
         </p>
-      </section>
-
-      <section class="section">
+      </details></section>
+<section class="section"><details class="sm-details"><summary>More editing tools</summary><div class="section">
         <h2>How to use</h2>
         <ul
           class="muted"
@@ -185,9 +165,7 @@ favicon: "/support/img/studiomate_icon.png"
             your DAW to that position.
           </li>
         </ul>
-      </section>
-
-      <section class="section">
+      </div><div class="section">
         <h2>Interface shortcuts</h2>
 
         <h3 style="margin: 0 0 6px; font-size: 16px">Bookmarks</h3>
@@ -212,9 +190,7 @@ favicon: "/support/img/studiomate_icon.png"
           </li>
           <li>Double-tap any pen or label icon to open its settings menu.</li>
         </ul>
-      </section>
-
-      <section class="section">
+      </div><div class="section">
         <h2>Editing swatches</h2>
         <ol
           class="muted"
@@ -231,16 +207,18 @@ favicon: "/support/img/studiomate_icon.png"
             needed.
           </li>
         </ol>
-      </section>
-
+      </div></details></section>
       <section class="section" id="release-notes">
         <h2>Release history</h2>
+<p><strong>Current version: 3.8</strong> <a href="https://apps.apple.com/jp/app/studio-mate/id6751773140" target="_blank" rel="noopener">See the App Store for the latest release details.</a></p>
+<article class="card"><h3>v3.8</h3><p class="muted">Released on November 24, 2026.</p><p>Improved PDF/OCR search, customizable toolbar, restoration of the last document view and tool, bookmark undo/redo, and OCR/thumbnail cache performance.</p></article>
+<details class="sm-details"><summary>Earlier releases</summary>
         <div class="card" style="margin: 0">
           <div class="muted" style="font-size: 13px">
             <strong>v3.5</strong> — Better PDF workflow and navigation
           </div>
           <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-            Current release. Released on August 28, 2026.
+            Released on August 28, 2026.
           </p>
           <ul
             class="muted"
@@ -264,7 +242,7 @@ favicon: "/support/img/studiomate_icon.png"
             <strong>v3.3</strong> — View annotations added in other apps
           </div>
           <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-            Current release. Released on 2026-07-26.
+            Released on 2026-07-26.
           </p>
           <ul
             class="muted"
@@ -322,8 +300,7 @@ favicon: "/support/img/studiomate_icon.png"
             <li>Minor bug fixes.</li>
           </ul>
         </div>
-      </section>
-
+      </details></section>
       <section class="section">
         <h2>Support and notes</h2>
         <ul
@@ -341,7 +318,6 @@ favicon: "/support/img/studiomate_icon.png"
           <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard EULA</a>
         </p>
       </section>
-
       <section class="section">
         <h2>FAQ</h2>
 

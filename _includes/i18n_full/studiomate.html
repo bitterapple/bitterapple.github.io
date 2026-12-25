@@ -1,357 +1,339 @@
-      <header class="header">
-        <div
-          style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap"
-        >
-          <img
-            src="/support/img/studiomate_icon.png"
-            alt="{{ full_text[0] | escape }}"
-            style="
-              width: 64px;
-              height: 64px;
-              border-radius: 14px;
-              border: 1px solid rgba(255, 255, 255, 0.12);
-            "
-            loading="lazy"
-          />
-          <div>
-            <h1 style="margin: 0">{{ full_text[1] | escape }}</h1>
-            <p class="muted" style="margin: 6px 0 0; font-size: 13px">
-              <strong>{{ full_text[2] | escape }}</strong> {{ full_text[3] | escape }} <strong>{{ full_text[4] | escape }}</strong>{{ full_text[5] | escape }}
-            </p>
-          </div>
-        </div>
-        <p>
-          {{ full_text[6] | escape }}
-          <span class="muted"><br />{{ full_text[7] | escape }}</span>
-        </p>
-
-        <div class="nav">
-          <a class="btn" href="{{ full_prefix | append: '/' | relative_url }}">{{ full_text[8] | escape }}</a>
-          <a
-            class="btn"
-            href="https://apps.apple.com/jp/app/studio-mate/id6751773140"
-            target="_blank"
-            rel="noopener"
-            >{{ full_text[9] | escape }}</a
-          >
-          <a
-            class="btn"
-            href="mailto:kjdevapphelp@gmail.com?subject=Studio%20Mate%20Support"
-            >{{ full_text[10] | escape }}</a
-          >
-        </div>
-      </header>
-
-      <section class="section">
-        <h2>{{ full_text[11] | escape }}</h2>
+<style>
+.sm-intro { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:24px 36px; align-items:center; }
+.sm-intro > * { min-width:0; }
+.sm-brand { display:flex; align-items:center; gap:12px; }
+.sm-brand img { width:48px;height:48px;flex:none; }
+.sm-brand h1 { margin:0;font-size:clamp(26px,4vw,36px); }
+.sm-intro .sm-headline { margin:20px 0 12px; font-size:clamp(27px,4vw,51px);line-height:1.13;letter-spacing:-.035em; }
+.sm-primary { background:var(--text);color:var(--bg);border-color:var(--text); }
+.sm-primary:hover { background:var(--panel-strong);color:var(--text); }
+.sm-intro figure { margin:0; }
+.sm-intro img { width:100%; height:auto; }
+.sm-intro .sm-brand img { width:48px; height:48px; }
+.sm-steps { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 26px; list-style:none; padding:0;margin:0;max-width:none!important; }
+.sm-steps li { margin:0!important; border-top:1px solid var(--border);padding-top:14px; }
+.sm-steps h3 { margin:0 0 8px;font-size:18px; }
+.sm-steps p { margin:0; }
+.sm-quicklinks { display:flex; flex-wrap:wrap; gap:8px 20px; margin:16px 0 0; }
+.sm-quicklinks a { font-size:14px; }
+.sm-details { border-top:1px solid var(--border); padding:15px 0; margin:0; }
+.sm-details > summary { cursor:pointer; font-size:18px;font-weight:600; }
+.sm-details[open] > summary { margin-bottom:14px; }
+.sm-details .section { padding:16px 0; border:0; }
+.sm-features .grid > div { border-top:1px solid var(--border);padding-top:14px; }
+.sm-features ul { margin:0;padding-left:20px; }
+@media (max-width:700px) { .sm-intro,.sm-steps { grid-template-columns:1fr; } .sm-intro figure { max-width:520px; } }
+</style>
+<header class="header sm-intro">
+<div>
+  <div class="sm-brand"><img src="/support/img/studiomate_icon.png" alt="{{ full_text[0] | escape }}" width="48" height="48"><h1>{{ full_text[1] | escape }}</h1></div>
+  <p class="muted" style="font-size:13px">{{ full_text[2] | escape }}</p>
+  <h2 class="sm-headline">{{ full_text[3] | escape }}</h2>
+  <p>{{ full_text[4] | escape }}</p>
+  <div class="nav">
+    <a class="btn sm-primary" href="https://apps.apple.com/jp/app/studio-mate/id6751773140" target="_blank" rel="noopener">{{ full_text[5] | escape }}</a>
+    <a class="btn" href="mailto:kjdevapphelp@gmail.com?subject=Studio%20Mate%20Support">{{ full_text[6] | escape }}</a>
+  </div>
+  <p class="muted" style="font-size:13px">{{ full_text[7] | escape }}<br>{{ full_text[8] | escape }}</p>
+  <div class="sm-quicklinks">
+    <a href="#setup">{{ full_text[9] | escape }}</a><a href="#release-notes">{{ full_text[10] | escape }}</a><a href="{{ full_prefix | append: '/' | relative_url }}">{{ full_text[11] | escape }}</a>
+  </div>
+</div>
+<figure>
+  <img src="/support/studiomate/img/IMG_6668.JPG" alt="{{ full_text[12] | escape }}" width="1536" height="1024">
+  <figcaption class="muted">{{ full_text[13] | escape }}</figcaption>
+</figure>
+</header>
+<section class="section" id="workflow"><h2>{{ full_text[14] | escape }}</h2>
+<ol class="sm-steps">
+<li><h3>{{ full_text[15] | escape }}</h3><p>{{ full_text[16] | escape }}</p></li>
+<li><h3>{{ full_text[17] | escape }}</h3><p>{{ full_text[18] | escape }}</p></li>
+<li><h3>{{ full_text[19] | escape }}</h3><p>{{ full_text[20] | escape }}</p></li>
+</ol></section>
+<section class="section sm-features"><div class="grid">
+<div><h2>{{ full_text[21] | escape }}</h2>
         <ul
           class="muted"
           style="margin: 0; padding-left: 18px; font-size: 13px"
         >
-          <li>{{ full_text[12] | escape }}</li>
-          <li>{{ full_text[13] | escape }}</li>
-          <li>{{ full_text[14] | escape }}</li>
-          <li>{{ full_text[15] | escape }}</li>
-          <li>{{ full_text[16] | escape }}</li>
+          <li>{{ full_text[22] | escape }}</li>
+          <li>{{ full_text[23] | escape }}</li>
+          <li>{{ full_text[24] | escape }}</li>
+          <li>{{ full_text[25] | escape }}</li>
+          <li>{{ full_text[26] | escape }}</li>
         </ul>
-      </section>
-
-      <section class="section">
-        <h2>{{ full_text[17] | escape }}</h2>
+      </div>
+<div><h2>{{ full_text[27] | escape }}</h2>
         <ul
           class="muted"
           style="margin: 0; padding-left: 18px; font-size: 13px"
         >
-          <li><strong>{{ full_text[18] | escape }}</strong> {{ full_text[19] | escape }}</li>
-          <li><strong>{{ full_text[20] | escape }}</strong> {{ full_text[21] | escape }}</li>
-          <li><strong>{{ full_text[22] | escape }}</strong> {{ full_text[23] | escape }}</li>
-          <li><strong>{{ full_text[24] | escape }}</strong> {{ full_text[25] | escape }}</li>
-          <li><strong>{{ full_text[26] | escape }}</strong> {{ full_text[27] | escape }}</li>
+          <li><strong>{{ full_text[28] | escape }}</strong> {{ full_text[29] | escape }}</li>
+          <li><strong>{{ full_text[30] | escape }}</strong> {{ full_text[31] | escape }}</li>
+          <li><strong>{{ full_text[32] | escape }}</strong> {{ full_text[33] | escape }}</li>
+          <li><strong>{{ full_text[34] | escape }}</strong> {{ full_text[35] | escape }}</li>
+          <li><strong>{{ full_text[36] | escape }}</strong> {{ full_text[37] | escape }}</li>
         </ul>
-      </section>
-
-      <section class="section">
-        <h2>{{ full_text[28] | escape }}</h2>
-        <figure style="margin: 12px 0 0">
-          <img
-            src="/support/studiomate/img/IMG_6668.JPG"
-            alt="{{ full_text[29] | escape }}"
-            style="
-              width: 100%;
-              border-radius: 14px;
-              border: 1px solid rgba(255, 255, 255, 0.12);
-            "
-            loading="lazy"
-          />
-          <figcaption class="muted" style="margin-top: 8px; font-size: 12px">
-            {{ full_text[30] | escape }}
-          </figcaption>
-        </figure>
-      </section>
-
-      <section class="section">
-        <h2>{{ full_text[31] | escape }}</h2>
+      </div>
+</div></section>
+      <section class="section" id="setup">
+        <details class="sm-details"><summary>{{ full_text[38] | escape }}</summary>
         <p class="muted">
-          {{ full_text[32] | escape }} <strong>{{ full_text[33] | escape }}</strong> {{ full_text[34] | escape }}
+          {{ full_text[39] | escape }} <strong>{{ full_text[40] | escape }}</strong> {{ full_text[41] | escape }}
         </p>
 
         <h3 style="margin: 14px 0 6px; font-size: 16px">
-          {{ full_text[35] | escape }}
+          {{ full_text[42] | escape }}
         </h3>
         <ol
           class="muted"
           style="margin: 0; padding-left: 18px; font-size: 13px"
         >
-          <li>{{ full_text[36] | escape }} <strong>{{ full_text[37] | escape }}</strong>{{ full_text[38] | escape }}</li>
-          <li>{{ full_text[39] | escape }} <strong>{{ full_text[40] | escape }}</strong>{{ full_text[41] | escape }}</li>
+          <li>{{ full_text[43] | escape }} <strong>{{ full_text[44] | escape }}</strong>{{ full_text[45] | escape }}</li>
+          <li>{{ full_text[46] | escape }} <strong>{{ full_text[47] | escape }}</strong>{{ full_text[48] | escape }}</li>
           <li>
-            {{ full_text[42] | escape }} <strong>{{ full_text[43] | escape }}</strong> {{ full_text[44] | escape }}
-            <strong>{{ full_text[45] | escape }}</strong>{{ full_text[46] | escape }}
+            {{ full_text[49] | escape }} <strong>{{ full_text[50] | escape }}</strong> {{ full_text[51] | escape }}
+            <strong>{{ full_text[52] | escape }}</strong>{{ full_text[53] | escape }}
           </li>
           <li>
-            {{ full_text[47] | escape }} <strong>{{ full_text[48] | escape }}</strong> {{ full_text[49] | escape }}
-            <strong>{{ full_text[50] | escape }}</strong> {{ full_text[51] | escape }}
+            {{ full_text[54] | escape }} <strong>{{ full_text[55] | escape }}</strong> {{ full_text[56] | escape }}
+            <strong>{{ full_text[57] | escape }}</strong> {{ full_text[58] | escape }}
           </li>
         </ol>
 
-        <h3 style="margin: 14px 0 6px; font-size: 16px">{{ full_text[52] | escape }}</h3>
+        <h3 style="margin: 14px 0 6px; font-size: 16px">{{ full_text[59] | escape }}</h3>
         <ol
           class="muted"
           style="margin: 0; padding-left: 18px; font-size: 13px"
         >
           <li>
-            {{ full_text[53] | escape }}
+            {{ full_text[60] | escape }}
           </li>
-          <li>{{ full_text[54] | escape }} <strong>{{ full_text[55] | escape }}</strong>{{ full_text[56] | escape }}</li>
+          <li>{{ full_text[61] | escape }} <strong>{{ full_text[62] | escape }}</strong>{{ full_text[63] | escape }}</li>
           <li>
-            {{ full_text[57] | escape }} <strong>{{ full_text[58] | escape }}</strong> {{ full_text[59] | escape }}
-            <strong>{{ full_text[60] | escape }}</strong>{{ full_text[61] | escape }}
-          </li>
-          <li>
-            {{ full_text[62] | escape }} <strong>{{ full_text[63] | escape }}</strong> {{ full_text[64] | escape }}
-            <strong>{{ full_text[65] | escape }}</strong>{{ full_text[66] | escape }}
+            {{ full_text[64] | escape }} <strong>{{ full_text[65] | escape }}</strong> {{ full_text[66] | escape }}
+            <strong>{{ full_text[67] | escape }}</strong>{{ full_text[68] | escape }}
           </li>
           <li>
-            {{ full_text[67] | escape }} <strong>{{ full_text[68] | escape }}</strong>{{ full_text[69] | escape }} <strong>{{ full_text[70] | escape }}</strong>{{ full_text[71] | escape }}
+            {{ full_text[69] | escape }} <strong>{{ full_text[70] | escape }}</strong> {{ full_text[71] | escape }}
+            <strong>{{ full_text[72] | escape }}</strong>{{ full_text[73] | escape }}
+          </li>
+          <li>
+            {{ full_text[74] | escape }} <strong>{{ full_text[75] | escape }}</strong>{{ full_text[76] | escape }} <strong>{{ full_text[77] | escape }}</strong>{{ full_text[78] | escape }}
           </li>
         </ol>
 
-        <h3 style="margin: 14px 0 6px; font-size: 16px">{{ full_text[72] | escape }}</h3>
+        <h3 style="margin: 14px 0 6px; font-size: 16px">{{ full_text[79] | escape }}</h3>
         <ul
           class="muted"
           style="margin: 0; padding-left: 18px; font-size: 13px"
         >
-          <li>{{ full_text[73] | escape }} <strong>{{ full_text[74] | escape }}</strong> {{ full_text[75] | escape }}</li>
+          <li>{{ full_text[80] | escape }} <strong>{{ full_text[81] | escape }}</strong> {{ full_text[82] | escape }}</li>
           <li>
-            {{ full_text[76] | escape }} <strong>{{ full_text[77] | escape }}</strong> {{ full_text[78] | escape }}
+            {{ full_text[83] | escape }} <strong>{{ full_text[84] | escape }}</strong> {{ full_text[85] | escape }}
           </li>
-          <li>{{ full_text[79] | escape }} <strong>{{ full_text[80] | escape }}</strong> <strong>{{ full_text[81] | escape }}</strong>{{ full_text[82] | escape }}</li>
+          <li>{{ full_text[86] | escape }} <strong>{{ full_text[87] | escape }}</strong> <strong>{{ full_text[88] | escape }}</strong>{{ full_text[89] | escape }}</li>
         </ul>
         <p class="muted" style="margin-top: 10px; font-size: 12px">
-          {{ full_text[83] | escape }}
+          {{ full_text[90] | escape }}
         </p>
-      </section>
-
-      <section class="section">
-        <h2>{{ full_text[84] | escape }}</h2>
+      </details></section>
+<section class="section"><details class="sm-details"><summary>{{ full_text[91] | escape }}</summary><div class="section">
+        <h2>{{ full_text[92] | escape }}</h2>
         <ul
           class="muted"
           style="margin: 0; padding-left: 18px; font-size: 13px"
         >
-          <li><strong>{{ full_text[85] | escape }}</strong> {{ full_text[86] | escape }}</li>
-          <li><strong>{{ full_text[87] | escape }}</strong> {{ full_text[88] | escape }}</li>
-          <li><strong>{{ full_text[89] | escape }}</strong> {{ full_text[90] | escape }}</li>
-          <li><strong>{{ full_text[91] | escape }}</strong> {{ full_text[92] | escape }}</li>
+          <li><strong>{{ full_text[93] | escape }}</strong> {{ full_text[94] | escape }}</li>
+          <li><strong>{{ full_text[95] | escape }}</strong> {{ full_text[96] | escape }}</li>
+          <li><strong>{{ full_text[97] | escape }}</strong> {{ full_text[98] | escape }}</li>
+          <li><strong>{{ full_text[99] | escape }}</strong> {{ full_text[100] | escape }}</li>
           <li>
-            {{ full_text[93] | escape }} <strong>{{ full_text[94] | escape }}</strong> {{ full_text[95] | escape }}
+            {{ full_text[101] | escape }} <strong>{{ full_text[102] | escape }}</strong> {{ full_text[103] | escape }}
           </li>
         </ul>
-      </section>
+      </div><div class="section">
+        <h2>{{ full_text[104] | escape }}</h2>
 
-      <section class="section">
-        <h2>{{ full_text[96] | escape }}</h2>
-
-        <h3 style="margin: 0 0 6px; font-size: 16px">{{ full_text[97] | escape }}</h3>
+        <h3 style="margin: 0 0 6px; font-size: 16px">{{ full_text[105] | escape }}</h3>
         <p class="muted" style="margin: 0; font-size: 13px">
-          {{ full_text[98] | escape }}
+          {{ full_text[106] | escape }}
         </p>
 
-        <h3 style="margin: 14px 0 6px; font-size: 16px">{{ full_text[99] | escape }}</h3>
+        <h3 style="margin: 14px 0 6px; font-size: 16px">{{ full_text[107] | escape }}</h3>
         <p class="muted" style="margin: 0; font-size: 13px">
-          {{ full_text[100] | escape }}
+          {{ full_text[108] | escape }}
         </p>
 
-        <h3 style="margin: 14px 0 6px; font-size: 16px">{{ full_text[101] | escape }}</h3>
+        <h3 style="margin: 14px 0 6px; font-size: 16px">{{ full_text[109] | escape }}</h3>
         <ul
           class="muted"
           style="margin: 0; padding-left: 18px; font-size: 13px"
         >
           <li>
-            {{ full_text[102] | escape }}
-            <strong>{{ full_text[103] | escape }}</strong> {{ full_text[104] | escape }}
+            {{ full_text[110] | escape }}
+            <strong>{{ full_text[111] | escape }}</strong> {{ full_text[112] | escape }}
           </li>
-          <li>{{ full_text[105] | escape }}</li>
+          <li>{{ full_text[113] | escape }}</li>
         </ul>
-      </section>
-
-      <section class="section">
-        <h2>{{ full_text[106] | escape }}</h2>
+      </div><div class="section">
+        <h2>{{ full_text[114] | escape }}</h2>
         <ol
           class="muted"
           style="margin: 0; padding-left: 18px; font-size: 13px"
         >
-          <li>{{ full_text[107] | escape }}</li>
-          <li>{{ full_text[108] | escape }} <strong>{{ full_text[109] | escape }}</strong> {{ full_text[110] | escape }}</li>
-          <li>{{ full_text[111] | escape }}</li>
+          <li>{{ full_text[115] | escape }}</li>
+          <li>{{ full_text[116] | escape }} <strong>{{ full_text[117] | escape }}</strong> {{ full_text[118] | escape }}</li>
+          <li>{{ full_text[119] | escape }}</li>
           <li>
-            {{ full_text[112] | escape }}
+            {{ full_text[120] | escape }}
           </li>
           <li>
-            {{ full_text[113] | escape }} <strong>{{ full_text[114] | escape }}</strong> {{ full_text[115] | escape }}
+            {{ full_text[121] | escape }} <strong>{{ full_text[122] | escape }}</strong> {{ full_text[123] | escape }}
           </li>
         </ol>
-      </section>
-
+      </div></details></section>
       <section class="section" id="release-notes">
-        <h2>{{ full_text[116] | escape }}</h2>
+        <h2>{{ full_text[124] | escape }}</h2>
+<p><strong>{{ full_text[125] | escape }}</strong> <a href="https://apps.apple.com/jp/app/studio-mate/id6751773140" target="_blank" rel="noopener">{{ full_text[126] | escape }}</a></p>
+<article class="card"><h3>{{ full_text[127] | escape }}</h3><p class="muted">{{ full_text[128] | escape }}</p><p>{{ full_text[129] | escape }}</p></article>
+<details class="sm-details"><summary>{{ full_text[130] | escape }}</summary>
         <div class="card" style="margin: 0">
           <div class="muted" style="font-size: 13px">
-            <strong>{{ full_text[117] | escape }}</strong> {{ full_text[118] | escape }}
+            <strong>{{ full_text[131] | escape }}</strong> {{ full_text[132] | escape }}
           </div>
           <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-            {{ full_text[119] | escape }}
+            {{ full_text[133] | escape }}
           </p>
           <ul
             class="muted"
             style="margin: 10px 0 0; padding-left: 18px; font-size: 13px"
           >
-            <li>{{ full_text[120] | escape }}</li>
-            <li>{{ full_text[121] | escape }}</li>
-            <li>{{ full_text[122] | escape }}</li>
-            <li>{{ full_text[123] | escape }}</li>
-          </ul>
-
-          <hr
-            style="
-              border: 0;
-              border-top: 1px solid rgba(255, 255, 255, 0.08);
-              margin: 14px 0;
-            "
-          />
-
-          <div class="muted" style="font-size: 13px">
-            <strong>{{ full_text[124] | escape }}</strong> {{ full_text[125] | escape }}
-          </div>
-          <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-            {{ full_text[126] | escape }}
-          </p>
-          <ul
-            class="muted"
-            style="margin: 10px 0 0; padding-left: 18px; font-size: 13px"
-          >
-            <li>
-              {{ full_text[127] | escape }}
-            </li>
-            <li>
-              {{ full_text[128] | escape }}
-            </li>
-          </ul>
-
-          <hr
-            style="
-              border: 0;
-              border-top: 1px solid rgba(255, 255, 255, 0.08);
-              margin: 14px 0;
-            "
-          />
-
-          <div class="muted" style="font-size: 13px">
-            <strong>{{ full_text[129] | escape }}</strong> {{ full_text[130] | escape }}
-          </div>
-          <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-            {{ full_text[131] | escape }}
-          </p>
-          <ul
-            class="muted"
-            style="margin: 10px 0 0; padding-left: 18px; font-size: 13px"
-          >
-            <li>{{ full_text[132] | escape }}</li>
-          </ul>
-
-          <hr
-            style="
-              border: 0;
-              border-top: 1px solid rgba(255, 255, 255, 0.08);
-              margin: 14px 0;
-            "
-          />
-
-          <div class="muted" style="font-size: 13px">
-            <strong>{{ full_text[133] | escape }}</strong> {{ full_text[134] | escape }}
-          </div>
-          <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-            {{ full_text[135] | escape }}
-          </p>
-          <ul
-            class="muted"
-            style="margin: 10px 0 0; padding-left: 18px; font-size: 13px"
-          >
+            <li>{{ full_text[134] | escape }}</li>
+            <li>{{ full_text[135] | escape }}</li>
             <li>{{ full_text[136] | escape }}</li>
+            <li>{{ full_text[137] | escape }}</li>
+          </ul>
+
+          <hr
+            style="
+              border: 0;
+              border-top: 1px solid rgba(255, 255, 255, 0.08);
+              margin: 14px 0;
+            "
+          />
+
+          <div class="muted" style="font-size: 13px">
+            <strong>{{ full_text[138] | escape }}</strong> {{ full_text[139] | escape }}
+          </div>
+          <p class="muted" style="margin: 10px 0 0; font-size: 12px">
+            {{ full_text[140] | escape }}
+          </p>
+          <ul
+            class="muted"
+            style="margin: 10px 0 0; padding-left: 18px; font-size: 13px"
+          >
+            <li>
+              {{ full_text[141] | escape }}
+            </li>
+            <li>
+              {{ full_text[142] | escape }}
+            </li>
+          </ul>
+
+          <hr
+            style="
+              border: 0;
+              border-top: 1px solid rgba(255, 255, 255, 0.08);
+              margin: 14px 0;
+            "
+          />
+
+          <div class="muted" style="font-size: 13px">
+            <strong>{{ full_text[143] | escape }}</strong> {{ full_text[144] | escape }}
+          </div>
+          <p class="muted" style="margin: 10px 0 0; font-size: 12px">
+            {{ full_text[145] | escape }}
+          </p>
+          <ul
+            class="muted"
+            style="margin: 10px 0 0; padding-left: 18px; font-size: 13px"
+          >
+            <li>{{ full_text[146] | escape }}</li>
+          </ul>
+
+          <hr
+            style="
+              border: 0;
+              border-top: 1px solid rgba(255, 255, 255, 0.08);
+              margin: 14px 0;
+            "
+          />
+
+          <div class="muted" style="font-size: 13px">
+            <strong>{{ full_text[147] | escape }}</strong> {{ full_text[148] | escape }}
+          </div>
+          <p class="muted" style="margin: 10px 0 0; font-size: 12px">
+            {{ full_text[149] | escape }}
+          </p>
+          <ul
+            class="muted"
+            style="margin: 10px 0 0; padding-left: 18px; font-size: 13px"
+          >
+            <li>{{ full_text[150] | escape }}</li>
           </ul>
         </div>
-      </section>
-
+      </details></section>
       <section class="section">
-        <h2>{{ full_text[137] | escape }}</h2>
+        <h2>{{ full_text[151] | escape }}</h2>
         <ul
           class="muted"
           style="margin: 0; padding-left: 18px; font-size: 13px"
         >
-          <li>{{ full_text[138] | escape }}</li>
-          <li>{{ full_text[139] | escape }}</li>
-          <li>{{ full_text[140] | escape }}</li>
-          <li>{{ full_text[141] | escape }}</li>
-          <li>{{ full_text[142] | escape }}</li>
+          <li>{{ full_text[152] | escape }}</li>
+          <li>{{ full_text[153] | escape }}</li>
+          <li>{{ full_text[154] | escape }}</li>
+          <li>{{ full_text[155] | escape }}</li>
+          <li>{{ full_text[156] | escape }}</li>
         </ul>
         <p class="muted" style="margin: 12px 0 0; font-size: 12px">
-          {{ full_text[143] | escape }}
-          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">{{ full_text[144] | escape }}</a>
+          {{ full_text[157] | escape }}
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">{{ full_text[158] | escape }}</a>
         </p>
       </section>
-
       <section class="section">
-        <h2>{{ full_text[145] | escape }}</h2>
+        <h2>{{ full_text[159] | escape }}</h2>
 
         <details style="margin: 8px 0">
           <summary>
-            <strong>{{ full_text[146] | escape }}</strong>
+            <strong>{{ full_text[160] | escape }}</strong>
           </summary>
           <p class="muted" style="margin: 8px 0 0; font-size: 13px">
-            {{ full_text[147] | escape }}
-            <strong>{{ full_text[148] | escape }}</strong> {{ full_text[149] | escape }}
+            {{ full_text[161] | escape }}
+            <strong>{{ full_text[162] | escape }}</strong> {{ full_text[163] | escape }}
           </p>
         </details>
 
         <details style="margin: 8px 0">
           <summary>
-            <strong>{{ full_text[150] | escape }}</strong>
+            <strong>{{ full_text[164] | escape }}</strong>
           </summary>
           <p class="muted" style="margin: 8px 0 0; font-size: 13px">
-            {{ full_text[151] | escape }}
+            {{ full_text[165] | escape }}
           </p>
         </details>
 
         <details style="margin: 8px 0">
           <summary>
-            <strong>{{ full_text[152] | escape }}</strong>
+            <strong>{{ full_text[166] | escape }}</strong>
           </summary>
           <p class="muted" style="margin: 8px 0 0; font-size: 13px">
-            {{ full_text[153] | escape }}
+            {{ full_text[167] | escape }}
             <a
               href="mailto:kjdevapphelp@gmail.com?subject=Studio%20Mate%20Feedback"
-              >{{ full_text[154] | escape }}</a
+              >{{ full_text[168] | escape }}</a
             >
-            {{ full_text[155] | escape }}
+            {{ full_text[169] | escape }}
           </p>
         </details>
       </section>
