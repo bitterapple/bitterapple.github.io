@@ -8,7 +8,7 @@
     "definition_before": "Before: diffuse energy between harmonic ridges.",
     "definition_after": "After: the same ridge structure, with less energy between the ridges.",
     "definition_note": "Measured spectrogram of a synthetic voiced signal with added noise, processed by the Definition DSP alone (48 kHz, designated Residual region). Both panels use identical scales. Actual recordings and Amount settings may give different results.",
-    "definition_location": "Definition sits in the Residual path, before EQ. Adjust Amount to control intensity. Available in supported macOS 48/96 kHz configurations.",
+    "definition_location": "Definition reduces inter-harmonic roughness before EQ in supported macOS and Windows 48 or 96 kHz configurations; use Amount to adjust its strength.",
     "nasal_title": "New in 2.2 · Nasal Noise Remover",
     "nasal_intro": "Reduces unwanted nasal-like noise in Timeline playback while aiming to retain natural speech. Open Global DSP and select Nasal Noise Remover; enable it and adjust Sensitivity and Amount. It is off by default. Noise Floor also lives in Global DSP.",
     "locate_title": "DAW Locate from the minimap or transcript",
@@ -38,7 +38,8 @@
       "Cubase / Nuendo: select MMC Locate and enable MMC slave under Transport synchronization / Machine Control, using the dedicated source as MMC Input and a matching ID."
     ],
     "guide_limit": "Logic, REAPER and Cubase/Nuendo are documented host-side setup candidates, not yet end-to-end verified with Dialogue Doctor; other hosts, unsupported timecode formats and Live Mode are not supported by this Locate implementation. If MIDI: sent appears but the cursor does not move, check the host input, MMC Remote/Slave settings, ID and timecode. No external MIDI hardware or IAC loopback is required on macOS.",
-    "nasal_mask_intro": "Enable Show Mask in Nasal Noise Remover to see the positions where processing actually changed the audio, in 5 ms cells. Play the passage first. Purple bands are the applied mask, not predicted future edits. Changing sensitivity or amount clears the old witness; replay to refresh it. The bounded history covers approximately 43 minutes 41 seconds of source timeline cells."
+    "nasal_mask_intro": "Enable Show Mask in Nasal Noise Remover to see the positions where processing actually changed the audio, in 5 ms cells. Play the passage first. Purple bands are the applied mask, not predicted future edits. Changing sensitivity or amount clears the old witness; replay to refresh it. The bounded history covers approximately 43 minutes 41 seconds of source timeline cells.",
+    "history_23": "Version 2.3.0 improves local ASR so recognized text is preserved, and increases the maximum strength of Nasal Noise Remover. On macOS, Command-click a transcript word to locate in the DAW, and Command-Shift-click to select multiple words. DAW Locate supports 23.976 and 29.97 non-drop-frame timecode."
   },
   "ja": {
     "title": "信号の流れ",
@@ -49,7 +50,7 @@
     "definition_before": "処理前：倍音の筋の間にモヤが広がる。",
     "definition_after": "処理後：倍音の筋を保ちながら、間のモヤを低減。",
     "definition_note": "合成有声音にノイズを加え、DefinitionのDSPのみを適用した実測スペクトログラムです（48 kHz、Residual区間を指定）。両図は同一スケールです。実際の録音素材やAmountにより効果は異なります。",
-    "definition_location": "ResidualのEQ前に配置されています。Amountで処理量を調整できます。対応するmacOSの48/96 kHz構成で利用できます。",
+    "definition_location": "対応するmacOS／Windowsの48 / 96 kHz構成では、DefinitionがEQ前に倍音間のざらつきを抑えます。Amountで効き具合を調整できます。",
     "nasal_title": "2.2の新機能 · Nasal Noise Remover",
     "nasal_intro": "Timeline再生で、自然な発話を保ちながら不要な鼻音状ノイズを抑えます。Global DSPでNasal Noise Removerを選び、有効にしてSensitivityとAmountを調整します。初期状態はOFFです。Noise FloorもGlobal DSPに移動しました。",
     "locate_title": "ミニマップ・文字起こしからDAWロケート",
@@ -79,7 +80,8 @@
       "Cubase / Nuendo：MMC Locateを選び、トランスポートの同期設定 → Machine ControlでMMC Slaveを有効にし、専用入力とIDを指定します。"
     ],
     "guide_limit": "Logic、REAPER、Cubase/Nuendoはホスト側の設定例であり、Dialogue Doctorとの実機動作は未検証です。その他のDAW、非対応タイムコード、Live Modeでのロケートは対象外です。MIDI: sentと表示されてもDAWが移動しない場合は、MIDI入力・MMC Remote/Slave・ID・タイムコードを確認してください。macOSでは外部MIDI機器やIACの設定は不要です。",
-    "nasal_mask_intro": "Nasal Noise RemoverのShow MaskをONにすると、実際に音声が変化した箇所を5ms単位の紫色の帯で表示します。まず対象箇所を再生してください。予測だけの箇所ではなく実際の処理範囲です。SensitivityやAmountを変更した場合は以前の表示を消去するため、再生し直すと更新されます。履歴は約43分41秒のセルを保持します。"
+    "nasal_mask_intro": "Nasal Noise RemoverのShow MaskをONにすると、実際に音声が変化した箇所を5ms単位の紫色の帯で表示します。まず対象箇所を再生してください。予測だけの箇所ではなく実際の処理範囲です。SensitivityやAmountを変更した場合は以前の表示を消去するため、再生し直すと更新されます。履歴は約43分41秒のセルを保持します。",
+    "history_23": "バージョン2.3.0ではローカルASRを改善し、認識されたテキストをそのまま保持します。またNasal Noise Removerの最大処理量を引き上げました。macOSでは文字起こしの単語をCommand＋クリックしてDAWへロケート、Command＋Shift＋クリックで複数単語を選択できます。DAWロケートは23.976および29.97ノンドロップフレームにも対応します。"
   },
   "de": {
     "title": "Signalfluss",
@@ -90,7 +92,7 @@
     "definition_before": "Vorher: diffuse Energie zwischen den Harmonischen.",
     "definition_after": "Nachher: gleiche harmonische Struktur, weniger Energie dazwischen.",
     "definition_note": "Gemessenes Spektrogramm eines synthetischen stimmhaften Signals mit Rauschen, nur mit dem Definition-DSP bearbeitet (48 kHz, festgelegter Residual-Bereich). Beide Felder verwenden dieselbe Skala. Die Wirkung hängt von Aufnahme und Amount ab.",
-    "definition_location": "Definition liegt im Residual-Pfad vor dem EQ. Amount regelt die Stärke. Verfügbar in unterstützten macOS-Konfigurationen mit 48/96 kHz.",
+    "definition_location": "Definition reduziert vor dem EQ die Rauheit zwischen den Harmonischen in unterstützten macOS- und Windows-Konfigurationen mit 48 oder 96 kHz. Amount regelt die Stärke.",
     "nasal_title": "Neu in 2.2 · Nasal Noise Remover",
     "nasal_intro": "Reduziert unerwünschte nasal klingende Geräusche bei der Timeline-Wiedergabe und soll natürliche Sprache erhalten. Global DSP öffnen, Nasal Noise Remover auswählen, aktivieren und Sensitivity sowie Amount einstellen. Standardmäßig deaktiviert. Noise Floor befindet sich ebenfalls unter Global DSP.",
     "locate_title": "DAW Locate über Minimap und Transkript",
@@ -120,7 +122,8 @@
       "Cubase / Nuendo: MMC Locate; Synchronisation → Machine Control, MMC Slave aktivieren, dedizierten Eingang und passende ID wählen."
     ],
     "guide_limit": "Weitere Hosts sind dokumentierte Konfigurationsbeispiele, nicht mit Dialogue Doctor praktisch verifiziert. Nicht unterstützte Hosts, Timecodes und Live Mode sind ausgeschlossen. Bei MIDI: sent ohne Bewegung Eingang, MMC Remote/Slave, ID und Timecode prüfen. Keine externe MIDI-Hardware oder IAC-Verbindung erforderlich.",
-    "nasal_mask_intro": "Show Mask in Nasal Noise Remover zeigt die tatsächlich veränderten Audiopositionen in 5-ms-Zellen als violette Bereiche. Zuerst abspielen. Änderungen an Sensitivity oder Amount leeren die alte Anzeige; erneut abspielen. Der begrenzte Verlauf umfasst etwa 43 min 41 s."
+    "nasal_mask_intro": "Show Mask in Nasal Noise Remover zeigt die tatsächlich veränderten Audiopositionen in 5-ms-Zellen als violette Bereiche. Zuerst abspielen. Änderungen an Sensitivity oder Amount leeren die alte Anzeige; erneut abspielen. Der begrenzte Verlauf umfasst etwa 43 min 41 s.",
+    "history_23": "Version 2.3.0 verbessert die lokale Spracherkennung, sodass der erkannte Text erhalten bleibt, und erhöht die maximale Stärke des Nasal Noise Remover. Unter macOS springt Command-Klick auf ein Transkriptwort zur DAW-Position; Command-Umschalt-Klick wählt mehrere Wörter aus. DAW Locate unterstützt 23,976 und 29,97 Non-Drop-Frame-Timecode."
   },
   "fr": {
     "title": "Flux du signal",
@@ -131,7 +134,7 @@
     "definition_before": "Avant : énergie diffuse entre les harmoniques.",
     "definition_after": "Après : même structure harmonique, moins d’énergie entre les harmoniques.",
     "definition_note": "Spectrogramme mesuré d’un signal voisé synthétique additionné de bruit, traité uniquement par le DSP Definition (48 kHz, zone Residual désignée). Même échelle pour les deux panneaux. Le résultat dépend de l’enregistrement et d’Amount.",
-    "definition_location": "Definition se trouve dans la voie Residual, avant l’EQ. Amount règle l’intensité. Disponible sur les configurations macOS 48/96 kHz prises en charge.",
+    "definition_location": "Definition réduit les aspérités entre les harmoniques avant l’EQ sur les configurations macOS et Windows compatibles à 48 ou 96 kHz. Réglez l’intensité avec Amount.",
     "nasal_title": "Nouveauté 2.2 · Nasal Noise Remover",
     "nasal_intro": "Atténue les bruits à caractère nasal indésirables pendant la lecture Timeline, en visant à préserver la parole naturelle. Dans Global DSP, choisir Nasal Noise Remover, l’activer et ajuster Sensitivity et Amount. Désactivé par défaut. Noise Floor se trouve aussi dans Global DSP.",
     "locate_title": "Localisation DAW depuis la minicarte ou la transcription",
@@ -161,7 +164,8 @@
       "Cubase / Nuendo : MMC Locate ; synchronisation → Machine Control, activer MMC Slave avec l’entrée dédiée et le même ID."
     ],
     "guide_limit": "Les autres hôtes sont des exemples de réglage documentés, non vérifiés avec Dialogue Doctor. Les hôtes/timecodes incompatibles et Live Mode sont exclus. Si MIDI: sent apparaît sans déplacement, vérifier l’entrée, MMC Remote/Slave, ID et timecode. Aucun matériel MIDI externe ni IAC requis.",
-    "nasal_mask_intro": "Show Mask affiche en violet les positions réellement modifiées, par cellules de 5 ms. Lire d’abord le passage. Toute modification de Sensitivity ou Amount efface l’ancienne trace : relire pour la mettre à jour. L’historique limité couvre environ 43 min 41 s."
+    "nasal_mask_intro": "Show Mask affiche en violet les positions réellement modifiées, par cellules de 5 ms. Lire d’abord le passage. Toute modification de Sensitivity ou Amount efface l’ancienne trace : relire pour la mettre à jour. L’historique limité couvre environ 43 min 41 s.",
+    "history_23": "La version 2.3.0 améliore la reconnaissance vocale locale afin de préserver le texte reconnu et augmente l’intensité maximale de Nasal Noise Remover. Sur macOS, Commande-clic sur un mot du transcript localise la DAW, et Commande-Maj-clic permet de sélectionner plusieurs mots. DAW Locate prend en charge les timecodes 23,976 et 29,97 non-drop-frame."
   },
   "es": {
     "title": "Flujo de señal",
@@ -172,7 +176,7 @@
     "definition_before": "Antes: energía difusa entre los armónicos.",
     "definition_after": "Después: misma estructura armónica, menos energía entre los armónicos.",
     "definition_note": "Espectrograma medido de una señal sonora sintética con ruido añadido, procesada únicamente por el DSP de Definition (48 kHz, región Residual designada). Misma escala en ambos paneles. El resultado depende de la grabación y de Amount.",
-    "definition_location": "Definition se encuentra en la ruta Residual antes del EQ. Amount regula la intensidad. Disponible en configuraciones macOS compatibles de 48/96 kHz.",
+    "definition_location": "Definition reduce la aspereza entre armónicos antes del EQ en configuraciones macOS y Windows compatibles a 48 o 96 kHz. Ajusta su intensidad con Amount.",
     "nasal_title": "Nuevo en 2.2 · Nasal Noise Remover",
     "nasal_intro": "Atenúa el ruido nasal no deseado durante la reproducción Timeline procurando conservar la voz natural. En Global DSP, selecciona Nasal Noise Remover, actívalo y ajusta Sensitivity y Amount. Está desactivado por defecto. Noise Floor también está en Global DSP.",
     "locate_title": "Localización en el DAW desde el minimapa o la transcripción",
@@ -202,7 +206,8 @@
       "Cubase / Nuendo: MMC Locate; sincronización → Machine Control, activa MMC Slave con la entrada dedicada y el mismo ID."
     ],
     "guide_limit": "Los otros hosts son ejemplos documentados, no verificados con Dialogue Doctor. No se admiten hosts o códigos incompatibles ni Live Mode. Si aparece MIDI: sent sin movimiento, verifica entrada, MMC Remote/Slave, ID y código de tiempo. No requiere hardware MIDI externo ni IAC.",
-    "nasal_mask_intro": "Show Mask muestra en violeta las posiciones realmente modificadas, en celdas de 5 ms. Reproduce primero el pasaje. Cambiar Sensitivity o Amount borra el registro anterior; vuelve a reproducir. El historial limitado abarca unos 43 min 41 s."
+    "nasal_mask_intro": "Show Mask muestra en violeta las posiciones realmente modificadas, en celdas de 5 ms. Reproduce primero el pasaje. Cambiar Sensitivity o Amount borra el registro anterior; vuelve a reproducir. El historial limitado abarca unos 43 min 41 s.",
+    "history_23": "La versión 2.3.0 mejora el ASR local para conservar el texto reconocido y aumenta la intensidad máxima de Nasal Noise Remover. En macOS, Comando-clic en una palabra de la transcripción localiza la posición en el DAW; Comando-Mayús-clic permite seleccionar varias palabras. DAW Locate admite códigos de tiempo 23,976 y 29,97 sin salto de cuadro."
   },
   "pt": {
     "title": "Fluxo do sinal",
@@ -213,7 +218,7 @@
     "definition_before": "Antes: energia difusa entre os harmônicos.",
     "definition_after": "Depois: mesma estrutura harmônica, menos energia entre os harmônicos.",
     "definition_note": "Espectrograma medido de um sinal sonoro sintético com ruído acrescentado, processado apenas pelo DSP de Definition (48 kHz, região Residual designada). Ambos os painéis usam a mesma escala. O resultado depende da gravação e de Amount.",
-    "definition_location": "Definition fica no caminho Residual antes do EQ. Amount ajusta a intensidade. Disponível em configurações macOS de 48/96 kHz compatíveis.",
+    "definition_location": "Definition reduz a aspereza entre harmônicos antes do EQ nas configurações macOS e Windows compatíveis de 48 ou 96 kHz. Ajuste a intensidade com Amount.",
     "nasal_title": "Novidade em 2.2 · Nasal Noise Remover",
     "nasal_intro": "Atenua ruídos nasais indesejados durante a reprodução Timeline, procurando preservar a fala natural. Em Global DSP, selecione Nasal Noise Remover, ative e ajuste Sensitivity e Amount. Está desativado por predefinição. Noise Floor também está em Global DSP.",
     "locate_title": "Localização na DAW pelo minimapa ou pela transcrição",
@@ -243,7 +248,8 @@
       "Cubase / Nuendo: MMC Locate; sincronização → Machine Control, ative MMC Slave com a entrada dedicada e ID correspondente."
     ],
     "guide_limit": "Os outros anfitriões são exemplos documentados, ainda não verificados com Dialogue Doctor. Anfitriões ou timecodes incompatíveis e Live Mode estão excluídos. Se MIDI: sent aparecer sem deslocação, confirme entrada, MMC Remote/Slave, ID e timecode. Não requer hardware MIDI externo nem IAC.",
-    "nasal_mask_intro": "Show Mask mostra a violeta as posições efetivamente alteradas, em células de 5 ms. Reproduza primeiro a passagem. Alterar Sensitivity ou Amount limpa o registo; volte a reproduzir. O histórico limitado cobre cerca de 43 min 41 s."
+    "nasal_mask_intro": "Show Mask mostra a violeta as posições efetivamente alteradas, em células de 5 ms. Reproduza primeiro a passagem. Alterar Sensitivity ou Amount limpa o registo; volte a reproduzir. O histórico limitado cobre cerca de 43 min 41 s.",
+    "history_23": "A versão 2.3.0 melhora o ASR local para preservar o texto reconhecido e aumenta a intensidade máxima do Nasal Noise Remover. No macOS, Command-clique numa palavra do transcript localiza a posição na DAW; Command-Shift-clique seleciona várias palavras. O DAW Locate suporta timecode 23,976 e 29,97 non-drop-frame."
   },
   "ru": {
     "title": "Схема прохождения сигнала",
@@ -254,7 +260,7 @@
     "definition_before": "До: рассеянная энергия между гармониками.",
     "definition_after": "После: та же гармоническая структура, меньше энергии между гармониками.",
     "definition_note": "Измеренная спектрограмма синтетического звонкого сигнала с добавленным шумом, обработанного только DSP Definition (48 кГц, заданная область Residual). Масштаб обеих панелей одинаков. Результат зависит от записи и Amount.",
-    "definition_location": "Definition расположен в тракте Residual перед EQ. Amount регулирует интенсивность. Доступно в поддерживаемых конфигурациях macOS 48/96 кГц.",
+    "definition_location": "Definition уменьшает шероховатость между гармониками до эквалайзера в поддерживаемых конфигурациях macOS и Windows с частотой 48 или 96 кГц. Amount регулирует интенсивность.",
     "nasal_title": "Новое в 2.2 · Nasal Noise Remover",
     "nasal_intro": "Уменьшает нежелательные призвуки носового характера при воспроизведении Timeline, стремясь сохранить естественную речь. В Global DSP выберите Nasal Noise Remover, включите его и настройте Sensitivity и Amount. По умолчанию выключен. Noise Floor также находится в Global DSP.",
     "locate_title": "Переход в DAW с мини-карты или из расшифровки",
@@ -284,7 +290,8 @@
       "Cubase / Nuendo: MMC Locate; синхронизация → Machine Control, включите MMC Slave, выделенный вход и соответствующий ID."
     ],
     "guide_limit": "Другие хосты — документированные примеры, не проверенные с Dialogue Doctor. Неподдерживаемые хосты, таймкоды и Live Mode исключены. При MIDI: sent без перемещения проверьте вход, MMC Remote/Slave, ID и таймкод. Внешнее MIDI-оборудование и IAC не нужны.",
-    "nasal_mask_intro": "Show Mask выделяет фиолетовым фактически изменённые участки в ячейках по 5 мс. Сначала воспроизведите фрагмент. Изменение Sensitivity или Amount очищает старую разметку; повторите воспроизведение. История ограничена примерно 43 мин 41 с."
+    "nasal_mask_intro": "Show Mask выделяет фиолетовым фактически изменённые участки в ячейках по 5 мс. Сначала воспроизведите фрагмент. Изменение Sensitivity или Amount очищает старую разметку; повторите воспроизведение. История ограничена примерно 43 мин 41 с.",
+    "history_23": "Версия 2.3.0 улучшает локальное распознавание речи с сохранением исходного распознанного текста и повышает максимальную интенсивность Nasal Noise Remover. В macOS Command-щелчок по слову переводит курсор DAW, а Command-Shift-щелчок позволяет выбрать несколько слов. DAW Locate поддерживает таймкод 23,976 и 29,97 non-drop-frame."
   },
   "ko": {
     "title": "신호 흐름",
@@ -295,7 +302,7 @@
     "definition_before": "처리 전: 배음 사이에 퍼진 에너지.",
     "definition_after": "처리 후: 배음 구조는 유지하고 사이의 에너지를 감소.",
     "definition_note": "합성 유성음에 노이즈를 더한 후 Definition DSP만 적용한 측정 스펙트로그램입니다(48 kHz, Residual 구간 지정). 두 패널의 스케일은 동일합니다. 실제 녹음 및 Amount 설정에 따라 효과가 달라집니다.",
-    "definition_location": "Definition은 Residual 경로의 EQ 앞에 배치됩니다. Amount로 강도를 조절합니다. 지원되는 macOS 48/96 kHz 구성에서 사용 가능합니다.",
+    "definition_location": "지원되는 macOS 및 Windows 48/96 kHz 구성에서 Definition은 EQ 전에 배음 사이 거친 성분을 줄입니다. Amount로 강도를 조절합니다.",
     "nasal_title": "2.2의 새로운 기능 · Nasal Noise Remover",
     "nasal_intro": "Timeline 재생에서 자연스러운 발화를 유지하면서 불필요한 비음성 잡음을 줄입니다. Global DSP에서 Nasal Noise Remover를 선택하고 활성화한 뒤 Sensitivity와 Amount를 조절합니다. 기본값은 꺼짐입니다. Noise Floor도 Global DSP에 있습니다.",
     "locate_title": "미니맵 또는 음성 인식 텍스트에서 DAW 위치 이동",
@@ -325,7 +332,8 @@
       "Cubase / Nuendo: MMC Locate; 동기화 → Machine Control에서 MMC Slave를 활성화하고 전용 입력과 일치하는 ID 선택."
     ],
     "guide_limit": "다른 호스트의 설정은 공식 문서 기반이며 Dialogue Doctor 실기기 검증은 완료되지 않았습니다. 지원하지 않는 호스트/타임코드와 Live Mode는 제외됩니다. MIDI: sent 후 이동하지 않으면 입력, MMC Remote/Slave, ID, 타임코드를 확인하세요. 외부 MIDI 장치나 IAC는 필요 없습니다.",
-    "nasal_mask_intro": "Show Mask를 켜면 실제 처리로 변경된 위치가 5ms 단위의 보라색 영역으로 표시됩니다. 먼저 재생하세요. Sensitivity 또는 Amount를 변경하면 이전 표시가 지워지므로 다시 재생합니다. 약 43분 41초의 제한된 이력을 유지합니다."
+    "nasal_mask_intro": "Show Mask를 켜면 실제 처리로 변경된 위치가 5ms 단위의 보라색 영역으로 표시됩니다. 먼저 재생하세요. Sensitivity 또는 Amount를 변경하면 이전 표시가 지워지므로 다시 재생합니다. 약 43분 41초의 제한된 이력을 유지합니다.",
+    "history_23": "2.3.0은 로컬 ASR을 개선해 인식된 텍스트를 그대로 유지하고 Nasal Noise Remover의 최대 강도를 높였습니다. macOS에서는 전사 단어를 Command-클릭하여 DAW 위치로 이동하고 Command-Shift-클릭하여 여러 단어를 선택할 수 있습니다. DAW Locate는 23.976 및 29.97 논드롭 프레임 타임코드를 지원합니다."
   },
   "zh-Hans": {
     "title": "信号流程",
@@ -336,7 +344,7 @@
     "definition_before": "处理前：谐波条纹之间存在弥散能量。",
     "definition_after": "处理后：保留谐波结构，减少条纹之间的能量。",
     "definition_note": "为合成浊音添加噪声后，仅使用 Definition DSP 处理所得的实测频谱图（48 kHz，指定 Residual 区间）。两幅图使用相同刻度。实际效果随录音素材和 Amount 设置而异。",
-    "definition_location": "Definition 位于 Residual 路径的 EQ 之前。使用 Amount 调节强度。适用于受支持的 macOS 48/96 kHz 配置。",
+    "definition_location": "在支持的 macOS 和 Windows 48/96 kHz 配置中，Definition 在 EQ 前减少谐波间的粗糙成分。使用 Amount 调整强度。",
     "nasal_title": "2.2 新功能 · Nasal Noise Remover",
     "nasal_intro": "在 Timeline 播放中减少不必要的鼻音状噪声，尽量保留自然语音。在 Global DSP 中选择 Nasal Noise Remover，启用后调整 Sensitivity 与 Amount。默认关闭。Noise Floor 同样位于 Global DSP。",
     "locate_title": "从小地图或转录文本定位 DAW",
@@ -366,7 +374,8 @@
       "Cubase / Nuendo：选择 MMC Locate，在同步 → Machine Control 中启用 MMC Slave，选择专用输入与对应 ID。"
     ],
     "guide_limit": "其他宿主的设置例子基于官方文档，但尚未与 Dialogue Doctor 实机联测。不支持的宿主、时间码及 Live Mode 不适用。如果出现 MIDI: sent 但未定位，请检查输入、MMC Remote/Slave、ID 和时间码。无需外部 MIDI 硬件或 IAC。",
-    "nasal_mask_intro": "启用 Show Mask 后，以紫色的 5 ms 单元显示实际处理改变的位置。请先播放目标片段。调整 Sensitivity 或 Amount 会清除旧记录，重新播放即可刷新。有限历史约为 43 分 41 秒。"
+    "nasal_mask_intro": "启用 Show Mask 后，以紫色的 5 ms 单元显示实际处理改变的位置。请先播放目标片段。调整 Sensitivity 或 Amount 会清除旧记录，重新播放即可刷新。有限历史约为 43 分 41 秒。",
+    "history_23": "2.3.0 改进本地 ASR，保留识别出的文本，并提高 Nasal Noise Remover 的最大处理强度。在 macOS 上，按住 Command 点击转录单词可定位至 DAW，按住 Command-Shift 点击可选择多个单词。DAW Locate 支持 23.976 和 29.97 非丢帧时间码。"
   },
   "zh-Hant": {
     "title": "訊號流程",
@@ -377,7 +386,7 @@
     "definition_before": "處理前：諧波條紋之間存在瀰散能量。",
     "definition_after": "處理後：保留諧波結構，減少條紋之間的能量。",
     "definition_note": "為合成濁音加入雜訊後，僅使用 Definition DSP 處理所得的實測頻譜圖（48 kHz，指定 Residual 區間）。兩幅圖使用相同刻度。實際效果隨錄音素材和 Amount 設定而異。",
-    "definition_location": "Definition 位於 Residual 路徑的 EQ 之前。使用 Amount 調整強度。適用於受支援的 macOS 48/96 kHz 設定。",
+    "definition_location": "在支援的 macOS 與 Windows 48/96 kHz 組態中，Definition 在 EQ 前減少諧波間的粗糙成分。使用 Amount 調整強度。",
     "nasal_title": "2.2 新功能 · Nasal Noise Remover",
     "nasal_intro": "在 Timeline 播放中減少不必要的鼻音狀雜訊，盡量保留自然語音。在 Global DSP 中選擇 Nasal Noise Remover，啟用後調整 Sensitivity 與 Amount。預設關閉。Noise Floor 同樣位於 Global DSP。",
     "locate_title": "從小地圖或轉錄文字定位 DAW",
@@ -407,6 +416,7 @@
       "Cubase / Nuendo：選擇 MMC Locate，在同步 → Machine Control 啟用 MMC Slave，選擇專用輸入與相符 ID。"
     ],
     "guide_limit": "其他宿主設定範例以官方文件為基礎，尚未與 Dialogue Doctor 實機聯測。不支援的宿主、時間碼及 Live Mode 不適用。若顯示 MIDI: sent 但未定位，請確認輸入、MMC Remote/Slave、ID 及時間碼。不需外部 MIDI 硬體或 IAC。",
-    "nasal_mask_intro": "啟用 Show Mask 後，以紫色的 5 ms 單元顯示實際處理改變的位置。請先播放目標片段。調整 Sensitivity 或 Amount 會清除舊紀錄，重新播放即可更新。有限歷史約為 43 分 41 秒。"
+    "nasal_mask_intro": "啟用 Show Mask 後，以紫色的 5 ms 單元顯示實際處理改變的位置。請先播放目標片段。調整 Sensitivity 或 Amount 會清除舊紀錄，重新播放即可更新。有限歷史約為 43 分 41 秒。",
+    "history_23": "2.3.0 改進本機 ASR，保留辨識出的文字，並提高 Nasal Noise Remover 的最大處理強度。在 macOS 上，按住 Command 點擊轉錄單字可定位至 DAW，按住 Command-Shift 點擊可選取多個單字。DAW Locate 支援 23.976 和 29.97 非丟格時間碼。"
   }
 }

@@ -21,14 +21,27 @@
     },
     "dialoguedoctor": {
       "name": "DialogueDoctor",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "images": [
-        "/support/dialoguedoctor/img/trace-20261217.png"
+        "/support/dialoguedoctor/img/ui-2.4-delta.png"
       ],
       "mac_route": "/download/dialoguedoctor/macos/",
       "win_route": "/download/dialoguedoctor/windows-vst3/",
-      "mac_min": "14",
-      "win_version": "2.3.0"
+      "mac_min": "13.4",
+      "win_version": "2.4.0",
+      "win_aax_route": "/download/dialoguedoctor/windows-aax/",
+      "compatibility_notes": {
+        "en": "Windows: AAX is PACE-signed. Native Windows x64 DAW loading and real-time operation have not yet been verified. Full plug-in real-time testing under Windows ARM/x64 emulation encountered a Source4 deadline; keep your previous working version available. macOS 13.4 is the verified binary deployment target, not an end-to-end test on that OS.",
+        "ja": "Windows AAXはPACE署名済みです。ネイティブWindows x64のDAWでの読み込み・実時間動作は未確認です。Windows ARM上のx64エミュレーションではSource4の処理期限超過が発生したため、動作済みの旧版を残してご利用ください。macOS 13.4はバイナリ検証済みの最低要件で、同OS実機での動作は未確認です。",
+        "de": "Windows AAX ist PACE-signiert. Laden und Echtzeitbetrieb in nativen Windows-x64-DAWs sind noch nicht verifiziert. Bei ARM/x64-Emulation unter Windows wurde eine Source4-Zeitgrenze überschritten; behalten Sie die bisher funktionierende Version. macOS 13.4 ist das verifizierte Binärziel, nicht ein vollständiger Test auf diesem System.",
+        "fr": "L’AAX Windows est signé PACE. Le chargement et le fonctionnement en temps réel dans les DAW Windows x64 natifs restent à vérifier. L’émulation ARM/x64 sous Windows a dépassé une échéance Source4 ; conservez la version précédente fonctionnelle. macOS 13.4 est la cible binaire vérifiée, et non un test complet sur ce système.",
+        "es": "AAX para Windows tiene firma PACE. Aún no se ha verificado la carga ni el funcionamiento en tiempo real en DAW Windows x64 nativos. La emulación ARM/x64 de Windows superó un plazo de Source4; conserva la versión anterior funcional. macOS 13.4 es el objetivo binario verificado, no una prueba completa en ese sistema.",
+        "pt": "O AAX para Windows tem assinatura PACE. O carregamento e o funcionamento em tempo real em DAWs Windows x64 nativas ainda não foram verificados. A emulação ARM/x64 no Windows excedeu um prazo de Source4; mantenha a versão anterior funcional. macOS 13.4 é o alvo binário verificado, não um teste completo nesse sistema.",
+        "ru": "Windows AAX подписан PACE. Загрузка и работа в реальном времени в нативных Windows x64 DAW ещё не проверены. При эмуляции ARM/x64 в Windows Source4 не уложился в срок; сохраните предыдущую рабочую версию. macOS 13.4 — проверенная минимальная цель бинарной сборки, а не полный тест на этой ОС.",
+        "ko": "Windows AAX는 PACE 서명이 완료되었습니다. 네이티브 Windows x64 DAW에서 로드 및 실시간 동작은 아직 확인되지 않았습니다. Windows ARM/x64 에뮬레이션에서 Source4 처리 지연이 발생했으므로 이전에 동작한 버전을 보관하세요. macOS 13.4는 검증된 바이너리 최소 요구 사항이며 해당 OS 실기 테스트는 아직 하지 않았습니다.",
+        "zh-Hans": "Windows AAX 已通过 PACE 签名验证。尚未验证原生 Windows x64 DAW 的加载和实时运行；Windows ARM/x64 模拟环境出现 Source4 处理超时，请保留之前可用的版本。macOS 13.4 是已验证的二进制最低要求，尚未在该系统实机完成测试。",
+        "zh-Hant": "Windows AAX 已通過 PACE 簽章驗證。尚未驗證原生 Windows x64 DAW 的載入和即時運作；Windows ARM/x64 模擬環境出現 Source4 處理逾時，請保留先前可用的版本。macOS 13.4 是已驗證的二進位最低需求，尚未在該系統實機完成測試。"
+      }
     },
     "distance": {
       "name": "Distance",

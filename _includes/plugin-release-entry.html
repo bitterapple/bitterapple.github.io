@@ -10,6 +10,12 @@
 
 {% if include.slug == 'dialoguedoctor' %}
 {% assign dd_history = site.data.dialoguedoctor_signal_flow[history_lang] | default: site.data.dialoguedoctor_signal_flow.en %}
+{% if dd_history.history_23 %}
+<div class="card" style="margin:0 0 14px">
+  <p class="muted" style="margin:0"><strong>v2.3.0</strong></p>
+  <p class="muted" style="margin:6px 0 0">{{ dd_history.history_23 | escape }}</p>
+</div>
+{% endif %}
 <div class="card" style="margin:0 0 14px">
   <p class="muted" style="margin:0"><strong>v2.2.0</strong></p>
   <p class="muted" style="margin:6px 0 0">{{ dd_history.history_22 | escape }}</p>

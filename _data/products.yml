@@ -64,9 +64,9 @@
   summary: Free dialogue cleanup plug-in with four-source processing, editable timeline and custom lanes, local speech recognition and Live Mode.
   icon: /support/dialoguedoctor/img/icon.jpg
   url: /support/dialoguedoctor/
-  latest_order: -215
-  latest_date: "2026-12-25"
-  latest_summary: "Version 2.3.0 improves local ASR so recognized text is preserved, and increases the maximum strength of Nasal Noise Remover. On macOS, Command-click a transcript word to locate in the DAW, and Command-Shift-click to select multiple words. DAW Locate supports 23.976 and 29.97 non-drop-frame timecode."
+  latest_order: -216
+  latest_date: "2026-12-26"
+  latest_summary: "Version 2.4.0 adds per-lane gain-reduction meters, multi-lane and Mix Delta Listen, a waveform-first minimap with reduction markers, and Definition for Windows x64. The macOS Universal installer now requires macOS 13.4 or later."
 
 - slug: texturematch
   title: TextureMatch

@@ -16,7 +16,8 @@
   <p>{% include i18n-product-text.html entry=plugin_entry field='summary' %}</p>
   <div class="nav" style="display:flex;gap:10px;flex-wrap:wrap">
     <a class="btn" href="{{ plugin_release.mac_route | relative_url }}?lang={{ plugin_lang | url_encode }}" target="_blank" rel="noopener">{{ plugin_labels[1] | escape }}</a>
-    <a class="btn" href="{{ plugin_release.win_route | relative_url }}?lang={{ plugin_lang | url_encode }}" target="_blank" rel="noopener">{{ plugin_labels[2] | escape }}{% if plugin_release.win_version and plugin_release.win_version != plugin_release.version %} · v{{ plugin_release.win_version | escape }}{% endif %}</a>
+    <a class="btn" href="{{ plugin_release.win_route | relative_url }}?lang={{ plugin_lang | url_encode }}" target="_blank" rel="noopener">{{ plugin_labels[2] | escape }}{% if plugin_release.win_aax_route %} · VST3{% endif %}{% if plugin_release.win_version and plugin_release.win_version != plugin_release.version %} · v{{ plugin_release.win_version | escape }}{% endif %}</a>
+    {% if plugin_release.win_aax_route %}<a class="btn" href="{{ plugin_release.win_aax_route | relative_url }}?lang={{ plugin_lang | url_encode }}" target="_blank" rel="noopener">{{ plugin_labels[2] | escape }} · AAX</a>{% endif %}
     <a class="btn" href="#release-notes">{{ plugin_labels[4] | escape }}</a>
     <a class="btn" href="{{ plugin_home | relative_url }}">{{ plugin_ui.back | escape }}</a>
     <a class="btn" href="mailto:kjdevapphelp@gmail.com?subject={{ plugin_entry.title | append: ' Support' | url_encode }}">{{ plugin_ui.contactSupport | escape }}</a>

@@ -1,6 +1,6 @@
 {
-  "schema_version": 39,
-  "generated_at": "2026-12-25T10:16:26Z",
+  "schema_version": 40,
+  "generated_at": "2026-12-26T03:01:53Z",
   "products": {
     "levelrangeeq": {
       "name": "Level Range EQ",
@@ -12,12 +12,12 @@
     },
     "dialoguedoctor": {
       "name": "Dialogue Doctor",
-      "latest_version": "2.3.0",
+      "latest_version": "2.4.0",
       "download_url": "https://bitterapple.github.io/support/dialoguedoctor/",
       "release_notes_url": "https://bitterapple.github.io/support/dialoguedoctor/#release-notes",
       "min_supported_version": "1.5.1",
       "critical": false,
-      "windows_latest_version": "2.3.0"
+      "windows_latest_version": "2.4.0"
     },
     "spectralleveler": {
       "name": "Spectral Leveler",
