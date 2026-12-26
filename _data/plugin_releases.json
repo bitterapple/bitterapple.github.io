@@ -23,7 +23,7 @@
       "name": "DialogueDoctor",
       "version": "2.4.0",
       "images": [
-        "/support/dialoguedoctor/img/ui-2.4-delta.png"
+        "/support/dialoguedoctor/img/ui-2.4-real-nasal.png"
       ],
       "mac_route": "/download/dialoguedoctor/macos/",
       "win_route": "/download/dialoguedoctor/windows-vst3/",

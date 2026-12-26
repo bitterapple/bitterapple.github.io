@@ -27,6 +27,9 @@
     {% for plugin_image in plugin_release.images %}
       <figure style="margin:0;text-align:center">
         <img src="{{ plugin_image | relative_url }}" alt="{{ plugin_entry.title | escape }} · {{ plugin_labels[3] | escape }}" style="max-width:100%;height:auto;border-radius:10px" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}">
+        {% if include.slug == 'dialoguedoctor' %}
+        <figcaption class="muted" style="font-size:12px;margin-top:6px">Speech source: Yamagishi, Veaux &amp; MacDonald (2019), <a href="https://doi.org/10.7488/ds/2645">CSTR VCTK Corpus v0.92</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Dialogue Doctor 2.4</figcaption>
+        {% endif %}
       </figure>
     {% endfor %}
   </div>
