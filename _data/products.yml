@@ -172,12 +172,12 @@
   order: 10
   status_label: Live
   status_class: live
-  summary: iPad recording-session app that adds timecode markers to PDFs and jumps your DAW back to the marked spot.
+  summary: iPad recording-session app that adds timecode markers to PDFs and jumps your DAW back to the marked spot. Free download, one-time in-app purchase.
   icon: /support/img/studiomate_icon.png
   url: /support/studiomate/
   latest_order: -41
-  latest_date: "2026-11-24"
-  latest_summary: Updated to v3.8. Improved PDF/OCR search, customizable toolbar, session-view restoration, bookmark undo/redo and cache performance.
+  latest_date: "2026-12-26"
+  latest_summary: Updated to v3.9. One-time in-app purchase replaces subscriptions for new users; improved marker input, grouped editing, OK-take outlines and Finger Pen settings. Requires iPadOS 16 or later.
 
 - slug: pocketcamviewer
   title: PocketCam Viewer
