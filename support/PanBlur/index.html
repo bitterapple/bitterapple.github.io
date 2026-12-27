@@ -1,26 +1,21 @@
 ---
 layout: support
 title: "PanBlur"
-description: "PanBlur is a free spatial enhancer for mono, LCR, and 5.1 sources that gives them an intimate, ASMR-like stereo presence without moving their pan position."
+description: "Soften sharply panned sounds into a spacious image while keeping their apparent position."
 favicon: "/support/PanBlur/img/icon.png"
 ---
 
 {% include plugin-release-header.html slug="panblur" %}
 
+{% include product-quick-start.html slug="panblur" %}
+
 <section class="section">
   <h2>What it does</h2>
   <ul class="muted" style="margin: 0; padding-left: 18px; font-size: 13px">
+
+
     <li>
-      Softens the feeling of a mono, LCR, or 5.1 source being locked to one
-      exact pan point.
-    </li>
-    <li>
-      Keeps the source around its pan location while giving the image a more
-      blurred, less point-like shape.
-    </li>
-    <li>
-      Can give mono, LCR, and 5.1 sources a more intimate, ASMR-like stereo
-      presence while keeping the apparent source position stable.
+      Adds a diffuse layer around mono, stereo, LCR or 5.1 sources while aiming to preserve the apparent position.
     </li>
     <li>
       Works from a master insert concept, so multiple panned tracks can be
@@ -40,35 +35,7 @@ favicon: "/support/PanBlur/img/icon.png"
 
 </section>
 
-<section class="section">
-  <h2>Concept</h2>
-  <div
-    class="grid"
-    style="grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start"
-  >
-    <div class="card" style="margin: 0">
-      <h3 style="margin: 0 0 8px; font-size: 16px">Mono to Intimate Stereo</h3>
-      <p class="muted" style="margin: 0; font-size: 13px">
-        Give a mono source an ASMR-like stereo presence while keeping its core
-        position clear.
-      </p>
-    </div>
-    <div class="card" style="margin: 0">
-      <h3 style="margin: 0 0 8px; font-size: 16px">Master Insert</h3>
-      <p class="muted" style="margin: 0; font-size: 13px">
-        Treat multiple tracks together instead of managing one insert per
-        source.
-      </p>
-    </div>
-    <div class="card" style="margin: 0">
-      <h3 style="margin: 0 0 8px; font-size: 16px">Air Motion</h3>
-      <p class="muted" style="margin: 0; font-size: 13px">
-        Add movement and texture to the halo while keeping the dry image and
-        source position stable.
-      </p>
-    </div>
-  </div>
-</section>
+
 
 <section class="section">
   <h2>Also try SourceField</h2>
@@ -88,40 +55,13 @@ favicon: "/support/PanBlur/img/icon.png"
   </p>
 </section>
 
-<section class="section">
-  <h2>New in v1.8.0: Bug Fixes</h2>
-  <p class="muted" style="margin: 0; font-size: 13px">
-    Version <strong>1.8.0</strong> includes bug fixes and stability refinements
-    for the spatial-enhancer workflow.
-  </p>
-</section>
 
-<section class="section">
-  <h2>New in v1.7.0: 5.1 Support</h2>
-  <p class="muted" style="margin: 0; font-size: 13px">
-    Version <strong>1.7.0</strong> adds 5.1 layout support so PanBlur can be
-    used in more surround-oriented sessions. This has been added to the app, but
-    final confirmation in some 5.1 host environments is still pending.
-  </p>
-</section>
 
-<section class="section">
-  <h2>New in v1.6.0: In-App Tooltips</h2>
-  <p class="muted" style="margin: 0; font-size: 13px">
-    Version <strong>1.6.0</strong> adds tooltips inside the plug-in, so the main
-    controls and routing behavior are easier to understand while you are working
-    in a session.
-  </p>
-</section>
 
-<section class="section">
-  <h2>New in v1.5.0: LCR Support</h2>
-  <p class="muted" style="margin: 0; font-size: 13px">
-    Version <strong>1.5.0</strong> adds support for LCR layouts, so PanBlur can
-    be used in sessions that route a center channel alongside left and right.
-    The older mono/mono plug-in format has been removed.
-  </p>
-</section>
+
+
+
+
 
 <section class="section">
   <h2>I/O behavior</h2>
@@ -281,7 +221,7 @@ favicon: "/support/PanBlur/img/icon.png"
         <tr>
           <td style="padding: 8px"><strong>5.1 layouts</strong></td>
           <td style="padding: 8px">
-            Adds surround-layout handling for 5.1 sessions.
+            Supported layouts include mono or stereo to 5.1, and 5.1 to 5.1.
           </td>
           <td style="padding: 8px">
             Verification in some 5.1 host environments is still pending.
@@ -315,8 +255,7 @@ favicon: "/support/PanBlur/img/icon.png"
       <strong>v1.6.0</strong> — In-app tooltips.
     </p>
     <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-      Current public download. Adds tooltips for the main controls and I/O
-      behavior.
+      Added tooltips for the main controls and I/O behavior.
     </p>
     <p class="muted" style="margin: 14px 0 0; font-size: 13px">
       <strong>v1.5.0</strong> — LCR support.
@@ -328,8 +267,7 @@ favicon: "/support/PanBlur/img/icon.png"
       <strong>v1.4.0</strong> — Clearer SoundField display.
     </p>
     <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-      Makes SoundField shape and localization easier to read at small input
-      levels. Windows AAX was also added without changing the plug-in version.
+      Improved SoundField readability at low input levels. Windows AAX was added in that release; the current download links identify the formats available now.
     </p>
   </div>
 </section>

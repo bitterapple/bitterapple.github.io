@@ -4,7 +4,7 @@
   order: 18
   status_label: Live
   status_class: live
-  summary: Free IR-inspired algorithmic reverb that turns captured spaces into editable size, density, width, clarity, and motion controls.
+  summary: "An algorithmic reverb that uses impulse responses as starting points for editable spaces."
   collection: spatial
   icon: /support/Propagation/img/icon.png
   url: /support/Propagation/
@@ -18,7 +18,7 @@
   order: 8
   status_label: Live
   status_class: live
-  summary: Free 2D source placement plug-in for ASMR-like mono, stereo, and 5.1 positioning, with blur-based spatial softening, source direction, listener perspective, distance-style tone shaping, motion drift, and input-reactive visual feedback from an XY field.
+  summary: "Position sounds around a listener in a 2D field. Shape distance, direction and spatial spread."
   collection: spatial
   icon: /support/sourcefield/img/screenshot.png
   url: /support/sourcefield/
@@ -33,7 +33,7 @@
   order: 20
   status_label: Live
   status_class: live
-  summary: Free variable-band sidechain dynamics plug-in with compression, expansion, flexible matrix routing, and Inverse sidechain mode.
+  summary: "Compress or expand individual frequency bands using their own signal, another band or an external sidechain."
   icon: /support/bandmatrix/img/BandMatrix_icon.png
   url: /support/bandmatrix/
   latest_order: -233
@@ -46,7 +46,7 @@
   order: 12
   status_label: Live
   status_class: live
-  summary: Free spatial enhancer for mono, LCR, and 5.1 sources that creates intimate stereo images without moving their pan position.
+  summary: "Soften sharply panned sounds into a spacious image while keeping their apparent position."
   collection: spatial
   icon: /support/PanBlur/img/icon.png
   url: /support/PanBlur/
@@ -61,7 +61,7 @@
   order: 30
   status_label: Live
   status_class: live
-  summary: Free dialogue cleanup plug-in with four-source processing, editable timeline and custom lanes, local speech recognition and Live Mode.
+  summary: "Clean up harsh speech, mouth clicks and unwanted breaths while retaining the natural character of the voice."
   icon: /support/dialoguedoctor/img/icon.jpg
   url: /support/dialoguedoctor/
   latest_order: -240
@@ -75,7 +75,7 @@
   order: 35
   status_label: Live
   status_class: live
-  summary: Reference-based character matching plug-in that matches more than a static EQ curve.
+  summary: "Bring a recording closer to a reference by matching tone, dynamics and transient character—not just EQ."
   icon: /support/texturematch/img/texturematch.png
   url: /support/texturematch/
   latest_order: -239
@@ -89,7 +89,7 @@
   order: 40
   status_label: Live
   status_class: live
-  summary: Free level-dependent EQ plug-in with separate curves for quiet, mid-level, and loud parts, plus Tone Shaper and Dynamic EQ workflows.
+  summary: "Apply different EQ curves to quiet, medium and loud parts of the same recording."
   icon: /support/img/levelrangeeq_icon.png
   url: /support/levelrangeeq/
   latest_order: -237
@@ -103,7 +103,7 @@
   order: 50
   status_label: Live
   status_class: live
-  summary: Free multi-band phase and timing shaper for tightening drums, transients, and frequency-specific timing problems.
+  summary: "Shape drum attacks and low-end timing with independent delay and phase controls in five frequency bands."
   icon: /support/phaseslice/img/icon.png
   url: /support/phaseslice/
   latest_order: -229
@@ -116,7 +116,7 @@
   order: 14
   status_label: Live
   status_class: live
-  summary: Free psychoacoustic distance plug-in for pushing close sounds farther back without obvious reverb.
+  summary: "Move a sound forward or backward in the mix without relying on an obvious reverb tail."
   collection: spatial
   icon: /support/distance/img/Distance_icon.png
   url: /support/distance/
@@ -129,9 +129,9 @@
   type: plugin
   collection: analysis
   order: 90
-  status_label: Live
+  status_label: Beta
   status_class: live
-  summary: Beta plug-in analyzer for loading AU/VST processors, sweeping parameters, and turning compressor, EQ, saturation, timing, and automation behavior into repeatable trace graphs.
+  summary: "Measure how audio plug-ins respond to level, frequency, transients and parameter changes."
   icon: /support/DSPTrace/img/DSPTrace.png
   url: /support/DSPTrace/
   latest_order: -232
@@ -145,7 +145,7 @@
   order: 92
   status_label: Live
   status_class: live
-  summary: Multiband gate and spectral expander for shaping how frequency regions open, close, influence each other, and transition over time.
+  summary: "Gate or expand up to eight frequency bands independently, or link them so they respond together."
   icon: /support/WeaveGate/img/icon.svg
   url: /support/WeaveGate/
   latest_order: -236
@@ -159,7 +159,7 @@
   order: 60
   status_label: Live
   status_class: live
-  summary: Real-time spectral dynamics plug-in for smoothing harshness and uneven resonances with frequency, level, sidechain, and inter-band reduction control.
+  summary: "Target harshness and resonances by both frequency and level in a live spectrogram."
   icon: /support/spectralleveler/img/spectralleveler_icon.png
   url: /support/spectralleveler/
   latest_order: -238
@@ -172,7 +172,7 @@
   order: 10
   status_label: Live
   status_class: live
-  summary: iPad recording-session app that adds timecode markers to PDFs and jumps your DAW back to the marked spot. Free download, one-time in-app purchase.
+  summary: "Mark a score or script on iPad and jump back to the corresponding DAW timecode."
   icon: /support/img/studiomate_icon.png
   url: /support/studiomate/
   latest_order: -41
@@ -185,7 +185,7 @@
   order: 20
   status_label: Live
   status_class: progress
-  summary: iPhone, iPad, and Mac camera-monitor app that turns one Apple device into a camera and another into a viewer.
+  summary: "Use one Apple device as a camera and another as a viewer, without a subscription."
   icon: /support/img/pocketcamviewer_icon.png
   url: /support/pocketcamviewer/
 
@@ -195,7 +195,7 @@
   order: 30
   status_label: Live
   status_class: live
-  summary: Music theory, ear-training, and composition-practice app for harmony, counterpoint, orchestration, instrumentation, solfege, and jazz study.
+  summary: "Learn music theory by writing music, training your ear and receiving notation-based feedback."
   icon: /support/harmonycounterpoint/img/icon.jpeg
   url: /support/harmonycounterpoint/
   latest_order: -42
@@ -208,7 +208,7 @@
   order: 35
   status_label: Live
   status_class: live
-  summary: Free iPad sheet music library for managing PDFs, reading scores, adding light Apple Pencil notes, bookmarking pages, and tracking practice spots.
+  summary: "Organize sheet music PDFs on iPad and return to the passages you are practicing."
   icon: /support/ScoreShelf/img/icon.png
   url: /support/ScoreShelf/
   latest_order: -33
@@ -221,7 +221,7 @@
   order: 40
   status_label: Live
   status_class: live
-  summary: Safari extension for searching selected text on your favorite sites from iPhone, iPad, or Mac.
+  summary: "Search selected text on your favorite websites directly from Safari."
   icon: /support/img/quicksearchext_icon.png
   url: /support/quicksearchext/
 
@@ -231,7 +231,7 @@
   order: 50
   status_label: Live
   status_class: live
-  summary: macOS one-way folder sync app that makes rsync-style copying easier to review, repeat, and trust.
+  summary: "Copy and synchronize folders in one direction on your Mac, manually or on a schedule."
   icon: /support/img/copyskipper_icon.png
   url: /support/copyskipper/
   latest_order: 6
@@ -244,7 +244,7 @@
   order: 60
   status_label: Live
   status_class: live
-  summary: macOS desktop calendar widget with customizable colors, fonts, weekend styling, and readable month layouts.
+  summary: "Customize the colors, typography and weekend styling of a monthly calendar on your Mac desktop."
   icon: /support/calendarcalendar/img/CalendarCalendar.png
   url: /support/calendarcalendar/
 
@@ -254,7 +254,7 @@
   order: 5
   status_label: Download
   status_class: live
-  summary: macOS Finder Quick Action for inspecting audio folders, checking loudness and file specifications, auditioning waveforms, and exporting HTML/CSV reports. Requires Python 3 and FFmpeg.
+  summary: "Inspect whole audio folders from Finder: loudness, file specifications, waveform playback and reports."
   icon: /support/audiofolderinspector/img/icon.svg
   url: /support/audiofolderinspector/
   latest_order: -44
@@ -266,7 +266,7 @@
   type: app
   order: 15
   status_label: macOS
-  summary: Customizable macro controller for Mac with trackpad gestures, on-demand trackpad numpad, visual macro editor, and a browser-based 16-pad iPhone or iPad controller.
+  summary: "Trigger Mac macros with trackpad gestures, a trackpad numpad or a wireless 16-pad mobile controller."
   icon: /support/padmachine/img/icon.webp
   url: /support/padmachine/
   latest_order: -100

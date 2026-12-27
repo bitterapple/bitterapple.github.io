@@ -1,10 +1,12 @@
 ---
 layout: support
 title: "Spectral Leveler"
-description: "Spectral Leveler is a real-time spectral dynamics plug-in for smoothing harshness and uneven resonances with frequency, level, sidechain, and inter-band reduction control."
+description: "Target harshness and resonances by both frequency and level in a live spectrogram."
 favicon: "/support/spectralleveler/img/spectralleveler_icon.png"
 ---
       {% include plugin-release-header.html slug="spectralleveler" %}
+
+{% include product-quick-start.html slug="spectralleveler" %}
 
       <section class="section">
         <h2>What it does</h2>
@@ -32,7 +34,7 @@ favicon: "/support/spectralleveler/img/spectralleveler_icon.png"
             Useful for dialogue harshness, sibilant bands, resonant peaks, and
             transient-heavy sources.
           </li>
-          <li><strong>UI:</strong> resizable window support from v1.2.0 remains included.</li>
+
         </ul>
       </section>
 
@@ -69,9 +71,7 @@ favicon: "/support/spectralleveler/img/spectralleveler_icon.png"
           <div class="card" style="margin: 0">
             <h3 style="margin: 0 0 8px; font-size: 16px">De-esser support</h3>
             <p class="muted" style="margin: 0; font-size: 13px">
-              Focus on a sibilant frequency window and a high-level dB window to
-              reduce only “S / SH” peaks while leaving the rest of the vocal
-              untouched.
+              Use a sibilant frequency and level range to reduce sharp S/SH peaks.
             </p>
           </div>
           <div class="card" style="margin: 0">
@@ -92,10 +92,7 @@ favicon: "/support/spectralleveler/img/spectralleveler_icon.png"
             </p>
           </div>
         </div>
-        <p class="muted" style="margin: 12px 0 0; font-size: 12px">
-          In practice, Spectral Leveler is designed for the “RX is powerful, but
-          I just want to fix this quickly in the DAW” workflow.
-        </p>
+
       </section>
 
       <section class="section">
@@ -121,8 +118,7 @@ favicon: "/support/spectralleveler/img/spectralleveler_icon.png"
             behavior.
           </li>
           <li>
-            <strong>Before / After view:</strong> compare spectrogram response
-            before and after processing.
+            <strong>Before / After view:</strong> Compare gain changes in Before, After and Reduction views. Sidechain and other bands can influence reduction.
           </li>
         </ul>
       </section>

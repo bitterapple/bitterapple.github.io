@@ -1,11 +1,13 @@
 
 {% include plugin-release-header.html slug="dsptrace" %}
 
+{% include product-quick-start.html slug="dsptrace" %}
+
 <section class="section">
   <h2>{{ full_text[0] | escape }}</h2>
   <ul class="muted" style="margin: 0; padding-left: 18px; font-size: 13px">
     <li>
-      {{ full_text[1] | escape }}
+      {% if page.lang == "ja" %}{{ full_text[1] | escape }}{% else %}<span lang="en">{{ full_text[1] | escape }}</span>{% endif %}
     </li>
     <li>
       {{ full_text[2] | escape }}
@@ -139,15 +141,7 @@
   </div>
 </section>
 
-<section class="section">
-  <h2>{{ full_text[54] | escape }}</h2>
-  <p class="muted" style="margin: 0; font-size: 13px">
-    {{ full_text[55] | escape }}
-  </p>
-  <p class="muted" style="margin: 12px 0 0; font-size: 13px">
-    {{ full_text[56] | escape }}
-  </p>
-</section>
+
 
 {% include plugin-release-compatibility.html slug="dsptrace" %}
 
@@ -155,21 +149,21 @@
   {% include plugin-release-entry.html slug="dsptrace" %}
   <div class="card" style="margin: 0">
     <div class="muted" style="font-size: 13px">
-      <strong>{{ full_text[57] | escape }}</strong> {{ full_text[58] | escape }}
+      <strong>{{ full_text[54] | escape }}</strong> {{ full_text[55] | escape }}
     </div>
 
   </div>
 </section>
 
 <section class="section">
-  <h2>{{ full_text[59] | escape }}</h2>
+  <h2>{{ full_text[56] | escape }}</h2>
   <p class="muted" style="margin: 0; font-size: 13px">
-    {{ full_text[60] | escape }}
+    {{ full_text[57] | escape }}
     <a href="mailto:kjdevapphelp@gmail.com?subject=DSPTrace%20Beta"
-      >{{ full_text[61] | escape }}</a
+      >{{ full_text[58] | escape }}</a
     >
   </p>
   <p class="muted" style="margin: 10px 0 0; font-size: 12px">
-    {{ full_text[62] | escape }}
+    {{ full_text[59] | escape }}
   </p>
 </section>

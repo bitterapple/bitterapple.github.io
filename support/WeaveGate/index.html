@@ -1,11 +1,13 @@
 ---
 layout: support
 title: "WeaveGate"
-description: "WeaveGate is a multiband gate and spectral expander plug-in with per-band detection, dependency routing, gain-curve mapping, and crossover or FFT spectral processing modes. Version 1.4.0 adds direction-aware Open/Close hysteresis and clearer live gate-state feedback."
+description: "Gate or expand up to eight frequency bands independently, or link them so they respond together."
 favicon: "/support/WeaveGate/img/icon.svg"
 ---
 
 {% include plugin-release-header.html slug="weavegate" %}
+
+{% include product-quick-start.html slug="weavegate" %}
 <section class="section">
   <h2>What it does</h2>
   <ul class="muted" style="margin: 0; padding-left: 18px; font-size: 13px">
@@ -43,19 +45,13 @@ favicon: "/support/WeaveGate/img/icon.svg"
     <div class="card" style="margin: 0">
       <h3 style="margin: 0 0 8px; font-size: 16px">Crossover mode</h3>
       <p class="muted" style="margin: 0; font-size: 13px">
-        Crossover mode uses Linkwitz-Riley-style band splitting and recombines
-        the processed bands in the time domain. It is the lower-latency path and
-        is suited to conventional multiband gating, expansion, monitoring, and
-        threshold editing.
+        Crossover mode splits and recombines bands in the time domain. The phase-aligned Linkwitz-Riley path is the default for new instances; legacy dry reconstruction is retained for older sessions. Their phase behavior differs. Crossover is the lower-latency option.
       </p>
     </div>
     <div class="card" style="margin: 0">
       <h3 style="margin: 0 0 8px; font-size: 16px">Spectral mode</h3>
       <p class="muted" style="margin: 0; font-size: 13px">
-        Spectral mode processes FFT bins directly. It uses a 2048-sample FFT
-        with 50% overlap-add, applies a Hann analysis/synthesis window, assigns
-        bins to the current bands, and gates those bins according to the band's
-        detector and gain mapping. This mode introduces additional latency.
+        Spectral mode processes FFT bins directly using a 2048-sample FFT, 50% overlap-add and Hann analysis/synthesis windows. It introduces additional latency; change engines while stopped for critical edits.
       </p>
     </div>
     <div class="card" style="margin: 0">

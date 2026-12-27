@@ -29,12 +29,12 @@
     <img src="{{ '/support/dialoguedoctor/img/ui-2.5.0-nasal-mask.png' | relative_url }}" alt="{{ flow_copy.nasal_title | escape }} · Show Mask" width="1116" height="913" style="display:block;width:100%;height:auto;border-radius:8px" loading="lazy" />
     <figcaption class="muted" style="font-size:12px;margin-top:6px">Speech source: <a href="https://doi.org/10.7488/ds/2645">CSTR VCTK Corpus v0.92</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Dialogue Doctor 2.5</figcaption>
   </figure>
-  <h3>{{ flow_copy.locate_title | escape }}</h3>
-  <p class="muted">{{ flow_copy.locate_intro | escape }}</p>
 </section>
 
 <section class="section" id="daw-locate">
   <h2>{{ flow_copy.guide_title | escape }}</h2>
+  <h3>{{ flow_copy.locate_title | escape }}</h3>
+  <p class="muted">{{ flow_copy.locate_intro | escape }}</p>
   <h3>{{ flow_copy.guide_setup | escape }}</h3>
   <ol class="muted" style="line-height:1.65;padding-left:1.6em">
     {% for step in flow_copy.guide_steps %}<li>{{ step | escape }}</li>{% endfor %}

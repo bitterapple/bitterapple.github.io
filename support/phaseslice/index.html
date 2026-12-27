@@ -1,10 +1,12 @@
 ---
 layout: support
 title: "PhaseSlice"
-description: "PhaseSlice is a free multi-band phase and timing shaper for tightening drums, transients, and frequency-specific timing problems. AAX / AU / VST3 for macOS, VST3 for Windows."
+description: "Shape drum attacks and low-end timing with independent delay and phase controls in five frequency bands."
 favicon: "/support/phaseslice/img/icon.png"
 ---
       {% include plugin-release-header.html slug="phaseslice" %}
+
+{% include product-quick-start.html slug="phaseslice" %}
 
       <section class="section">
         <h2>What it does</h2>
@@ -13,8 +15,7 @@ favicon: "/support/phaseslice/img/icon.png"
           style="margin: 0; padding-left: 18px; font-size: 13px"
         >
           <li>
-            Split the signal into <strong>5 crossover-based bands</strong> that
-            sum back together cleanly.
+            Split the signal into <strong>5 crossover-based bands</strong> with unity magnitude at neutral settings. The crossover sum is not sample-identical to the original waveform.
           </li>
           <li>
             Delay each band independently with <strong>Delay</strong>,
@@ -25,8 +26,7 @@ favicon: "/support/phaseslice/img/icon.png"
             <strong>0.01 ms</strong> control resolution.
           </li>
           <li>
-            <strong>Resizable window support</strong> is included for a more
-            flexible editing layout.
+            <strong>Resizable window support</strong> The interface can be resized.
           </li>
           <li>
             Shape interference and depth with the per-band Phase control, which blends the split-band signal with its all-pass-filtered copy.

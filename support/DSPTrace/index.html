@@ -1,17 +1,19 @@
 ---
 layout: support
 title: "DSPTrace"
-description: "DSPTrace is a beta AU/VST plug-in analysis host for sending calibrated test signals through processors, capturing their output, and turning the measured behavior into repeatable trace reports."
+description: "Measure how audio plug-ins respond to level, frequency, transients and parameter changes."
 favicon: "/support/DSPTrace/img/DSPTrace.png"
 ---
 
 {% include plugin-release-header.html slug="dsptrace" %}
 
+{% include product-quick-start.html slug="dsptrace" %}
+
 <section class="section">
-  <h2>What it aims to do</h2>
+  <h2>What it measures</h2>
   <ul class="muted" style="margin: 0; padding-left: 18px; font-size: 13px">
     <li>
-      Analyze AU plug-ins on macOS and VST3 plug-ins on macOS or Windows. DSPTrace's own plug-in format is independent of the formats it can analyze.
+      Analyze AU targets on macOS or VST3 targets on macOS and Windows. These target formats are independent of DSPTrace’s own plug-in format.
     </li>
     <li>
       Send repeatable test material through the plug-in: level sweeps, stepped
@@ -178,22 +180,7 @@ favicon: "/support/DSPTrace/img/DSPTrace.png"
   </div>
 </section>
 
-<section class="section">
-  <h2>How to read it</h2>
-  <p class="muted" style="margin: 0; font-size: 13px">
-    DSPTrace is not meant to replace listening. It is meant to make listening
-    less vague. If a compressor feels punchy, the trace might show whether that
-    comes from a slower attack, a release overshoot, a curved knee, or a hidden
-    level compensation. If an EQ band feels wider than expected, a trace can
-    show the real curve. If a saturator feels louder even after output trim, the
-    trace can separate level change from harmonic change.
-  </p>
-  <p class="muted" style="margin: 12px 0 0; font-size: 13px">
-    The useful result is a repeatable record: same plug-in, same version, same
-    setting, same test signal, same graph. That makes the tool valuable for
-    plug-in development, QA, documentation, education, and personal research.
-  </p>
-</section>
+
 
 {% include plugin-release-compatibility.html slug="dsptrace" %}
 

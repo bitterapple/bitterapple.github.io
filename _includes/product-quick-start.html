@@ -1,0 +1,11 @@
+{% assign qs_lang = page.lang | default: 'en' %}
+{% assign qs = site.data.product_quick_start.products[include.slug] %}
+{% if qs %}
+<section class="section" id="quick-start">
+  <h2>{{ site.data.product_quick_start.labels[qs_lang] | default: site.data.product_quick_start.labels.en | escape }}</h2>
+  {% assign qs_steps = qs[qs_lang] | default: qs.en %}
+  <ol class="muted"{% unless qs[qs_lang] %} lang="en"{% endunless %}>
+  {% for step in qs_steps %}<li>{{ step | escape }}</li>{% endfor %}
+  </ol>
+</section>
+{% endif %}

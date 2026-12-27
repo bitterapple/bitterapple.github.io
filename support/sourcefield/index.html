@@ -1,11 +1,13 @@
 ---
 layout: support
 title: "SourceField"
-description: "SourceField is a free 2D source placement plug-in for ASMR-like mono, stereo, and 5.1 positioning, blur-based spatial softening, frequency-dependent source direction, listener lock modes, distance-style tone shaping, motion drift, and input-reactive visual feedback from an XY field."
+description: "Position sounds around a listener in a 2D field. Shape distance, direction and spatial spread."
 favicon: "/support/sourcefield/img/screenshot.png"
 ---
 
 {% include plugin-release-header.html slug="sourcefield" %}
+
+{% include product-quick-start.html slug="sourcefield" %}
 
 <section class="section">
   <h2>What it does</h2>
@@ -15,67 +17,30 @@ favicon: "/support/sourcefield/img/screenshot.png"
       <strong>XY field</strong>.
     </li>
     <li>
-      Changes left/right position, front/back distance, and source direction in
-      one visual control.
+      Move the source horizontally or in depth, and change the direction it faces.
     </li>
     <li>
-      Lets the listener direction rotate too, so the same source position can
-      feel different as the listening point turns.
+      For stereo output, you can also rotate the listener. With 5.1 output, the listener faces forward.
     </li>
-    <li>
-      Adds <strong>Lock listener to source</strong>, so the listener direction
-      automatically follows the current source position.
-    </li>
-    <li>
-      Adds <strong>Listener always up</strong>, keeping the listener direction
-      fixed upward while the source moves around the field.
-    </li>
-    <li>
-      Adds <strong>Lock direction to listener</strong> for keeping the source
-      aimed at the listening point while you move it around the field.
-    </li>
-    <li>
-      Includes tone-shaping controls for <strong>Surface Blur</strong>,
-      <strong>Rear Softening</strong>, <strong>Air Absorption</strong>,
-      <strong>Proximity Bass</strong>, and a <strong>Limiter</strong> switch.
-    </li>
+
+
+
+
     <li>
       Keeps localization as a <strong>blurred spatial source</strong> rather
       than reducing placement to a narrow point-source pan.
     </li>
-    <li>
-      Adds <strong>Distance Law</strong> modes for choosing how strongly
-      distance affects level: Natural, Studio, or Constant.
-    </li>
-    <li>
-      Adds subtle <strong>Motion Drift</strong> controls for a slow,
-      non-LFO-like movement that keeps the source from feeling perfectly static.
-    </li>
-    <li>
-      Supports <strong>Shift-drag Snap Assist</strong> for snapping source
-      movement to clean angle and distance steps while editing the XY field.
-    </li>
+
+
+
     <li>
       Shows input-reactive directional ripples from the source point, with the
       visual spread following the source direction.
     </li>
-    <li>
-      Uses <strong>frequency-dependent source direction</strong>: lows stay
-      comparatively stable, while upper mids, air, consonants, and direct detail
-      react more strongly when the source turns away.
-    </li>
-    <li>
-      Combines the kind of spatial softening explored in PanBlur with the
-      front/back placement and distance-color idea of Distance.
-    </li>
-    <li>
-      Works as a practical mix tool for making a source feel placed, aimed, or
-      offset without setting up a full surround or game-audio scene.
-    </li>
-    <li>
-      Good for ASMR-style play: whisper-close sounds, moving objects, and "where
-      is this voice facing?" experiments.
-    </li>
+
+
+
+
   </ul>
 
 
@@ -139,46 +104,16 @@ favicon: "/support/sourcefield/img/screenshot.png"
     <div class="card" style="margin: 0">
       <h3 style="margin: 0 0 8px; font-size: 16px">Listener Direction</h3>
       <p class="muted" style="margin: 0; font-size: 13px">
-        Keep the listener at the center, then turn the listening direction to
-        reshape the perspective.
+        In stereo, rotate the listener at the center to change the perspective. In 5.1 output the listener remains fixed facing forward.
       </p>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <h2>New in v1.5.0</h2>
-  <div
-    class="grid"
-    style="grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start"
-  >
-    <div class="card" style="margin: 0">
-      <h3 style="margin: 0 0 8px; font-size: 16px">5.1ch support</h3>
-      <p class="muted" style="margin: 0; font-size: 13px">
-        SourceField can now be used in 5.1ch sessions, extending the XY
-        placement workflow beyond mono and stereo sources.
-      </p>
-    </div>
-    <div class="card" style="margin: 0">
-      <h3 style="margin: 0 0 8px; font-size: 16px">Blurred source placement</h3>
-      <p class="muted" style="margin: 0; font-size: 13px">
-        The spatial image stays softened and source-like instead of becoming a
-        tiny point target, so movement can feel physical without turning into a
-        simple pan-position marker.
-      </p>
-    </div>
-    <div class="card" style="margin: 0">
-      <h3 style="margin: 0 0 8px; font-size: 16px">Distance-style depth</h3>
-      <p class="muted" style="margin: 0; font-size: 13px">
-        Distance behavior remains part of the placement model, helping sources
-        feel closer or farther while preserving the blurred spatial character.
-      </p>
-    </div>
-  </div>
-</section>
+
 
 <section class="section">
-  <h2>New in v1.4.0</h2>
+  <h2>Direction locks</h2>
   <div
     class="grid"
     style="grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start"
@@ -221,7 +156,7 @@ favicon: "/support/sourcefield/img/screenshot.png"
 </section>
 
 <section class="section">
-  <h2>New in v1.3.0</h2>
+  <h2>Direction and tone</h2>
   <div
     class="grid"
     style="grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start"
@@ -264,7 +199,7 @@ favicon: "/support/sourcefield/img/screenshot.png"
 </section>
 
 <section class="section">
-  <h2>New in v1.2.0</h2>
+  <h2>Distance and movement controls</h2>
   <div
     class="grid"
     style="grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start"
@@ -347,16 +282,7 @@ favicon: "/support/sourcefield/img/screenshot.png"
   </div>
 </section>
 
-<section class="section">
-  <h2>Current state</h2>
-  <p class="muted" style="margin: 0; font-size: 13px">
-    The core interaction, 5.1ch support, blurred source placement,
-    distance-style tone controls, listener lock modes, motion drift,
-    frequency-dependent direction, and visual feedback are now in place.
-    SourceField will keep evolving as a playful spatial tool for close,
-    physical, ASMR-like placement and source-direction experiments.
-  </p>
-</section>
+
 
 {% include plugin-release-compatibility.html slug="sourcefield" %}
 

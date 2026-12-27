@@ -1,8 +1,8 @@
 ---
 layout: support
 title: "PAD Machine — Customizable macro controller for Mac"
-description: "PAD Machine turns trackpad gestures, keyboard and other input devices into Mac macros, adds an on-demand trackpad numpad, and lets your iPhone or iPad control 16 pads over your local network."
-og_title: "PAD Machine — Your trackpad can do more."
+description: "Trigger Mac macros with trackpad gestures, a trackpad numpad or a wireless 16-pad mobile controller."
+og_title: "PAD Machine — Macros at your fingertips."
 og_description: "Turn everyday input devices into a customizable macro controller for your Mac. No dedicated hardware required."
 ---
 
@@ -55,8 +55,8 @@ og_description: "Turn everyday input devices into a customizable macro controlle
         <h1>PAD Machine</h1>
       </div>
     </div>
-    <p class="pm-tagline">Your trackpad can do more.</p>
-    <p class="pm-intro">Turn your everyday input devices into a customizable macro controller for your Mac.</p>
+
+
     <p class="muted" style="margin: 10px 0 0">Trigger macros with trackpad gestures, use your trackpad as an on-demand numeric keypad, and control 16 customizable pads from your iPhone or iPad. <strong>No dedicated macro hardware required.</strong></p>
     <div class="pm-capsules" aria-label="Key features">
       <span>Trackpad gestures</span><span>Visual macro editor</span><span>Trackpad numpad</span><span>16-pad wireless controller</span>
@@ -74,9 +74,9 @@ og_description: "Turn everyday input devices into a customizable macro controlle
     <section class="section" id="features">
       <div class="pm-visualgrid">
         <div>
-          <h2>Make your trackpad work for you</h2>
+          <h2>Trackpad gestures</h2>
           <p>Assign your favorite macros to trackpad gestures and taps. Trigger repeated actions without constantly reaching for the keyboard.</p>
-          <p class="muted">Whether you're editing audio, working in creative software, or handling repetitive tasks, PAD Machine helps you build controls around the way you work.</p>
+
         </div>
         <div class="pm-pad" role="img" aria-label="A colorful 4 by 4 grid of sixteen customizable pads">
           <i style="--pad:#c126f5"></i><i style="--pad:#f42c89"></i><i style="--pad:#f94857"></i><i style="--pad:#ff8a17"></i>
@@ -93,7 +93,7 @@ og_description: "Turn everyday input devices into a customizable macro controlle
 
     <section class="section">
       <h2>Turn your trackpad into a numpad</h2>
-      <p>Need a numeric keypad but don't want another device on your desk? PAD Machine can turn your trackpad into an on-demand numeric keypad, with an optional translucent on-screen key layout.</p>
+      <p>Use the trackpad as a numeric keypad, with an optional translucent key layout.</p>
       <p class="muted">Switch between normal trackpad use and numeric input as needed.</p>
     </section>
 
@@ -106,7 +106,7 @@ og_description: "Turn everyday input devices into a customizable macro controlle
     <section class="section">
       <h2>Build macros your way</h2>
       <p>Create macros using a visual action editor. Combine keyboard shortcuts, mouse actions, waits, and repeat steps. Arrange actions in the order you want, assign them to one of 16 pads, and choose which Mac application should use them.</p>
-      <p class="muted">From simple shortcuts to multi-step workflows, PAD Machine is designed to be customizable without requiring programming.</p>
+
       <figure class="pm-shot" id="pm-macro-shot">
         <a href="./img/macro-map.webp" target="_blank" rel="noopener" aria-label="Open the full macro editor screenshot"><img src="./img/macro-map.webp" alt="PAD Machine's visual macro map, showing key input, wait, repeat and mouse actions alongside a details editor." loading="lazy" onerror="this.closest('figure').classList.add('pm-image-missing')" /></a>
         <figcaption>The visual macro map and action details editor. Click to enlarge.</figcaption>
@@ -117,10 +117,7 @@ og_description: "Turn everyday input devices into a customizable macro controlle
       </div>
     </section>
 
-    <section class="section">
-      <h2>Made for your workflow</h2>
-      <p>PAD Machine isn't limited to Pro Tools or audio production. It's a flexible macOS utility for people who want more control over their everyday tools, without buying a dedicated hardware controller.</p>
-    </section>
+
 
     <section class="section" id="download">
       <h2>Download PAD Machine</h2>
@@ -138,10 +135,10 @@ og_description: "Turn everyday input devices into a customizable macro controlle
     <section class="section" id="release-notes">
       <h2>Release notes</h2>
       <h3>PAD Machine 0.10.0 (build 1)</h3>
-      <p><strong>More resilient PAD input.</strong> Native input, safety checks and macro execution run independently of the editor UI.</p>
+      <p><strong>More resilient PAD input.</strong> Input handling and macro execution continue independently of the editor UI.</p>
       <ul>
         <li><strong>Activate Application:</strong> Bring a selected running app to the foreground and continue the macro only after the switch is confirmed.</li>
-        <li><strong>Input safety:</strong> Preserve native release checks and recover an eligible disabled mouse observer after the input becomes idle.</li>
+        <li><strong>Input safety:</strong> Improved input recovery after input has returned to an idle state.</li>
       </ul>
     </section>
 

@@ -16,9 +16,9 @@
           <h1 style="margin: 0">{{ full_text[1] | escape }}</h1>
         </div>
         <p>
-          {{ full_text[2] | escape }}
+          {% if page.lang == "ja" %}{{ full_text[2] | escape }}{% else %}<span lang="en">{{ full_text[2] | escape }}</span>{% endif %}
           <span class="muted"
-            ><br />{{ full_text[3] | escape }}</span
+            ><br />{% if page.lang == "ja" %}{{ full_text[3] | escape }}{% else %}<span lang="en">{{ full_text[3] | escape }}</span>{% endif %}</span
           >
         </p>
 

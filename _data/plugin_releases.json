@@ -268,5 +268,17 @@
       "執行 PKG 安裝程式，將外掛程式安裝至 macOS 的標準位置。必要時在宿主中重新掃描外掛程式。",
       "解壓縮 ZIP，將 VST3 外掛程式放入宿主掃描的 VST3 資料夾。必要時重新掃描。"
     ]
+  },
+  "aax_install_ui": {
+    "en": "AAX: extract the AAX ZIP and follow the installation instructions for your Pro Tools installation. Do not copy the AAX plug-in into the VST3 folder.",
+    "ja": "AAX：AAX版ZIPを展開し、Pro Toolsのインストール手順に従って配置してください。VST3フォルダには入れないでください。",
+    "de": "AAX: Entpacke das AAX-ZIP und installiere das Plug-in gemäß den Pro-Tools-Anweisungen, nicht im VST3-Ordner.",
+    "fr": "AAX : décompressez le ZIP AAX et suivez les instructions d’installation de Pro Tools. Ne placez pas le plug-in AAX dans le dossier VST3.",
+    "es": "AAX: extrae el ZIP AAX y sigue las instrucciones de instalación de Pro Tools. No lo copies en la carpeta VST3.",
+    "pt": "AAX: extraia o ZIP AAX e siga as instruções de instalação do Pro Tools. Não copie o plug-in para a pasta VST3.",
+    "ru": "AAX: распакуйте ZIP AAX и следуйте инструкциям по установке Pro Tools. Не копируйте AAX в папку VST3.",
+    "ko": "AAX: AAX ZIP을 압축 해제하고 Pro Tools 설치 안내를 따르세요. VST3 폴더에 복사하지 마세요.",
+    "zh-Hans": "AAX：解压 AAX ZIP，按 Pro Tools 的安装说明操作，不要将 AAX 插件复制到 VST3 文件夹。",
+    "zh-Hant": "AAX：解壓 AAX ZIP，依 Pro Tools 安裝說明操作，不要把 AAX 外掛複製到 VST3 資料夾。"
   }
 }

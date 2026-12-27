@@ -1,0 +1,160 @@
+{
+  "labels": {
+    "en": "Quick start",
+    "ja": "使い方",
+    "de": "Kurzanleitung",
+    "fr": "Prise en main",
+    "es": "Inicio rápido",
+    "pt": "Início rápido",
+    "ru": "Быстрый старт",
+    "ko": "빠른 시작",
+    "zh-Hans": "快速入门",
+    "zh-Hant": "快速入門"
+  },
+  "products": {
+    "sourcefield": {
+      "en": [
+        "Drag the source in the XY field.",
+        "Set the source direction, or lock it toward the listener.",
+        "Adjust Distance Law and Surface Blur, then listen in context."
+      ],
+      "ja": [
+        "XYフィールド内で音源をドラッグします。",
+        "音源の向きを設定するか、リスナーに向けて固定します。",
+        "Distance LawとSurface Blurを調整し、ミックス内で試聴します。"
+      ]
+    },
+    "panblur": {
+      "en": [
+        "Start with a low Amount and increase it to taste.",
+        "Use Air to add movement to the diffuse layer.",
+        "Compare with bypass and check the result in mono."
+      ],
+      "ja": [
+        "Amountを低い値から徐々に上げます。",
+        "Airで拡散成分に動きを加えます。",
+        "Bypassと比較し、モノラルでも確認します。"
+      ]
+    },
+    "distance": {
+      "en": [
+        "Set Base Distance to the estimated recording distance.",
+        "Adjust Move to change the apparent distance.",
+        "Fine-tune Focus, Air, Room and Detail if needed."
+      ],
+      "ja": [
+        "Base Distanceで収録時のおおよその距離を設定します。",
+        "Moveで聴感上の距離を調整します。",
+        "必要に応じてFocus、Air、Room、Detailを調整します。"
+      ]
+    },
+    "propagation": {
+      "en": [
+        "Choose a built-in starting point or load your own impulse response (IR).",
+        "Adjust Space Size and Density, then Clarity and Width.",
+        "Experiment with IR Morph once the basic sound is set."
+      ],
+      "ja": [
+        "内蔵の空間を選ぶか、インパルス応答（IR）を読み込みます。",
+        "Space SizeとDensityを設定し、ClarityとWidthを調整します。",
+        "基本の響きが決まったらIR Morphを試します。"
+      ]
+    },
+    "bandmatrix": {
+      "en": [
+        "Set the crossover boundaries and select a band.",
+        "Choose its key source: Internal, External, Mix or Other band.",
+        "Adjust the dynamics and listen to the result."
+      ],
+      "ja": [
+        "クロスオーバーを設定し、帯域を選択します。",
+        "Internal、External、Mix、Other bandからキーを選びます。",
+        "ダイナミクスを調整して試聴します。"
+      ]
+    },
+    "levelrangeeq": {
+      "en": [
+        "Select Low, Mid or High and edit its EQ curve.",
+        "Play material at different levels and watch the active range.",
+        "Adjust the nodes and Q while listening."
+      ],
+      "ja": [
+        "Low、Mid、Highを選び、EQカーブを編集します。",
+        "異なる音量の素材を再生し、適用中のレンジを確認します。",
+        "試聴しながらノードとQを調整します。"
+      ]
+    },
+    "spectralleveler": {
+      "en": [
+        "Find the problem in the spectrogram.",
+        "Set the frequency and level windows, then Gain and Attack/Release.",
+        "Compare Before, After and Reduction."
+      ],
+      "ja": [
+        "スペクトログラムで問題箇所を探します。",
+        "周波数とレベルの範囲を指定し、GainとAttack/Releaseを調整します。",
+        "Before、After、Reductionを比較します。"
+      ]
+    },
+    "weavegate": {
+      "en": [
+        "Choose the processing engine and select a band.",
+        "Set the band boundaries, Open threshold, hysteresis, Range and timing.",
+        "Monitor Removed Signal to hear what is being attenuated."
+      ],
+      "ja": [
+        "処理エンジンと帯域を選択します。",
+        "帯域境界、Open threshold、Hysteresis、Range、タイミングを設定します。",
+        "Removed Signalで減衰される音を確認します。"
+      ]
+    },
+    "dialoguedoctor": {
+      "en": [
+        "Insert the plug-in in Timeline Mode and play a passage.",
+        "Review the classified segments and adjust the repair controls for the affected sound.",
+        "Compare Final Mix with the original; use Delta Listen to hear what changed. Use Live Mode for real-time processing without timeline editing."
+      ],
+      "ja": [
+        "Timeline Modeで挿入し、対象区間を再生します。",
+        "分類されたセグメントを確認し、問題のある音の修復設定を調整します。",
+        "Final Mixと原音を比較し、Delta Listenで処理された音を確認します。タイムライン編集が不要な場合はLive Modeを使用します。"
+      ]
+    },
+    "texturematch": {
+      "en": [
+        "Load a mono or stereo WAV, AIFF or FLAC reference.",
+        "Play representative quiet and loud parts of the target with Learn on Play enabled.",
+        "Adjust Match, balance the individual stages, and save a preset if needed."
+      ],
+      "ja": [
+        "モノまたはステレオのWAV、AIFF、FLACをリファレンスとして読み込みます。",
+        "Learn on Playを有効にし、対象素材の静かな部分と大きい部分を再生します。",
+        "Matchと各処理量を調整し、必要に応じてプリセットを保存します。"
+      ]
+    },
+    "phaseslice": {
+      "en": [
+        "Set the crossover boundaries and select a band.",
+        "Adjust Delay and Mix; use Solo to listen to that band.",
+        "Refine Phase and Trim, then compare the complete signal."
+      ],
+      "ja": [
+        "クロスオーバーを設定し、帯域を選びます。",
+        "DelayとMixを調整し、Soloでその帯域を確認します。",
+        "PhaseとTrimを調整し、全体の音を比較します。"
+      ]
+    },
+    "dsptrace": {
+      "en": [
+        "Load a supported target plug-in.",
+        "Choose the measurement suited to the processor and run the test.",
+        "Save the trace to compare settings or versions later."
+      ],
+      "ja": [
+        "対応する測定対象プラグインを読み込みます。",
+        "対象に合った測定を選び、テストを実行します。",
+        "設定やバージョンの比較用にトレースを保存します。"
+      ]
+    }
+  }
+}

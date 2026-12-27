@@ -28,8 +28,8 @@
 <div>
   <div class="sm-brand"><img src="/support/img/studiomate_icon.png" alt="{{ full_text[0] | escape }}" width="48" height="48"><h1>{{ full_text[1] | escape }}</h1></div>
   <p class="muted" style="font-size:13px">{{ full_text[2] | escape }}</p>
-  <h2 class="sm-headline">{{ full_text[3] | escape }}</h2>
-  <p>{{ full_text[4] | escape }}</p>
+  <h2 class="sm-headline">{% if page.lang == "ja" %}{{ full_text[3] | escape }}{% else %}<span lang="en">{{ full_text[3] | escape }}</span>{% endif %}</h2>
+  <p>{% if page.lang == "ja" %}{{ full_text[4] | escape }}{% else %}<span lang="en">{{ full_text[4] | escape }}</span>{% endif %}</p>
   <div class="nav">
     <a class="btn sm-primary" href="https://apps.apple.com/jp/app/studio-mate/id6751773140" target="_blank" rel="noopener">{{ full_text[5] | escape }}</a>
     <a class="btn" href="mailto:kjdevapphelp@gmail.com?subject=Studio%20Mate%20Support">{{ full_text[6] | escape }}</a>

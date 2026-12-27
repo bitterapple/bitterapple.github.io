@@ -66,7 +66,7 @@
     <div class="card" style="margin: 0">
       <h3 style="margin: 0 0 8px; font-size: 16px">{{ full_text[23] | escape }}</h3>
       <p class="muted" style="margin: 0; font-size: 13px">
-        {{ full_text[24] | escape }}
+        {% if page.lang == "ja" %}{{ full_text[24] | escape }}{% else %}<span lang="en">{{ full_text[24] | escape }}</span>{% endif %}
       </p>
     </div>
   </div>

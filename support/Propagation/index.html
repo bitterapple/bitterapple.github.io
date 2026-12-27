@@ -1,11 +1,13 @@
 ---
 layout: support
 title: "Propagation"
-description: "Propagation is a free IR-inspired algorithmic reverb that turns captured spaces into editable size, density, width, clarity, and motion controls."
+description: "An algorithmic reverb that uses impulse responses as starting points for editable spaces."
 favicon: "/support/Propagation/img/icon.png"
 ---
 
 {% include plugin-release-header.html slug="propagation" %}
+
+{% include product-quick-start.html slug="propagation" %}
 
 <section class="section">
   <h2>What it does</h2>
@@ -25,13 +27,9 @@ favicon: "/support/Propagation/img/icon.png"
       <strong>M/S Bias</strong>.
     </li>
     <li>
-      Use <strong>IR Morph</strong> when you want to move away from one literal
-      captured space and toward a new hybrid character.
+      Use <strong>IR Morph</strong> to blend or reshape the analyzed reverb character.
     </li>
-    <li>
-      Treat the analyzed IR as <strong>source material</strong>, not as a fixed
-      destination.
-    </li>
+
   </ul>
   <div
     class="grid"
@@ -115,71 +113,14 @@ favicon: "/support/Propagation/img/icon.png"
       </ul>
     </div>
   </div>
-  <p class="muted" style="margin: 14px 0 0; font-size: 13px">
-    In other words, you do <strong>not</strong> need to understand every
-    internal concept to use Propagation well. You can treat it like a normal
-    reverb first, then go deeper only when you want to.
-  </p>
+
 </section>
 
-<section class="section">
-  <h2>New in v1.5.0: Refinements</h2>
-  <p class="muted" style="margin: 0; font-size: 13px">
-    Version <strong>1.5.0</strong> keeps the same IR-inspired reverb workflow
-    and adds small refinements to the current public builds.
-  </p>
-</section>
 
-<section class="section">
-  <h2>Good first moves</h2>
-  <ol class="muted" style="margin: 0; padding-left: 18px; font-size: 13px">
-    <li>Pick a character that feels closest to the mix goal.</li>
-    <li>Set <strong>Space Size</strong> first.</li>
-    <li>
-      Adjust <strong>Density</strong> until the reverb feels either more open or
-      more filled-in.
-    </li>
-    <li>
-      Use <strong>Clarity</strong> and <strong>Transient</strong> to decide how
-      forward or soft the space should feel.
-    </li>
-    <li>
-      Only then start pushing <strong>IR Morph</strong> or loading your own IRs.
-    </li>
-  </ol>
-</section>
 
-<section class="section">
-  <h2>Typical use cases</h2>
-  <div
-    class="grid"
-    style="grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start"
-  >
-    <div class="card" style="margin: 0">
-      <h3 style="margin: 0 0 8px; font-size: 16px">Mix reverb</h3>
-      <p class="muted" style="margin: 0; font-size: 13px">
-        Move between tighter and larger spaces without committing to one frozen
-        impulse response.
-      </p>
-    </div>
-    <div class="card" style="margin: 0">
-      <h3 style="margin: 0 0 8px; font-size: 16px">Creative space shaping</h3>
-      <p class="muted" style="margin: 0; font-size: 13px">
-        Start from a believable captured space, then push it into something less
-        literal and more musical.
-      </p>
-    </div>
-    <div class="card" style="margin: 0">
-      <h3 style="margin: 0 0 8px; font-size: 16px">
-        Personal IR starting points
-      </h3>
-      <p class="muted" style="margin: 0; font-size: 13px">
-        Bring in your own IRs and treat them as editable source material instead
-        of locked destinations.
-      </p>
-    </div>
-  </div>
-</section>
+
+
+
 
 {% include plugin-release-compatibility.html slug="propagation" %}
 
