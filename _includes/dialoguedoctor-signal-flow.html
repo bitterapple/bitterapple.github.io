@@ -17,7 +17,7 @@
   </figure>
   <p class="muted">{{ flow_copy.definition_location | escape }}</p>
   <figure style="margin:18px 0">
-    <img src="{{ '/support/dialoguedoctor/img/ui-2.4-real-definition.png' | relative_url }}" alt="Definition · Lane DSP" width="1116" height="914" style="display:block;width:100%;height:auto;border-radius:8px" loading="lazy" />
+    <img src="{{ '/support/dialoguedoctor/img/ui-2.5.0-definition.png' | relative_url }}" alt="Definition · Lane DSP" width="1116" height="913" style="display:block;width:100%;height:auto;border-radius:8px" loading="lazy" />
   </figure>
 </section>
 
@@ -25,6 +25,10 @@
   <h2>{{ flow_copy.nasal_title | escape }}</h2>
   <p class="muted">{{ flow_copy.nasal_intro | escape }}</p>
   <p class="muted">{{ flow_copy.nasal_mask_intro | escape }}</p>
+  <figure style="margin:18px 0">
+    <img src="{{ '/support/dialoguedoctor/img/ui-2.5.0-nasal-mask.png' | relative_url }}" alt="{{ flow_copy.nasal_title | escape }} · Show Mask" width="1116" height="913" style="display:block;width:100%;height:auto;border-radius:8px" loading="lazy" />
+    <figcaption class="muted" style="font-size:12px;margin-top:6px">Speech source: <a href="https://doi.org/10.7488/ds/2645">CSTR VCTK Corpus v0.92</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Dialogue Doctor 2.5</figcaption>
+  </figure>
   <h3>{{ flow_copy.locate_title | escape }}</h3>
   <p class="muted">{{ flow_copy.locate_intro | escape }}</p>
 </section>
@@ -57,10 +61,10 @@
   <h2>{{ flow_copy.title | escape }}</h2>
   <figure style="margin:18px 0 0">
     <div style="overflow-x:auto;border:1px solid var(--border)">
-      <a href="{{ '/support/dialoguedoctor/img/signal-flow-2.4.svg' | relative_url }}" aria-label="{{ flow_copy.expand | escape }}" style="display:block">
-        <img src="{{ '/support/dialoguedoctor/img/signal-flow-2.4.svg' | relative_url }}" alt="{{ flow_copy.caption | escape }}" width="1120" height="866" style="display:block;width:100%;min-width:760px;height:auto" loading="lazy" />
+      <a href="{{ '/support/dialoguedoctor/img/signal-flow-2.5.svg' | relative_url }}" aria-label="{{ flow_copy.expand | escape }}" style="display:block">
+        <img src="{{ '/support/dialoguedoctor/img/signal-flow-2.5.svg' | relative_url }}" alt="{{ flow_copy.caption | escape }}" width="1120" height="866" style="display:block;width:100%;min-width:760px;height:auto" loading="lazy" />
       </a>
     </div>
-    <figcaption style="margin-top:10px">{{ flow_copy.caption | escape }} <a href="{{ '/support/dialoguedoctor/img/signal-flow-2.4.svg' | relative_url }}">{{ flow_copy.expand | escape }}</a></figcaption>
+    <figcaption style="margin-top:10px">{{ flow_copy.caption | escape }} <a href="{{ '/support/dialoguedoctor/img/signal-flow-2.5.svg' | relative_url }}">{{ flow_copy.expand | escape }}</a></figcaption>
   </figure>
 </section>

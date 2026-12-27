@@ -8,9 +8,9 @@
   collection: spatial
   icon: /support/Propagation/img/icon.png
   url: /support/Propagation/
-  latest_order: -214
-  latest_date: "2026-12-25"
-  latest_summary: "Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3)."
+  latest_order: -230
+  latest_date: "2026-12-27"
+  latest_summary: "Refined the Scene selector and header layout. Shared preset handling and platform/format-aware update notifications."
 
 - slug: sourcefield
   title: SourceField
@@ -22,9 +22,9 @@
   collection: spatial
   icon: /support/sourcefield/img/screenshot.png
   url: /support/sourcefield/
-  latest_order: -214
-  latest_date: "2026-12-25"
-  latest_summary: "Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3)."
+  latest_order: -234
+  latest_date: "2026-12-27"
+  latest_summary: "Redesigned the spatial field with distinct source and listener directions, distance and relative-angle readouts, and input-reactive visual cues. Shared preset handling and platform/format-aware update notifications."
 
 - slug: bandmatrix
   title: BandMatrix
@@ -36,9 +36,9 @@
   summary: Free variable-band sidechain dynamics plug-in with compression, expansion, flexible matrix routing, and Inverse sidechain mode.
   icon: /support/bandmatrix/img/BandMatrix_icon.png
   url: /support/bandmatrix/
-  latest_order: -214
-  latest_date: "2026-12-25"
-  latest_summary: "Refined processing that depends on the host buffer size. Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3)."
+  latest_order: -233
+  latest_date: "2026-12-27"
+  latest_summary: "Refined the header with fixed-width controls and the preset selector at the right. Shared preset handling and platform/format-aware update notifications."
 
 - slug: panblur
   title: PanBlur
@@ -50,9 +50,9 @@
   collection: spatial
   icon: /support/PanBlur/img/icon.png
   url: /support/PanBlur/
-  latest_order: -210
-  latest_date: "2026-12-18"
-  latest_summary: "Updated the macOS build environment and plug-in SDKs."
+  latest_order: -235
+  latest_date: "2026-12-27"
+  latest_summary: "Stronger spatial diffusion by emphasizing decorrelated side content while preserving the original mono component. Refined the header. Shared preset handling and platform/format-aware update notifications."
 
 - slug: dialoguedoctor
   title: Dialogue Doctor
@@ -64,9 +64,9 @@
   summary: Free dialogue cleanup plug-in with four-source processing, editable timeline and custom lanes, local speech recognition and Live Mode.
   icon: /support/dialoguedoctor/img/icon.jpg
   url: /support/dialoguedoctor/
-  latest_order: -216
-  latest_date: "2026-12-26"
-  latest_summary: "Version 2.4.0 adds per-lane gain-reduction meters, multi-lane and Mix Delta Listen, a waveform-first minimap with reduction markers, and Definition for Windows x64. The macOS Universal installer now requires macOS 13.4 or later."
+  latest_order: -240
+  latest_date: "2026-12-27"
+  latest_summary: "Improved short classification transitions, low-resonance cleanup within sibilance, and Delta Listen selection across transport changes. Refined the header layout. Shared preset handling and platform/format-aware update notifications."
 
 - slug: texturematch
   title: TextureMatch
@@ -78,9 +78,9 @@
   summary: Reference-based character matching plug-in that matches more than a static EQ curve.
   icon: /support/texturematch/img/texturematch.png
   url: /support/texturematch/
-  latest_order: -214
-  latest_date: "2026-12-25"
-  latest_summary: "Reduced CPU load while preserving equivalent output in regression tests. Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3)."
+  latest_order: -239
+  latest_date: "2026-12-27"
+  latest_summary: "Refined continuous Density matching in Pure and Reverse modes, with improved envelope tracking and the updated header. Shared preset handling and platform/format-aware update notifications."
 
 - slug: levelrangeeq
   title: Level Range EQ
@@ -92,9 +92,9 @@
   summary: Free level-dependent EQ plug-in with separate curves for quiet, mid-level, and loud parts, plus Tone Shaper and Dynamic EQ workflows.
   icon: /support/img/levelrangeeq_icon.png
   url: /support/levelrangeeq/
-  latest_order: -214
-  latest_date: "2026-12-25"
-  latest_summary: "Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3)."
+  latest_order: -237
+  latest_date: "2026-12-27"
+  latest_summary: "Redesigned the EQ graph and node inspector, added scroll-wheel and trackpad Q editing, and visualized the active level range on the waveform. Shared preset handling and platform/format-aware update notifications."
 
 - slug: phaseslice
   title: PhaseSlice
@@ -106,9 +106,9 @@
   summary: Free multi-band phase and timing shaper for tightening drums, transients, and frequency-specific timing problems.
   icon: /support/phaseslice/img/icon.png
   url: /support/phaseslice/
-  latest_order: -214
-  latest_date: "2026-12-25"
-  latest_summary: "Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3)."
+  latest_order: -229
+  latest_date: "2026-12-27"
+  latest_summary: "Refined the header and preset selector layout. Shared preset handling and platform/format-aware update notifications."
 
 - slug: distance
   title: Distance
@@ -120,9 +120,9 @@
   collection: spatial
   icon: /support/distance/img/Distance_icon.png
   url: /support/distance/
-  latest_order: -214
-  latest_date: "2026-12-25"
-  latest_summary: "Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3)."
+  latest_order: -231
+  latest_date: "2026-12-27"
+  latest_summary: "Added persistent user presets and refined the header with fixed-width controls. Shared preset handling and platform/format-aware update notifications."
 
 - slug: dsptrace
   title: DSPTrace
@@ -134,9 +134,9 @@
   summary: Beta plug-in analyzer for loading AU/VST processors, sweeping parameters, and turning compressor, EQ, saturation, timing, and automation behavior into repeatable trace graphs.
   icon: /support/DSPTrace/img/DSPTrace.png
   url: /support/DSPTrace/
-  latest_order: -214
-  latest_date: "2026-12-25"
-  latest_summary: "Reduced CPU load for FFT processing. Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3)."
+  latest_order: -232
+  latest_date: "2026-12-27"
+  latest_summary: "Added persistent user presets and reorganized the header controls. Shared preset handling and platform/format-aware update notifications."
 
 - slug: weavegate
   title: WeaveGate
@@ -148,9 +148,9 @@
   summary: Multiband gate and spectral expander for shaping how frequency regions open, close, influence each other, and transition over time.
   icon: /support/WeaveGate/img/icon.svg
   url: /support/WeaveGate/
-  latest_order: -214
-  latest_date: "2026-12-25"
-  latest_summary: "Improved signal continuity during engine transitions. Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3)."
+  latest_order: -236
+  latest_date: "2026-12-27"
+  latest_summary: "Dedicated Spectrum, Threshold, Attack/Release, Hold and Spectral Cohesion views, with real units and editable band handles. User presets persist across sessions. Shared preset handling and platform/format-aware update notifications."
 
 - slug: spectralleveler
   title: Spectral Leveler
@@ -162,9 +162,9 @@
   summary: Real-time spectral dynamics plug-in for smoothing harshness and uneven resonances with frequency, level, sidechain, and inter-band reduction control.
   icon: /support/spectralleveler/img/spectralleveler_icon.png
   url: /support/spectralleveler/
-  latest_order: -214
-  latest_date: "2026-12-25"
-  latest_summary: "Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3)."
+  latest_order: -238
+  latest_date: "2026-12-27"
+  latest_summary: "Before, After and signed Reduction displays, editable band cards, Slate/Classic skins, and a reorganized history toolbar. Shared preset handling and platform/format-aware update notifications."
 
 - slug: studiomate
   title: Studio Mate

@@ -81,7 +81,7 @@
     "Please include: OS version, host app version, and a short description of the issue."
   ],
   "source_summary": "Free spatial enhancer for mono, LCR, and 5.1 sources that creates intimate stereo images without moving their pan position.",
-  "source_update": "Updated the macOS build environment and plug-in SDKs.",
+  "source_update": "Stronger spatial diffusion by emphasizing decorrelated side content while preserving the original mono component. Refined the header. Shared preset handling and platform/format-aware update notifications.",
   "locales": {
     "ja": [
       "主な機能",

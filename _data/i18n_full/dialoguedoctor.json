@@ -35,7 +35,7 @@
     "Please include your OS, host version, and a short description or screenshot of the issue."
   ],
   "source_summary": "Free dialogue cleanup plug-in with four-source processing, editable timeline and custom lanes, local speech recognition and Live Mode.",
-  "source_update": "Version 2.4.0 adds per-lane gain-reduction meters, multi-lane and Mix Delta Listen, a waveform-first minimap with reduction markers, and Definition for Windows x64. The macOS Universal installer now requires macOS 13.4 or later.",
+  "source_update": "Improved short classification transitions, low-resonance cleanup within sibilance, and Delta Listen selection across transport changes. Refined the header layout. Shared preset handling and platform/format-aware update notifications.",
   "locales": {
     "ja": [
       "4つのSourceに分類してセリフを整える",

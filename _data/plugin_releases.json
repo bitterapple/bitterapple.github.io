@@ -2,9 +2,9 @@
   "releases": {
     "bandmatrix": {
       "name": "BandMatrix",
-      "version": "3.4.0",
+      "version": "3.5.0",
       "images": [
-        "/support/bandmatrix/img/showcase-20261217.png"
+        "/support/bandmatrix/img/ui-3.5.0.png"
       ],
       "mac_route": "/download/bandmatrix/macos/",
       "win_route": "/download/bandmatrix/windows-vst3/",
@@ -12,18 +12,18 @@
     },
     "dsptrace": {
       "name": "DSPTrace",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "images": [
-        "/support/DSPTrace/img/measured-20261217.png"
+        "/support/DSPTrace/img/ui-1.4.0.png"
       ],
       "mac_route": "/download/dsptrace/macos/",
       "win_route": "/download/dsptrace/windows-vst3/"
     },
     "dialoguedoctor": {
       "name": "DialogueDoctor",
-      "version": "2.4.0",
+      "version": "2.5.0",
       "images": [
-        "/support/dialoguedoctor/img/ui-2.4-real-nasal.png"
+        "/support/dialoguedoctor/img/ui-2.5.0.png"
       ],
       "mac_route": "/download/dialoguedoctor/macos/",
       "win_route": "/download/dialoguedoctor/windows-vst3/",
@@ -45,9 +45,9 @@
     },
     "distance": {
       "name": "Distance",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "images": [
-        "/support/distance/img/showcase-20261217.png"
+        "/support/distance/img/ui-1.3.0.png"
       ],
       "mac_route": "/download/distance/macos/",
       "win_route": "/download/distance/windows-vst3/",
@@ -55,9 +55,9 @@
     },
     "levelrangeeq": {
       "name": "LevelRangeEQ",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "images": [
-        "/support/levelrangeeq/img/showcase-20261217.png"
+        "/support/levelrangeeq/img/ui-2.7.0.png"
       ],
       "mac_route": "/download/levelrangeeq/macos/",
       "win_route": "/download/levelrangeeq/windows-vst3/",
@@ -65,9 +65,9 @@
     },
     "panblur": {
       "name": "PanBlur",
-      "version": "1.9.0",
+      "version": "1.10.0",
       "images": [
-        "/support/PanBlur/img/showcase-20261217.png"
+        "/support/PanBlur/img/ui-1.10.0.png"
       ],
       "mac_route": "/download/panblur/macos/",
       "win_route": "/download/panblur/windows-vst3/",
@@ -75,9 +75,9 @@
     },
     "phaseslice": {
       "name": "PhaseSlice",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "images": [
-        "/support/phaseslice/img/showcase-20261217.png"
+        "/support/phaseslice/img/ui-1.5.0.png"
       ],
       "mac_route": "/download/phaseslice/macos/",
       "win_route": "/download/phaseslice/windows-vst3/",
@@ -85,9 +85,9 @@
     },
     "propagation": {
       "name": "Propagation",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "images": [
-        "/support/Propagation/img/showcase-20261217.png"
+        "/support/Propagation/img/ui-1.8.0.png"
       ],
       "mac_route": "/download/propagation/macos/",
       "win_route": "/download/propagation/windows-vst3/",
@@ -95,18 +95,18 @@
     },
     "sourcefield": {
       "name": "SourceField",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "images": [
-        "/support/sourcefield/img/showcase-20261217.png"
+        "/support/sourcefield/img/ui-1.8.0.png"
       ],
       "mac_route": "/download/sourcefield/macos/",
       "win_route": "/download/sourcefield/windows-vst3/"
     },
     "spectralleveler": {
       "name": "SpectralLeveler",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "images": [
-        "/support/spectralleveler/img/showcase-20261217.png"
+        "/support/spectralleveler/img/ui-1.7.0.png"
       ],
       "mac_route": "/download/spectralleveler/macos/",
       "win_route": "/download/spectralleveler/windows-vst3/",
@@ -114,18 +114,18 @@
     },
     "texturematch": {
       "name": "TextureMatch",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "images": [
-        "/support/texturematch/img/harmonic-1.4.0.png"
+        "/support/texturematch/img/ui-1.6.0.png"
       ],
       "mac_route": "/download/texturematch/macos/",
       "win_route": "/download/texturematch/windows-vst3/"
     },
     "weavegate": {
       "name": "WeaveGate",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "images": [
-        "/support/WeaveGate/img/showcase-20261217.png"
+        "/support/WeaveGate/img/ui-1.7.0.png"
       ],
       "mac_route": "/download/weavegate/macos/",
       "win_route": "/download/weavegate/windows-vst3/"

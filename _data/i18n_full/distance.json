@@ -29,7 +29,7 @@
     "Please include: OS version, DAW name and version, plug-in format, and a short description or screenshot of the issue."
   ],
   "source_summary": "Free psychoacoustic distance plug-in for pushing close sounds farther back without obvious reverb.",
-  "source_update": "Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3).",
+  "source_update": "Added persistent user presets and refined the header with fixed-width controls. Shared preset handling and platform/format-aware update notifications.",
   "locales": {
     "ja": [
       "主な機能",

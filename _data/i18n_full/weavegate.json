@@ -74,7 +74,7 @@
     "kjdevapphelp@gmail.com"
   ],
   "source_summary": "Multiband gate and spectral expander for shaping how frequency regions open, close, influence each other, and transition over time.",
-  "source_update": "Improved signal continuity during engine transitions. Maintenance and compatibility update for macOS (AAX, AU, VST3) and Windows x64 (VST3).",
+  "source_update": "Dedicated Spectrum, Threshold, Attack/Release, Hold and Spectral Cohesion views, with real units and editable band handles. User presets persist across sessions. Shared preset handling and platform/format-aware update notifications.",
   "locales": {
     "ja": [
       "主な機能",
