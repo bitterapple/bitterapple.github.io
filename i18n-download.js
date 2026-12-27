@@ -27,6 +27,12 @@
   if (!Object.prototype.hasOwnProperty.call(table, lang)) lang = 'en';
   const t = table[lang];
   document.documentElement.lang = lang;
+  const compatibilityNode = document.getElementById('download-compatibility-locales');
+  const compatibilityNotice = document.getElementById('download-compatibility-notice');
+  if (compatibilityNode && compatibilityNotice) {
+    const notices = JSON.parse(compatibilityNode.textContent);
+    compatibilityNotice.textContent = notices[lang] || notices.en;
+  }
   const back = document.getElementById('download-back-link');
   if (back && lang !== 'en') {
     const target = new URL(back.href);

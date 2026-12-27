@@ -1,6 +1,6 @@
 {
   "schema_version": 40,
-  "generated_at": "2026-12-27T10:07:36Z",
+  "generated_at": "2026-12-27T12:49:20Z",
   "products": {
     "levelrangeeq": {
       "name": "Level Range EQ",
@@ -20,10 +20,10 @@
       "release_notes_url": "https://bitterapple.github.io/support/dialoguedoctor/#release-notes",
       "min_supported_version": "1.5.1",
       "critical": false,
-      "windows_latest_version": "2.4.0",
+      "windows_latest_version": "2.5.0",
       "mac_latest_version": "2.5.0",
-      "windows_aax_latest_version": "2.4.0",
-      "windows_vst3_latest_version": "2.4.0"
+      "windows_aax_latest_version": "2.5.0",
+      "windows_vst3_latest_version": "2.5.0"
     },
     "spectralleveler": {
       "name": "Spectral Leveler",

@@ -28,7 +28,7 @@
       "mac_route": "/download/dialoguedoctor/macos/",
       "win_route": "/download/dialoguedoctor/windows-vst3/",
       "mac_min": "13.4",
-      "win_version": "2.4.0",
+      "win_version": "2.5.0",
       "win_aax_route": "/download/dialoguedoctor/windows-aax/",
       "compatibility_notes": {
         "en": "Windows: AAX is PACE-signed. Native Windows x64 DAW loading and real-time operation have not yet been verified. Full plug-in real-time testing under Windows ARM/x64 emulation encountered a Source4 deadline; keep your previous working version available. macOS 13.4 is the verified binary deployment target, not an end-to-end test on that OS.",
@@ -41,6 +41,10 @@
         "ko": "Windows AAX는 PACE 서명이 완료되었습니다. 네이티브 Windows x64 DAW에서 로드 및 실시간 동작은 아직 확인되지 않았습니다. Windows ARM/x64 에뮬레이션에서 Source4 처리 지연이 발생했으므로 이전에 동작한 버전을 보관하세요. macOS 13.4는 검증된 바이너리 최소 요구 사항이며 해당 OS 실기 테스트는 아직 하지 않았습니다.",
         "zh-Hans": "Windows AAX 已通过 PACE 签名验证。尚未验证原生 Windows x64 DAW 的加载和实时运行；Windows ARM/x64 模拟环境出现 Source4 处理超时，请保留之前可用的版本。macOS 13.4 是已验证的二进制最低要求，尚未在该系统实机完成测试。",
         "zh-Hant": "Windows AAX 已通過 PACE 簽章驗證。尚未驗證原生 Windows x64 DAW 的載入和即時運作；Windows ARM/x64 模擬環境出現 Source4 處理逾時，請保留先前可用的版本。macOS 13.4 是已驗證的二進位最低需求，尚未在該系統實機完成測試。"
+      },
+      "previous_windows_release": {
+        "version": "2.4.0",
+        "url": "https://github.com/bitterapple/bitterapple.github.io/releases/tag/DialogueDoctor_2.4.0"
       }
     },
     "distance": {

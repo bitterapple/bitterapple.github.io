@@ -18,6 +18,12 @@ layout: default
     {% if download_name %}
       <p class="muted"><code>{{ download_name | escape }}</code></p>
     {% endif %}
+    {% if page.download_plugin == "Dialogue Doctor" and page.download_channel == "compatibility-unverified" %}
+      {% assign dd_compat = site.data.plugin_releases.releases.dialoguedoctor %}
+      <p class="muted" id="download-compatibility-notice" style="text-align:left">{{ dd_compat.compatibility_notes.en | escape }}</p>
+      <script type="application/json" id="download-compatibility-locales">{{ dd_compat.compatibility_notes | jsonify }}</script>
+      {% if dd_compat.previous_windows_release %}<p class="muted"><a href="{{ dd_compat.previous_windows_release.url | escape }}">Dialogue Doctor {{ dd_compat.previous_windows_release.version | escape }} · Windows VST3 / AAX</a></p>{% endif %}
+    {% endif %}
     <p>
       <a class="btn" id="download-file-link" href="{{ download_target | escape }}"{% unless is_external_download %} download="{{ download_name | escape }}"{% endunless %}><span data-download-text="click">click here</span></a>
     </p>

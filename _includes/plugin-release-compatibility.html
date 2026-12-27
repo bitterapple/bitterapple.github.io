@@ -24,4 +24,5 @@
     {% endif %}
   </div>
   {% if compatibility.compatibility_notes %}<p class="muted" style="margin-top:12px">{{ compatibility.compatibility_notes[compatibility_lang] | default: compatibility.compatibility_notes.en | escape }}</p>{% endif %}
+  {% if compatibility.previous_windows_release %}<p class="muted" style="margin-top:8px"><a href="{{ compatibility.previous_windows_release.url | escape }}">{{ compatibility.name | escape }} {{ compatibility.previous_windows_release.version | escape }} · Windows VST3 / AAX</a></p>{% endif %}
 </section>
