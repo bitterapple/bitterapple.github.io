@@ -7,7 +7,12 @@
 
     {% assign meta_title = page.meta_title | default: page.title | default: site.title %}
     {% assign meta_description = page.description | default: site.description %}
-    {% if page.i18n_key == 'product' %}
+    {% if page.i18n_key == 'home' %}
+      {% assign home_meta_lang = page.lang | default: 'en' %}
+      {% assign home_meta = site.data.i18n.locales[home_meta_lang] %}
+      {% assign meta_title = home_meta.heading | prepend: 'Kojima Audio — ' %}
+      {% assign meta_description = home_meta.intro %}
+    {% elsif page.i18n_key == 'product' %}
       {% assign item = site.data.products | where: 'slug', page.product_slug | first %}
       {% assign locale_data = site.data.i18n.locales[page.lang] %}
       {% assign snapshot = site.data.i18n.source[page.product_slug] %}
@@ -22,8 +27,13 @@
     {% if page.noindex %}
     <meta name="robots" content="noindex" />
     {% endif %}
+    {% if page.i18n_key == 'home' %}
+    <meta property="og:title" content="{{ meta_title | escape }}" />
+    <meta property="og:description" content="{{ meta_description | strip_newlines | escape }}" />
+    {% else %}
     <meta property="og:title" content="{{ page.og_title | default: meta_title | escape }}" />
     <meta property="og:description" content="{{ page.og_description | default: meta_description | strip_newlines | escape }}" />
+    {% endif %}
     <meta property="og:type" content="{{ page.og_type | default: 'website' }}" />
 
     {% if page.apple_itunes_app %}
@@ -64,7 +74,7 @@
     {% endif %}
     {% endif %}
 
-    <link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v=20261205-solid4" />
+    <link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v=20261229-editorial1" />
   </head>
 
   <body>

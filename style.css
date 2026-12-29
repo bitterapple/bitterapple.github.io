@@ -1,30 +1,20 @@
-/* Bitterapple — a restrained software catalogue.
-   Shared document and catalogue styles; product artwork is not recoloured. */
+/* Kojima Audio — product photography, editorial typography, restrained controls. */
 :root {
-  color-scheme: light dark;
-  --bg: #f8f8f6;
-  --text: #171717;
-  --muted: #555551;
-  --border: #c8c8c4;
-  --panel: #efefed;
-  --panel-strong: #e6e6e3;
-  --accent: #171717;
+  color-scheme: dark;
+  --bg: #101113;
+  --text: #f2f3f5;
+  --muted: #a5a7af;
+  --border: #34373f;
+  --panel: #191b20;
+  --panel-strong: #252830;
+  --accent: #b7e9ff;
+  --line: var(--border);
+  --card: var(--panel);
   --shadow: none;
-  --gutter: clamp(20px, 5vw, 64px);
+  --gutter: clamp(20px, 4vw, 48px);
   --measure: 78ch;
-  --sans: "Helvetica Neue", Helvetica, Arial, "Hiragino Sans", "Noto Sans", system-ui, sans-serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, "Hiragino Sans", "Noto Sans CJK JP", "Noto Sans", system-ui, sans-serif;
   --mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #181818;
-    --text: #eeeeeb;
-    --muted: #b7b7b1;
-    --border: #494947;
-    --panel: #252525;
-    --panel-strong: #303030;
-    --accent: #eeeeeb;
-  }
 }
 * { box-sizing: border-box; }
 html { min-height: 100%; background: var(--bg); color: var(--text); }
@@ -40,18 +30,19 @@ iframe { max-width: 100%; }
 code, time { font-family: var(--mono); font-variant-numeric: tabular-nums; }
 pre { overflow-x: auto; max-width: 100%; }
 .container { max-width: 1320px; margin: 0 auto; padding: 0 var(--gutter) 64px; }
-.siteMasthead { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px 28px; min-height: 70px; padding: 16px 0; border-bottom: 1px solid var(--text); }
-.siteWordmark { font-size: 21px; line-height: 1; font-weight: 700; letter-spacing: -.06em; text-decoration: none; }
+.siteMasthead { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px 28px; min-height: 84px; padding: 16px 0; border-bottom: 1px solid var(--border); }
+.siteWordmark { font-size: 24px; line-height: 1.1; font-weight: 750; letter-spacing: -.045em; text-decoration: none; }
 .siteMastheadRight { display: flex; align-items: center; justify-content: flex-end; gap: 22px; flex-wrap: wrap; }
-.siteMastheadRight > a { font-size: 12px; }
+.siteMastheadRight > a { font-size: 14px; color: var(--muted); text-decoration: none; }
+.siteMastheadRight > a:hover { color: var(--text); text-decoration: underline; }
 .header { padding: 44px 0 32px; border: 0; border-bottom: 1px solid var(--border); background: none; }
-.header h1 { margin: 0 0 16px; font-size: clamp(30px, 4.2vw, 53px); font-weight: 600; }
+.header h1 { margin: 0 0 16px; font-size: clamp(34px, 4.4vw, 58px); font-weight: 650; letter-spacing: -.04em; }
 .header p { margin: 0; max-width: var(--measure); font-size: 16px; }
 .nav, .cardActions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; }
 .nav { margin-top: 22px; }
-.section { margin: 0; padding: 34px 0; border: 0; border-bottom: 1px solid var(--border); background: none; }
-.section h2 { margin: 0 0 18px; font-size: clamp(20px, 2.5vw, 28px); }
-.section h3 { margin: 0 0 10px; font-size: 17px; }
+.section { margin: 0; padding: 42px 0; border: 0; border-bottom: 1px solid var(--border); background: none; }
+.section h2 { margin: 0 0 18px; font-size: clamp(23px, 2.6vw, 32px); }
+.section h3 { margin: 0 0 10px; font-size: 18px; }
 .section > p, .section > ul:not(.productList):not(.newsList), .section > ol { max-width: var(--measure); }
 .section > p { margin: 0 0 12px; }
 .section li + li { margin-top: .4em; }
@@ -75,11 +66,11 @@ pre { overflow-x: auto; max-width: 100%; }
 .cardTitle { flex: 1; min-width: 0; }
 .cardTitle p { margin: 0; }
 .titleRow { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 14px; }
-.appIconImg, .appIconFallback { width: 44px; height: 44px; flex-shrink: 0; border: 1px solid var(--border); object-fit: contain; border-radius: 3px; }
+.appIconImg, .appIconFallback { width: 44px; height: 44px; flex-shrink: 0; border: 1px solid var(--border); object-fit: contain; border-radius: 8px; }
 .appIconFallback { display: inline-grid; place-items: center; font: 600 13px var(--mono); background: var(--panel); }
 .badge { display: inline-block; color: var(--muted); font-size: 12px; font-weight: 400; line-height: 1.4; font-variant-numeric: tabular-nums; }
 .badge.progress, .badge.soon { color: var(--text); border-bottom: 1px dashed var(--muted); }
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 38px; max-width: 100%; padding: 8px 14px; border: 1px solid var(--border); background: transparent; color: var(--text); font-size: 13px; font-weight: 500; line-height: 1.4; text-decoration: none; overflow-wrap: anywhere; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 38px; max-width: 100%; padding: 10px 16px; border: 1px solid #464950; border-radius: 7px; background: transparent; color: var(--text); font-size: 13px; font-weight: 500; line-height: 1.4; text-decoration: none; overflow-wrap: anywhere; }
 .btn:hover { background: var(--text); color: var(--bg); border-color: var(--text); text-decoration: none; }
 .muted { color: var(--muted); }
 .featureTeaser { background: none; }
@@ -89,19 +80,39 @@ pre { overflow-x: auto; max-width: 100%; }
 .chip { display: inline-block; border-bottom: 1px solid var(--border); padding-bottom: 3px; }
 .featurePreview, .teaserShot { display: block; }
 .teaserShot { width: 100%; border: 1px solid var(--border); }
-.siteFooter { padding: 24px 0 0; margin-top: 24px; border-top: 1px solid var(--text); }
+.siteFooter { padding: 24px 0 0; margin-top: 24px; border-top: 1px solid var(--border); }
 .footerText { margin: 0; color: var(--muted); font-size: 12px; }
-/* Catalogue: typographic index, no floating cards or promotional decorations. */
-.catalogue .header { padding: 54px 0 38px; display: grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); gap: 24px 48px; align-items: end; }
-.catalogue .header h1 { font-size: clamp(34px, 5.6vw, 68px); max-width: 17ch; margin: 0; line-height: 1.08; letter-spacing: -.045em; }
-.catalogue .introCopy p + p { margin-top: 10px; }
-.catalogue .introCopy .muted { font-size: 13px; }
-.catalogue .nav { margin-top: 16px; }
-.catalogue .nav .btn { padding: 0; min-height: 28px; border: 0; text-decoration: underline; font-size: 13px; }
-.catalogue .nav .btn:hover { color: var(--text); background: transparent; text-decoration-thickness: 2px; }
+/* Catalogue — featured product, screenshot-led selection, full index. */
+.catalogueIntro { padding: 62px 0 24px; }
+.catalogueIntro h1 { font-size: clamp(36px, 5vw, 66px); max-width: 24ch; margin: 0 0 14px; line-height: 1.13; letter-spacing: -.045em; font-weight: 650; }
+.catalogueIntro p { margin: 0; font-size: 17px; max-width: 78ch; }
+.catalogueFeature { display: grid; grid-template-columns: minmax(0,.82fr) minmax(0,1.18fr); gap: clamp(26px,4vw,48px); align-items: center; padding: 42px 0; margin: 18px 0 54px; border-block: 1px solid var(--border); }
+.catalogueFeatureCopy h2 { font-size: clamp(36px,4.3vw,58px); letter-spacing: -.045em; margin: 0 0 16px; }
+.catalogueFeatureCopy > p:not(.featurePlatform) { font-size: clamp(17px,1.65vw,22px); line-height: 1.65; max-width: 36ch; margin: 0 0 20px; }
+.primaryButton { background: var(--text); color: var(--bg); border-color: var(--text); font-weight: 700; min-height: 43px; gap: 15px; }
+.primaryButton:hover { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+.featurePlatform { font-size: 12px; margin: 10px 0 0; }
+.catalogueFeatureFigure, .pluginHeroMedia figure { margin: 0; min-width: 0; }
+.screenshotStage { display: flex; justify-content: center; align-items: center; background: linear-gradient(135deg,#292c33,#181b20); border: 1px solid var(--border); padding: clamp(12px,2vw,24px); border-radius: 12px; text-decoration: none; min-width: 0; }
+.screenshotStage img { display: block; width: auto; height: auto; max-width: 100%; max-height: 620px; object-fit: contain; border-radius: 4px; box-shadow: 0 14px 36px #0007; }
+.artworkCredit { font-size: 11px !important; line-height: 1.5; margin: 8px 0 0; }
+.catalogueShowcase { margin: 0 0 40px; }
+.catalogueShowcase .sectionTitleRow { margin-bottom: 22px; }
+.catalogueShowcase h2 { font-size: 27px; }
+.showcaseGrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+.showcaseProduct { display: block; min-width: 0; text-decoration: none; }
+.showcaseVisual { height: clamp(180px,19vw,250px); display: flex; align-items: center; justify-content: center; background: #1c1f24; padding: 14px; border-radius: 9px; border: 1px solid var(--border); overflow: hidden; }
+.showcaseVisual img { display: block; width: auto; height: auto; max-height: 100%; max-width: 100%; object-fit: contain; filter: drop-shadow(0 9px 15px #0008); }
+.showcaseProduct h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 17px 0 7px; font-size: 21px; letter-spacing: -.02em; }
+.showcaseProduct h3 span { color: var(--muted); font-size: 15px; }
+.showcaseProduct p { margin: 0; font-size: 14px; line-height: 1.65; }
+.showcaseProduct:hover h3 { color: var(--accent); }
 .catalogueSection { display: grid; grid-template-columns: minmax(160px, 1fr) minmax(0, 3.6fr); gap: 22px 40px; align-items: start; }
+.catalogueIndex { grid-template-columns: 1fr; gap: 22px; }
 .catalogueSection .sectionIntro > p { font-size: 13px; margin: 0; }
 .catalogueSection .sectionIntro h2 { margin: 0 0 10px; }
+.catalogueContactLinks { display: flex; gap: 12px 22px; flex-wrap: wrap; }
+.catalogueByline { font-size: 13px; margin: 16px 0 0; }
 .productList, .newsList { width: 100%; min-width: 0; margin: 0; padding: 0; list-style: none; }
 .productList { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 28px; }
 .productList > li, .newsList > li { min-width: 0; margin: 0; border-top: 1px solid var(--border); }
@@ -118,12 +129,12 @@ pre { overflow-x: auto; max-width: 100%; }
 .newsEntry { display: grid; grid-template-columns: 110px minmax(0,1fr); align-items: baseline; gap: 12px 20px; padding: 15px 4px; text-decoration: none; }
 .newsEntry time { font-size: 12px; color: var(--muted); }
 .newsPage .newsList { max-width: 1000px; }
-.supportDocument { max-width: 1100px; }
-.supportDocument .header p { margin-top: 12px; }
+.supportDocument { max-width: 1320px; }
+.supportDocument .section > p { max-width: var(--measure); }
+.supportDocument .header:not(.pluginHero) p { margin-top: 12px; }
 .supportDocument .section figure { margin: 24px 0; max-width: 100%; }
 .supportDocument figure img { height: auto; }
 .supportDocument figcaption { font-size: 12px; color: var(--muted); }
-.supportDocument .section .card { padding: 18px 0; }
 /* Legacy product templates embed presentation rules in markup.
    Normalise only their outer frames; leave application screenshots, diagrams
    and functional controls untouched. Original text/blob snapshots stay valid. */
@@ -137,17 +148,50 @@ pre { overflow-x: auto; max-width: 100%; }
 .supportDocument .takeflow-mark { border-radius: 0; background: var(--text); color: var(--bg); border-color: var(--text); }
 .supportDocument .locale-panel { border-radius: 0; background: var(--panel); }
 .supportDocument .locale-panel select { border-radius: 0; background: var(--bg); color: var(--text); }
+/* Product detail — shared by all 12 plug-ins; existing guides remain below. */
+.pluginHero { padding: 48px 0 52px; }
+.pluginHeroWithMedia { display: grid; grid-template-columns: minmax(0,.82fr) minmax(0,1.18fr); gap: clamp(26px,4vw,48px); align-items: center; }
+.pluginHeroCopy, .pluginHeroMedia { min-width: 0; }
+.pluginHero .pluginVersion { color: var(--muted); font-size: 12px; margin: 0 0 14px; }
+.pluginHero h1 { font-size: clamp(37px,4.7vw,66px); line-height: 1.08; letter-spacing: -.045em; margin: 0 0 18px; overflow-wrap: anywhere; }
+.pluginHero .pluginSummary { font-size: clamp(18px,1.8vw,24px); line-height: 1.6; margin: 0 0 22px; }
+.pluginDownloads { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
+.pluginDownloads .btn { min-height: 43px; }
+.pluginSecondaryLinks { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 18px; font-size: 13px; color: var(--muted); }
+.pluginSecondaryLinks a:hover { color: var(--accent); }
+.pluginHeroMedia { display: grid; gap: 20px; }
+.supportDocument .pluginHeroMedia img { border-radius: 4px !important; box-shadow: 0 14px 36px #0007 !important; }
+.supportDocument .pluginHeroMedia figure { margin: 0; }
+.supportDocument .header:not(.pluginHero) .nav .btn[href*="apps.apple.com"], .supportDocument .header:not(.pluginHero) .nav .btn[href*="/download/"] { color: var(--bg); background: var(--text); border-color: var(--text); font-weight: 700; }
+.supportDocument .header:not(.pluginHero) .nav .btn[href*="apps.apple.com"]:hover, .supportDocument .header:not(.pluginHero) .nav .btn[href*="/download/"]:hover { background: var(--accent); border-color: var(--accent); }
+.supportDocument .section .card { padding: 22px 0; }
+.supportDocument .section .card h3 { font-size: 20px; }
 .downloadPanel { max-width: 680px; margin: 64px auto 0; padding: 30px 0; border-top: 1px solid var(--text); border-bottom: 1px solid var(--border); }
 .downloadPanel h1 { font-size: clamp(25px,4vw,38px); margin: 0 0 18px; }
 @media (max-width: 900px) {
   .catalogueSection { grid-template-columns: 1fr; gap: 16px; }
+  .pluginHeroWithMedia, .catalogueFeature { grid-template-columns: minmax(0,1fr); }
+  .catalogueFeatureCopy > p:not(.featurePlatform) { max-width: 68ch; }
+  .showcaseVisual { height: 200px; }
 }
 @media (max-width: 700px) {
   .container { padding-bottom: 42px; }
   .siteMasthead { min-height: 60px; }
   .siteMastheadRight { gap: 12px; }
-  .catalogue .header { grid-template-columns: 1fr; padding: 36px 0 30px; }
-  .catalogue .header h1 { max-width: none; }
+  .siteWordmark { font-size: 21px; }
+  .siteMastheadRight > a { font-size: 12px; }
+  .catalogueIntro { padding: 34px 0 18px; }
+  .catalogueIntro h1 { max-width: none; }
+  .catalogueIntro p { font-size: 15px; }
+  .catalogueFeature { margin: 10px 0 38px; padding: 26px 0; }
+  .catalogueFeatureCopy h2 { font-size: 38px; }
+  .showcaseGrid { grid-template-columns: minmax(0,1fr); gap: 32px; }
+  .showcaseVisual { height: 280px; }
+  .pluginHero { padding: 32px 0; }
+  .pluginHero h1 { font-size: clamp(34px,9vw,48px); }
+  .pluginHero .pluginSummary { font-size: 18px; }
+  .pluginDownloads .btn { flex: 1 1 auto; }
+  .screenshotStage { padding: 12px; }
   .section, .header { padding-block: 28px; }
   .grid, .productList, .sectionHeading, .featureTeaserGrid { grid-template-columns: 1fr; }
   .supportDocument .section .grid { grid-template-columns: 1fr !important; }

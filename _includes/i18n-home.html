@@ -1,5 +1,6 @@
 {% assign locale = page.lang | default: 'en' %}
 {% assign t = site.data.i18n.locales[locale] %}
+{% assign catalogue_ui = site.data.catalogue_ui[locale] | default: site.data.catalogue_ui.en %}
 {% assign locale_prefix = '' %}{% unless locale == 'en' %}{% assign locale_prefix = locale | prepend: '/' %}{% endunless %}
 {% assign products = site.data.products %}
 {% assign whats_new = products | where_exp: 'item', 'item.latest_order' | sort: 'latest_order' %}
@@ -7,27 +8,58 @@
 {% assign plugins = products | where: 'type', 'plugin' | sort: 'order' %}
 {% assign plugin_collections = 'spatial,dynamics,restoration,analysis' | split: ',' %}
 {% assign apps = products | where: 'type', 'app' | sort: 'order' %}
+{% assign featured = products | where: 'slug', 'dialoguedoctor' | first %}
+{% assign featured_release = site.data.plugin_releases.releases.dialoguedoctor %}
+{% assign featured_image = featured_release.images | first %}
 <div class="container catalogue">
   {% include site-masthead.html %}
-  <header class="header">
+  <header class="catalogueIntro">
     <h1>{{ t.heading | escape }}</h1>
-    <div class="introCopy">
-      <p class="muted">{{ t.byline | escape }}</p>
-      <p>{{ t.intro | escape }}</p>
-      <div class="nav">
-        <a class="btn" href="https://x.com/kojima_appdev" target="_blank" rel="noopener noreferrer">X (@kojima_appdev)</a>
-        <a class="btn" href="mailto:kjdevapphelp@gmail.com?subject=Support%20Request">{{ t.contact | escape }}</a>
-      </div>
-    </div>
+    <p class="muted">{{ t.intro | escape }}</p>
   </header>
   <main>
-    <section class="section catalogueSection" id="plugins">
-      <div class="sectionIntro">
-        <h2>{{ t.plugins | escape }}</h2>
+    {% if featured and featured_image %}
+    <section class="catalogueFeature">
+      <div class="catalogueFeatureCopy">
+        <h2>{{ featured.title | escape }}</h2>
+        <p>{% include i18n-product-text.html entry=featured field='summary' %}</p>
+        <a class="btn primaryButton" href="{{ locale_prefix | append: featured.url | relative_url }}">{{ catalogue_ui.viewProduct | escape }} <span aria-hidden="true">→</span></a>
+        <p class="featurePlatform muted">macOS / Windows</p>
       </div>
+      <figure class="catalogueFeatureFigure">
+        <a class="screenshotStage" href="{{ locale_prefix | append: featured.url | relative_url }}" aria-label="{{ featured.title | escape }}">
+          <img src="{{ featured_image | relative_url }}" alt="{{ featured.title | escape }}" fetchpriority="high" decoding="async" />
+        </a>
+        <figcaption class="muted artworkCredit">Speech source: Yamagishi, Veaux &amp; MacDonald (2019), <a href="https://doi.org/10.7488/ds/2645">CSTR VCTK Corpus v0.92</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+      </figure>
+    </section>
+    {% endif %}
+    {% assign showcase_slugs = 'texturematch,sourcefield,spectralleveler' | split: ',' %}
+    <section class="catalogueShowcase" aria-labelledby="showcase-title">
+      <div class="sectionTitleRow">
+        <h2 id="showcase-title">{{ t.plugins | escape }}</h2>
+        <a class="textLink" href="#plugins">{{ catalogue_ui.allPlugins | escape }} <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="showcaseGrid">
+        {% for slug in showcase_slugs %}
+          {% assign showcase_product = products | where: 'slug', slug | first %}
+          {% assign showcase_release = site.data.plugin_releases.releases[slug] %}
+          {% assign showcase_image = showcase_release.images | first %}
+          {% if showcase_product and showcase_image %}
+          <a class="showcaseProduct" href="{{ locale_prefix | append: showcase_product.url | relative_url }}">
+            <div class="showcaseVisual"><img src="{{ showcase_image | relative_url }}" alt="{{ showcase_product.title | escape }}" loading="lazy" decoding="async"></div>
+            <h3>{{ showcase_product.title | escape }} <span aria-hidden="true">↗</span></h3>
+            <p class="muted">{% include i18n-product-text.html entry=showcase_product field='summary' %}</p>
+          </a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </section>
+    <section class="section catalogueSection catalogueIndex" id="plugins">
+      <div class="sectionIntro"><h2>{{ catalogue_ui.allPlugins | escape }}</h2></div>
       <div>
         {% for collection in plugin_collections %}
-        {% assign grouped_plugins = plugins | where: 'collection', collection %}
+        {% assign grouped_plugins = plugins | where: 'collection', collection | sort: 'order' %}
         {% if grouped_plugins.size > 0 %}
         <div class="productGroup">
           <h3 class="groupLabel">{{ t[collection] | escape }}</h3>
@@ -39,11 +71,11 @@
         {% endfor %}
       </div>
     </section>
-    <section class="section catalogueSection" id="apps">
+    <section class="section catalogueSection catalogueIndex" id="apps">
       <div class="sectionIntro"><h2>{{ t.apps | escape }}</h2></div>
-      <ul class="productList">
+      <div><ul class="productList">
         {% for entry in apps %}{% include catalogue-product.html entry=entry %}{% endfor %}
-      </ul>
+      </ul></div>
     </section>
     <section class="section catalogueSection compactNews">
       <div class="sectionIntro">
@@ -59,7 +91,11 @@
       <div>
         <p>{{ t.contactIntro | escape }} <a href="mailto:kjdevapphelp@gmail.com?subject=Support%20Request">kjdevapphelp@gmail.com</a></p>
         <p class="muted">{{ t.contactDetails | escape }}</p>
-        <a href="{{ locale_prefix | append: '/support/privacy/' | relative_url }}">{{ t.privacy | escape }}</a>
+        <div class="catalogueContactLinks">
+          <a href="https://x.com/kojima_appdev" target="_blank" rel="noopener noreferrer">X (@kojima_appdev)</a>
+          <a href="{{ locale_prefix | append: '/support/privacy/' | relative_url }}">{{ t.privacy | escape }}</a>
+        </div>
+        <p class="muted catalogueByline">{{ t.byline | escape }}</p>
       </div>
     </section>
     {% include footer.html %}

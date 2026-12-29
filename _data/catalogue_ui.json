@@ -1,0 +1,12 @@
+{
+  "en": {"viewProduct": "View product", "allPlugins": "All plug-ins"},
+  "ja": {"viewProduct": "製品を見る", "allPlugins": "すべてのプラグイン"},
+  "de": {"viewProduct": "Produkt ansehen", "allPlugins": "Alle Plug-ins"},
+  "fr": {"viewProduct": "Voir le produit", "allPlugins": "Tous les plug-ins"},
+  "es": {"viewProduct": "Ver producto", "allPlugins": "Todos los plugins"},
+  "pt": {"viewProduct": "Ver produto", "allPlugins": "Todos os plugins"},
+  "ru": {"viewProduct": "О продукте", "allPlugins": "Все плагины"},
+  "ko": {"viewProduct": "제품 보기", "allPlugins": "모든 플러그인"},
+  "zh-Hans": {"viewProduct": "查看产品", "allPlugins": "所有插件"},
+  "zh-Hant": {"viewProduct": "查看產品", "allPlugins": "所有外掛"}
+}

@@ -5,30 +5,31 @@
 {% assign plugin_ui = site.data.i18n_support.ui[plugin_lang] | default: site.data.i18n_support.ui.en %}
 {% assign plugin_home = '/' %}
 {% if plugin_lang != 'en' %}{% assign plugin_home = plugin_lang | prepend: '/' | append: '/' %}{% endif %}
-<header class="header">
-  <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
-    <img class="appIconImg" src="{{ plugin_entry.icon | relative_url }}" alt="" width="64" height="64">
-    <div>
-      <h1 style="margin:0">{{ plugin_entry.title | escape }}</h1>
-      <p class="muted" style="margin:6px 0 0"><strong>{{ plugin_labels[0] | escape }} {{ plugin_release.version | escape }}</strong> · <time datetime="{{ plugin_entry.latest_date | escape }}">{{ plugin_entry.latest_date | escape }}</time></p>
+<header class="header pluginHero{% if plugin_release.images.size > 0 %} pluginHeroWithMedia{% endif %}">
+  <div class="pluginHeroCopy">
+    <p class="muted pluginVersion"><strong>{{ plugin_labels[0] | escape }} {{ plugin_release.version | escape }}</strong>{% if plugin_entry.latest_date %} · <time datetime="{{ plugin_entry.latest_date | escape }}">{{ plugin_entry.latest_date | escape }}</time>{% endif %}</p>
+    <h1>{{ plugin_entry.title | escape }}</h1>
+    <p class="pluginSummary">{% include i18n-product-text.html entry=plugin_entry field='summary' %}</p>
+    <div class="pluginDownloads">
+      <a class="btn primaryButton" href="{{ plugin_release.mac_route | relative_url }}?lang={{ plugin_lang | url_encode }}" target="_blank" rel="noopener">{{ plugin_labels[1] | escape }}</a>
+      <a class="btn" href="{{ plugin_release.win_route | relative_url }}?lang={{ plugin_lang | url_encode }}" target="_blank" rel="noopener">{{ plugin_labels[2] | escape }}{% if plugin_release.win_aax_route %} · VST3{% endif %}{% if plugin_release.win_version and plugin_release.win_version != plugin_release.version %} · v{{ plugin_release.win_version | escape }}{% endif %}</a>
+      {% if plugin_release.win_aax_route %}<a class="btn" href="{{ plugin_release.win_aax_route | relative_url }}?lang={{ plugin_lang | url_encode }}" target="_blank" rel="noopener">{{ plugin_labels[2] | escape }} · AAX{% if plugin_release.win_version and plugin_release.win_version != plugin_release.version %} · v{{ plugin_release.win_version | escape }}{% endif %}</a>{% endif %}
+    </div>
+    <div class="pluginSecondaryLinks">
+      <a href="#release-notes">{{ plugin_labels[4] | escape }}</a>
+      <a href="{{ plugin_home | relative_url }}">{{ plugin_ui.back | escape }}</a>
+      <a href="mailto:kjdevapphelp@gmail.com?subject={{ plugin_entry.title | append: ' Support' | url_encode }}">{{ plugin_ui.contactSupport | escape }}</a>
     </div>
   </div>
-  <p>{% include i18n-product-text.html entry=plugin_entry field='summary' %}</p>
-  <div class="nav" style="display:flex;gap:10px;flex-wrap:wrap">
-    <a class="btn" href="{{ plugin_release.mac_route | relative_url }}?lang={{ plugin_lang | url_encode }}" target="_blank" rel="noopener">{{ plugin_labels[1] | escape }}</a>
-    <a class="btn" href="{{ plugin_release.win_route | relative_url }}?lang={{ plugin_lang | url_encode }}" target="_blank" rel="noopener">{{ plugin_labels[2] | escape }}{% if plugin_release.win_aax_route %} · VST3{% endif %}{% if plugin_release.win_version and plugin_release.win_version != plugin_release.version %} · v{{ plugin_release.win_version | escape }}{% endif %}</a>
-    {% if plugin_release.win_aax_route %}<a class="btn" href="{{ plugin_release.win_aax_route | relative_url }}?lang={{ plugin_lang | url_encode }}" target="_blank" rel="noopener">{{ plugin_labels[2] | escape }} · AAX{% if plugin_release.win_version and plugin_release.win_version != plugin_release.version %} · v{{ plugin_release.win_version | escape }}{% endif %}</a>{% endif %}
-    <a class="btn" href="#release-notes">{{ plugin_labels[4] | escape }}</a>
-    <a class="btn" href="{{ plugin_home | relative_url }}">{{ plugin_ui.back | escape }}</a>
-    <a class="btn" href="mailto:kjdevapphelp@gmail.com?subject={{ plugin_entry.title | append: ' Support' | url_encode }}">{{ plugin_ui.contactSupport | escape }}</a>
-  </div>
   {% if plugin_release.images.size > 0 %}
-  <div role="group" aria-label="{{ plugin_labels[3] | escape }}" style="display:grid;gap:14px;margin-top:16px">
+  <div class="pluginHeroMedia" role="group" aria-label="{{ plugin_labels[3] | escape }}">
     {% for plugin_image in plugin_release.images %}
-      <figure style="margin:0;text-align:center">
-        <img src="{{ plugin_image | relative_url }}" alt="{{ plugin_entry.title | escape }} · {{ plugin_labels[3] | escape }}" style="max-width:100%;height:auto;border-radius:10px" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}">
+      <figure>
+        <a class="screenshotStage" href="{{ plugin_image | relative_url }}" target="_blank" rel="noopener">
+          <img src="{{ plugin_image | relative_url }}" alt="{{ plugin_entry.title | escape }} · {{ plugin_labels[3] | escape }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}" decoding="async"{% if forloop.first %} fetchpriority="high"{% endif %}>
+        </a>
         {% if include.slug == 'dialoguedoctor' %}
-        <figcaption class="muted" style="font-size:12px;margin-top:6px">Speech source: Yamagishi, Veaux &amp; MacDonald (2019), <a href="https://doi.org/10.7488/ds/2645">CSTR VCTK Corpus v0.92</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Dialogue Doctor {{ plugin_release.version | escape }}</figcaption>
+        <figcaption class="muted artworkCredit">Speech source: Yamagishi, Veaux &amp; MacDonald (2019), <a href="https://doi.org/10.7488/ds/2645">CSTR VCTK Corpus v0.92</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Dialogue Doctor {{ plugin_release.version | escape }}</figcaption>
         {% endif %}
       </figure>
     {% endfor %}
