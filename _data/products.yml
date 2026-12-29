@@ -270,5 +270,5 @@
   icon: /support/padmachine/img/icon.webp
   url: /support/padmachine/
   latest_order: -100
-  latest_date: "2026-12-17"
-  latest_summary: PAD Machine 0.10.0 separates input and macro execution from the editor UI and adds activation of running applications.
+  latest_date: "2026-12-29"
+  latest_summary: PAD Machine 0.10.1 refines the Mac workspace and explains system-wide control and Input Monitoring permissions at launch.

@@ -108,8 +108,8 @@ og_description: "Turn everyday input devices into a customizable macro controlle
       <p>Create macros using a visual action editor. Combine keyboard shortcuts, mouse actions, waits, and repeat steps. Arrange actions in the order you want, assign them to one of 16 pads, and choose which Mac application should use them.</p>
 
       <figure class="pm-shot" id="pm-macro-shot">
-        <a href="./img/macro-map.webp" target="_blank" rel="noopener" aria-label="Open the full macro editor screenshot"><img src="./img/macro-map.webp" alt="PAD Machine's visual macro map, showing key input, wait, repeat and mouse actions alongside a details editor." loading="lazy" onerror="this.closest('figure').classList.add('pm-image-missing')" /></a>
-        <figcaption>The visual macro map and action details editor. Click to enlarge.</figcaption>
+        <a href="./img/macro-map.webp" target="_blank" rel="noopener" aria-label="Open the full macro editor screenshot"><img src="./img/macro-map.webp" alt="PAD Machine’s visual macro map, showing keyboard shortcuts, wait, repeat and mouse actions in sequence." loading="lazy" onerror="this.closest('figure').classList.add('pm-image-missing')" /></a>
+        <figcaption>Build an ordered macro with the visual action map. Click to enlarge.</figcaption>
       </figure>
       <div class="grid" style="margin-top:16px">
         <div class="card pm-card"><h3>Simple to start</h3><p>Assign a single keyboard shortcut to a pad or gesture.</p></div>
@@ -123,22 +123,22 @@ og_description: "Turn everyday input devices into a customizable macro controlle
       <h2>Download PAD Machine</h2>
       <div class="pm-download">
         <div class="titleRow" style="justify-content:space-between">
-          <strong id="pm-download-version">PAD Machine 0.10.0 (build 1)</strong>
+          <strong id="pm-download-version">PAD Machine 0.10.1 (build 1)</strong>
           <span class="badge">macOS · Apple Silicon</span>
         </div>
         <p class="pm-note">Requires macOS 13 or later. Direct-distribution DMG for M-series Macs.</p>
-        <p class="pm-download-ready" id="pm-release-link"><a class="btn pm-primary" id="pm-download-button" href="{{ '/download/padmachine/macos/' | relative_url }}">Download PAD Machine 0.10.0 (DMG)</a></p>
-        <p class="pm-note">To install, open the DMG and drag PAD Machine into Applications. Some features require macOS <strong>Accessibility</strong> and <strong>Input Monitoring</strong> permissions.</p>
+        <p class="pm-download-ready" id="pm-release-link"><a class="btn pm-primary" id="pm-download-button" href="{{ '/download/padmachine/macos/' | relative_url }}">Download PAD Machine 0.10.1 (DMG)</a></p>
+        <p class="pm-note">Open the DMG and drag PAD Machine into Applications. For all features on macOS 27.3 or later, open <strong>System &amp; App Protection Override</strong> in Privacy &amp; Security, add PAD Machine and approve system-wide control. Also allow <strong>Input Monitoring</strong> and restart PAD Machine. System-wide control is broad access; Full Disk Access is not required. Earlier macOS versions use Accessibility instead.</p>
       </div>
     </section>
 
     <section class="section" id="release-notes">
       <h2>Release notes</h2>
-      <h3>PAD Machine 0.10.0 (build 1)</h3>
-      <p><strong>More resilient PAD input.</strong> Input handling and macro execution continue independently of the editor UI.</p>
+      <h3>PAD Machine 0.10.1 (build 1)</h3>
+      <p><strong>Refined Mac workspace.</strong> A clearer 16-pad grid, compact input and macro editors, and a responsive floating controller.</p>
       <ul>
-        <li><strong>Activate Application:</strong> Bring a selected running app to the foreground and continue the macro only after the switch is confirmed.</li>
-        <li><strong>Input safety:</strong> Improved input recovery after input has returned to an idle state.</li>
+        <li><strong>Setup at launch:</strong> If a required permission is not confirmed, PAD Machine explains what to enable before opening System Settings.</li>
+        <li><strong>macOS 27.3 and later:</strong> The guide distinguishes system-wide control from Input Monitoring. Individual app access alone may not enable every PAD input-replacement feature.</li>
       </ul>
     </section>
 
