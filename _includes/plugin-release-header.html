@@ -5,7 +5,7 @@
 {% assign plugin_ui = site.data.i18n_support.ui[plugin_lang] | default: site.data.i18n_support.ui.en %}
 {% assign plugin_home = '/' %}
 {% if plugin_lang != 'en' %}{% assign plugin_home = plugin_lang | prepend: '/' | append: '/' %}{% endif %}
-<header class="header pluginHero{% if plugin_release.images.size > 0 %} pluginHeroWithMedia{% endif %}">
+<header class="header pluginHero{% if plugin_release.images.size > 0 %} pluginHeroWithMedia{% if include.slug == 'sourcefield' or include.slug == 'texturematch' %} pluginHeroLargeMedia{% endif %}{% endif %}">
   <div class="pluginHeroCopy">
     <p class="muted pluginVersion"><strong>{{ plugin_labels[0] | escape }} {{ plugin_release.version | escape }}</strong>{% if plugin_entry.latest_date %} · <time datetime="{{ plugin_entry.latest_date | escape }}">{{ plugin_entry.latest_date | escape }}</time>{% endif %}</p>
     <h1>{{ plugin_entry.title | escape }}</h1>

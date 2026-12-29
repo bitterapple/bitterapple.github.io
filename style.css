@@ -101,8 +101,11 @@ pre { overflow-x: auto; max-width: 100%; }
 .catalogueShowcase h2 { font-size: 27px; }
 .showcaseGrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
 .showcaseProduct { display: block; min-width: 0; text-decoration: none; }
-.showcaseVisual { height: clamp(180px,19vw,250px); display: flex; align-items: center; justify-content: center; background: #1c1f24; padding: 14px; border-radius: 9px; border: 1px solid var(--border); overflow: hidden; }
-.showcaseVisual img { display: block; width: auto; height: auto; max-height: 100%; max-width: 100%; object-fit: contain; filter: drop-shadow(0 9px 15px #0008); }
+/* Size the showcase by available width, not a short fixed height. The
+   tallest actual UI (SourceField, 9:10) defines the common desktop stage;
+   all three native screenshots get the same usable width without cropping. */
+.showcaseVisual { aspect-ratio: 9 / 10; display: flex; align-items: center; justify-content: center; background: #1c1f24; padding: clamp(6px,1vw,12px); border-radius: 9px; border: 1px solid var(--border); overflow: hidden; }
+.showcaseVisual img { display: block; width: 100%; height: auto; max-height: none; max-width: 100%; object-fit: contain; filter: drop-shadow(0 9px 15px #0008); }
 .showcaseProduct h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 17px 0 7px; font-size: 21px; letter-spacing: -.02em; }
 .showcaseProduct h3 span { color: var(--muted); font-size: 15px; }
 .showcaseProduct p { margin: 0; font-size: 14px; line-height: 1.65; }
@@ -151,9 +154,14 @@ pre { overflow-x: auto; max-width: 100%; }
 /* Product detail — shared by all 12 plug-ins; existing guides remain below. */
 .pluginHero { padding: 48px 0 52px; }
 .pluginHeroWithMedia { display: grid; grid-template-columns: minmax(0,.82fr) minmax(0,1.18fr); gap: clamp(26px,4vw,48px); align-items: center; }
+/* Taller/dense native editors need more width than compact plugin UIs. */
+.pluginHeroLargeMedia { grid-template-columns: minmax(0,.60fr) minmax(0,1.40fr); }
+.pluginHeroLargeMedia .screenshotStage { padding: clamp(8px,1vw,14px); }
+.pluginHeroLargeMedia .screenshotStage img { max-height: 820px; }
 .pluginHeroCopy, .pluginHeroMedia { min-width: 0; }
 .pluginHero .pluginVersion { color: var(--muted); font-size: 12px; margin: 0 0 14px; }
 .pluginHero h1 { font-size: clamp(37px,4.7vw,66px); line-height: 1.08; letter-spacing: -.045em; margin: 0 0 18px; overflow-wrap: anywhere; }
+.pluginHeroLargeMedia h1 { font-size: clamp(30px,3.5vw,53px); }
 .pluginHero .pluginSummary { font-size: clamp(18px,1.8vw,24px); line-height: 1.6; margin: 0 0 22px; }
 .pluginDownloads { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
 .pluginDownloads .btn { min-height: 43px; }
@@ -172,7 +180,10 @@ pre { overflow-x: auto; max-width: 100%; }
   .catalogueSection { grid-template-columns: 1fr; gap: 16px; }
   .pluginHeroWithMedia, .catalogueFeature { grid-template-columns: minmax(0,1fr); }
   .catalogueFeatureCopy > p:not(.featurePlatform) { max-width: 68ch; }
-  .showcaseVisual { height: 200px; }
+  .showcaseGrid { grid-template-columns: minmax(0,1fr); gap: 32px; }
+  .showcaseVisual { aspect-ratio: auto; padding: 8px; }
+  .pluginHeroLargeMedia .screenshotStage img { max-height: none; }
+  .pluginHeroLargeMedia h1 { font-size: clamp(37px,4.7vw,66px); }
 }
 @media (max-width: 700px) {
   .container { padding-bottom: 42px; }
@@ -186,7 +197,6 @@ pre { overflow-x: auto; max-width: 100%; }
   .catalogueFeature { margin: 10px 0 38px; padding: 26px 0; }
   .catalogueFeatureCopy h2 { font-size: 38px; }
   .showcaseGrid { grid-template-columns: minmax(0,1fr); gap: 32px; }
-  .showcaseVisual { height: 280px; }
   .pluginHero { padding: 32px 0; }
   .pluginHero h1 { font-size: clamp(34px,9vw,48px); }
   .pluginHero .pluginSummary { font-size: 18px; }
