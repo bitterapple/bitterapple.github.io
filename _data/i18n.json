@@ -131,7 +131,7 @@
     },
     "padmachine": {
       "summary": "Trigger Mac macros with trackpad gestures, a trackpad numpad or a wireless 16-pad mobile controller.",
-      "update": "PAD Machine 0.10.1 refines the Mac workspace and explains system-wide control and Input Monitoring permissions at launch."
+      "update": "PAD Machine 0.10.2 keeps the app layer visible while you edit and lets you copy or move macros between apps."
     }
   },
   "locales": {
@@ -248,7 +248,7 @@
         "scoreshelf": "v1.2。他のiOSデバイスからの遠隔ページめくりに対応。",
         "copyskipper": "v2.0。Finderタグ同期を追加。Appleの制約によりFinderコメントの同期には非対応。",
         "audiofolderinspector": "Mac版v8公開。Finderから音声フォルダを品質分類、波形再生、CSV出力、7言語のレポートで確認。",
-        "padmachine": "PAD Machine 0.10.1ではMacの操作画面を改善し、起動時にMac全体の操作権限・入力監視の設定を案内します。"
+        "padmachine": "PAD Machine 0.10.2では、編集中のAppレイヤーが常に見えるようになり、App間でマクロをコピー・移動できます。"
       },
       "dynamics": "ダイナミクス・EQ",
       "restoration": "音質・タイミング補正",
@@ -322,7 +322,7 @@
         "scoreshelf": "v1.2: Ferngesteuertes Umblättern von einem anderen iOS-Gerät.",
         "copyskipper": "v2.0: Finder-Tag-Synchronisierung; Finder-Kommentare sind wegen Apple-Einschränkungen nicht unterstützt.",
         "audiofolderinspector": "Mac v8: Audioordner im Finder prüfen, Qualitätskategorien, Wellenform-Wiedergabe, CSV-Export und Berichte in sieben Sprachen.",
-        "padmachine": "PAD Machine 0.10.1 überarbeitet den Mac-Arbeitsbereich und erklärt beim Start systemweite Steuerung und Eingabemonitoring."
+        "padmachine": "PAD Machine 0.10.2 zeigt die bearbeitete App-Ebene stets an und lässt dich Makros zwischen Apps kopieren oder verschieben."
       },
       "dynamics": "Dynamik & EQ",
       "restoration": "Klang- und Timing-Korrektur",
@@ -396,7 +396,7 @@
         "scoreshelf": "v1.2 : changement de page à distance depuis un autre appareil iOS.",
         "copyskipper": "v2.0 : synchronisation des tags Finder ; commentaires Finder non pris en charge en raison des restrictions Apple.",
         "audiofolderinspector": "Mac v8 : inspection des dossiers audio dans Finder, catégories de qualité, écoute des formes d’onde, export CSV et rapports en sept langues.",
-        "padmachine": "PAD Machine 0.10.1 améliore l’espace de travail Mac et explique au démarrage le contrôle global et la surveillance de l’entrée."
+        "padmachine": "PAD Machine 0.10.2 affiche la couche d’app en cours de modification et permet de copier ou déplacer des macros entre apps."
       },
       "dynamics": "Dynamique et égalisation",
       "restoration": "Correction sonore et temporelle",
@@ -470,7 +470,7 @@
         "scoreshelf": "v1.2: paso de página remoto desde otro dispositivo iOS.",
         "copyskipper": "v2.0: sincronización de etiquetas Finder; los comentarios Finder no se admiten por limitaciones de Apple.",
         "audiofolderinspector": "Mac v8: inspección de carpetas de audio desde Finder, categorías de calidad, reproducción de formas de onda, exportación CSV e informes en siete idiomas.",
-        "padmachine": "PAD Machine 0.10.1 mejora el espacio de trabajo Mac y explica al iniciar el control global y la monitorización de entrada."
+        "padmachine": "PAD Machine 0.10.2 mantiene visible la capa de la app que editas y permite copiar o mover macros entre apps."
       },
       "dynamics": "Dinámica y ecualización",
       "restoration": "Corrección de sonido y tiempo",
@@ -544,7 +544,7 @@
         "scoreshelf": "v1.2: virada de página remota por outro dispositivo iOS.",
         "copyskipper": "v2.0: sincronização de etiquetas do Finder; comentários do Finder não são suportados devido a limitações da Apple.",
         "audiofolderinspector": "Mac v8: inspeção de pastas de áudio no Finder, categorias de qualidade, reprodução de formas de onda, exportação CSV e relatórios em sete idiomas.",
-        "padmachine": "O PAD Machine 0.10.1 melhora a área de trabalho Mac e explica ao iniciar o controle global e o monitoramento de entrada."
+        "padmachine": "O PAD Machine 0.10.2 mantém a camada do app visível durante a edição e permite copiar ou mover macros entre apps."
       },
       "dynamics": "Dinâmica e equalização",
       "restoration": "Correção sonora e temporal",
@@ -618,7 +618,7 @@
         "scoreshelf": "v1.2: дистанционное перелистывание с другого устройства iOS.",
         "copyskipper": "v2.0: синхронизация тегов Finder; комментарии Finder не поддерживаются из-за ограничений Apple.",
         "audiofolderinspector": "Mac v8: анализ аудиопапок в Finder, категории качества, прослушивание по осциллограмме, экспорт CSV и отчёты на семи языках.",
-        "padmachine": "PAD Machine 0.10.1 обновляет интерфейс Mac и объясняет при запуске общесистемное управление и мониторинг ввода."
+        "padmachine": "PAD Machine 0.10.2 показывает редактируемый слой приложения и позволяет копировать и переносить макросы между приложениями."
       },
       "dynamics": "Динамика и эквализация",
       "restoration": "Коррекция звучания и времени",
@@ -692,7 +692,7 @@
         "scoreshelf": "v1.2: 다른 iOS 기기에서 원격 페이지 넘기기 지원.",
         "copyskipper": "v2.0: Finder 태그 동기화 추가. Apple 제한으로 Finder 주석 동기화는 지원하지 않음.",
         "audiofolderinspector": "Mac v8: Finder에서 오디오 폴더 검사, 품질 분류, 파형 재생, CSV 내보내기, 7개 언어 보고서.",
-        "padmachine": "PAD Machine 0.10.1은 Mac 작업공간을 개선하고 시작 시 시스템 전체 제어 및 입력 모니터링을 안내합니다."
+        "padmachine": "PAD Machine 0.10.2에서는 편집 중인 앱 레이어를 항상 볼 수 있으며 앱 간에 매크로를 복사하거나 이동할 수 있습니다."
       },
       "dynamics": "다이내믹스 및 EQ",
       "restoration": "음질 및 타이밍 보정",
@@ -766,7 +766,7 @@
         "scoreshelf": "v1.2：支持其他 iOS 设备远程翻页。",
         "copyskipper": "v2.0：新增 Finder 标签同步。受 Apple 限制，暂不支持 Finder 注释同步。",
         "audiofolderinspector": "Mac v8：在 Finder 检查音频文件夹、质量分类、波形播放、CSV 导出与七种语言的报告。",
-        "padmachine": "PAD Machine 0.10.1 改进 Mac 工作区，并在启动时说明全系统控制和输入监控的设置。"
+        "padmachine": "PAD Machine 0.10.2 始终显示正在编辑的应用图层，并支持在应用之间复制或移动宏。"
       },
       "dynamics": "动态与均衡",
       "restoration": "音质与时间校正",
@@ -840,7 +840,7 @@
         "scoreshelf": "v1.2：支援其他 iOS 裝置遠端翻頁。",
         "copyskipper": "v2.0：新增 Finder 標籤同步。受 Apple 限制，不支援 Finder 註解同步。",
         "audiofolderinspector": "Mac v8：在 Finder 檢查音訊資料夾、品質分類、波形播放、CSV 匯出及七種語言的報告。",
-        "padmachine": "PAD Machine 0.10.1 改善 Mac 工作區，並在啟動時說明全系統控制及輸入監控設定。"
+        "padmachine": "PAD Machine 0.10.2 會持續顯示正在編輯的 App 圖層，並支援在 App 之間複製或移動巨集。"
       },
       "dynamics": "動態與等化",
       "restoration": "音質與時間校正",
