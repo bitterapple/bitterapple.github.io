@@ -1,94 +1,54 @@
 ---
 layout: support
 title: "Studio Mate"
-description: "Mark a score or script on iPad and jump back to the corresponding DAW timecode."
+description: "Record timecode on a score or script on iPad and return to the corresponding take in Pro Tools or another compatible DAW."
 apple_itunes_app: "app-id=6751773140"
 favicon: "/support/img/studiomate_icon.png"
+product_slug: studiomate
 ---
-<style>
-.sm-intro { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:24px 36px; align-items:center; }
-.sm-intro > * { min-width:0; }
-.sm-brand { display:flex; align-items:center; gap:12px; }
-.sm-brand img { width:48px;height:48px;flex:none; }
-.sm-brand h1 { margin:0;font-size:clamp(26px,4vw,36px); }
-.sm-intro .sm-headline { margin:20px 0 12px; font-size:clamp(27px,4vw,51px);line-height:1.13;letter-spacing:-.035em; }
-.sm-primary { background:var(--text);color:var(--bg);border-color:var(--text); }
-.sm-primary:hover { background:var(--panel-strong);color:var(--text); }
-.sm-intro figure { margin:0; }
-.sm-intro img { width:100%; height:auto; }
-.sm-intro .sm-brand img { width:48px; height:48px; }
-.sm-steps { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 26px; list-style:none; padding:0;margin:0;max-width:none!important; }
-.sm-steps li { margin:0!important; border-top:1px solid var(--border);padding-top:14px; }
-.sm-steps h3 { margin:0 0 8px;font-size:18px; }
-.sm-steps p { margin:0; }
-.sm-quicklinks { display:flex; flex-wrap:wrap; gap:8px 20px; margin:16px 0 0; }
-.sm-quicklinks a { font-size:14px; }
-.sm-details { border-top:1px solid var(--border); padding:15px 0; margin:0; }
-.sm-details > summary { cursor:pointer; font-size:18px;font-weight:600; }
-.sm-details[open] > summary { margin-bottom:14px; }
-.sm-details .section { padding:16px 0; border:0; }
-.sm-features .grid > div { border-top:1px solid var(--border);padding-top:14px; }
-.sm-features ul { margin:0;padding-left:20px; }
-@media (max-width:700px) { .sm-intro,.sm-steps { grid-template-columns:1fr; } .sm-intro figure { max-width:520px; } }
-</style>
-<header class="header sm-intro">
-<div>
-  <div class="sm-brand"><img src="../img/studiomate_icon.png" alt="Studio Mate icon" width="48" height="48"><h1>Studio Mate</h1></div>
-  <p class="muted" style="font-size:13px">iPad + DAW via MIDI (MTC/MMC).</p>
-  <h2 class="sm-headline">Mark a score or script. Return to its timecode.</h2>
-  <p>For recording engineers, directors and editors: mark the PDF during a session, then return to the corresponding timecode in Pro Tools or another MIDI-compatible DAW.</p>
-  <div class="nav">
-    <a class="btn sm-primary" href="https://apps.apple.com/jp/app/studio-mate/id6751773140" target="_blank" rel="noopener">View on the App Store</a>
-    <a class="btn" href="mailto:kjdevapphelp@gmail.com?subject=Studio%20Mate%20Support">Contact support</a>
+<div class="appLanding studioLanding">
+<header class="header appLandingHero studioHero">
+  <div class="appHeroCopy">
+    <div class="appBrand"><img src="/support/img/studiomate_icon.png" alt="" width="56" height="56"><h1>Studio Mate</h1></div>
+    <h2 class="appHeadline">Mark the script. Jump back to the take.</h2>
+    <p class="appLead">Record timecode directly on a PDF score or script. Tap a marker to return to the same position in Pro Tools or another compatible DAW.</p>
+    <div class="nav"><a class="btn appPrimary" href="https://apps.apple.com/jp/app/studio-mate/id6751773140">View on the App Store</a><a class="btn" href="#setup">Connection and setup</a></div>
+    <p class="appMeta">Free download · One-time purchase for full access<br>Requires iPadOS 16 or later. · Current version: 3.9</p>
+    <div class="appLinks"><a href="#release-notes">Release history</a><a href="mailto:kjdevapphelp@gmail.com?subject=Studio%20Mate%20Support">Contact support</a><a href="{{ '/' | relative_url }}">← All apps</a></div>
   </div>
-  <p class="muted" style="font-size:13px">Current version: 3.9<br>Requires iPadOS 16 or later.</p>
-  <div class="sm-purchase" style="border-top:1px solid var(--border);margin-top:15px;padding-top:12px"><p style="font-size:14px;margin:0 0 5px"><strong>Free download. Full access is unlocked with a one-time in-app purchase, not a new subscription.</strong></p><p class="muted" style="font-size:13px;margin:0 0 5px">Japan App Store: ¥1,000. Prices vary by country or region; check the amount displayed by the App Store before purchasing.</p><p class="muted" style="font-size:13px;margin:0">If your previous paid Studio Mate subscription can be verified, you do not need to buy access again.</p></div>
-  <div class="sm-quicklinks">
-    <a href="#setup">Connection and setup</a><a href="#release-notes">Release history</a><a href="{{ '/' | relative_url }}">← All apps</a>
-  </div>
-</div>
-<figure>
-  <img src="img/IMG_6668.JPG" alt="Studio Mate overview comic: record in DAW, tap to add marker, tap marker later on iPad, locate the same spot in the DAW" width="1536" height="1024">
-  <figcaption class="muted">Record in your DAW → add markers in the PDF → tap a marker later → your DAW locates to the same time.</figcaption>
-</figure>
+  <figure class="studioScreen">
+    <a href="/support/studiomate/img/appstore-script.webp"><img src="/support/studiomate/img/appstore-script.webp" alt="Recording script with timecode markers and handwritten notes in Studio Mate" width="528" height="704" fetchpriority="high"></a>
+    <figcaption>Recording script with timecode markers and handwritten notes in Studio Mate</figcaption>
+  </figure>
 </header>
-<section class="section" id="workflow"><h2>How it works (quick overview)</h2>
-<ol class="sm-steps">
-<li><h3>1. Record</h3><p>With your DAW running, follow the score or script on iPad.</p></li>
-<li><h3>2. Mark the PDF</h3><p>Tap the page to capture the current DAW timecode; keep OK/NG notes right beside it.</p></li>
-<li><h3>3. Locate and review</h3><p>Stop the DAW and tap the saved timecode marker to return to that point.</p></li>
-</ol></section>
-<section class="section sm-features"><div class="grid">
-<div><h2>Key features</h2>
-        <ul
-          class="muted"
-          style="margin: 0; padding-left: 18px; font-size: 13px"
-        >
-          <li>Add synchronized timecode markers anywhere on a PDF.</li>
-          <li>Tap a marker to jump your DAW to the exact position.</li>
-          <li>Toggle between seconds and frames for precision.</li>
-          <li>Adjust pre-roll for talent or orchestra sessions.</li>
-          <li>Use the built-in stopwatch to mark elapsed time without a DAW link.</li>
-        </ul>
-      </div>
-<div><h2>Great for</h2>
-        <ul
-          class="muted"
-          style="margin: 0; padding-left: 18px; font-size: 13px"
-        >
-          <li><strong>Take management:</strong> Keep OK/NG and retake notes with colors and handwriting.</li>
-          <li><strong>ADR / narration:</strong> Write timecode directly on script lines in the PDF.</li>
-          <li><strong>Pre-production / table read:</strong> Rough timing with the stopwatch outside the studio.</li>
-          <li><strong>BGM / SE spotting:</strong> Mark timecode on a notes PDF and return during review.</li>
-          <li><strong>Review sharing:</strong> Keep direction notes in the PDF for the next stage.</li>
-        </ul>
-      </div>
-</div></section>
+<section class="section appWorkflow" id="workflow">
+  <h2>How it works (quick overview)</h2>
+  <ol class="appSteps">
+    <li><h3>1. Record</h3><p>With your DAW running, follow the score or script on iPad.</p></li>
+    <li><h3>2. Mark the PDF</h3><p>Tap the page to capture the current DAW timecode; keep OK/NG notes right beside it.</p></li>
+    <li><h3>3. Locate and review</h3><p>Stop the DAW and tap the saved timecode marker to return to that point.</p></li>
+  </ol>
+</section>
+<section class="section appFeatureSection" id="features">
+  <h2>Key features</h2>
+  <div class="appFeatureGrid">
+    <article><h3>Manage takes</h3><p>Keep OK/NG and retake notes with colors and handwriting. Lasso selection lets you group, move and resize markers while preserving their relative visual order. The latest take is marked OK automatically; you can also select an OK take manually.</p></article>
+    <article><h3>Share annotated PDFs</h3><p>Import PDFs from Finder on your Mac to iPad. Share PDFs with editable annotations or export flattened copies for wider compatibility.</p></article>
+    <article><h3>Work without a DAW</h3><p>Use the built-in stopwatch to mark elapsed time without a DAW link.</p></article>
+    <article><h3>Timecode and pre-roll</h3><p>Toggle between seconds and frames for precision. Adjust pre-roll for talent or orchestra sessions.</p></article>
+  </div>
+</section>
+<section class="section appUseCases"><h2>Great for</h2><dl>
+  <div><dt>ADR / narration:</dt><dd>Write timecode directly on script lines in the PDF.</dd></div>
+  <div><dt>Pre-production / table read:</dt><dd>Rough timing with the stopwatch outside the studio.</dd></div>
+  <div><dt>BGM / SE spotting:</dt><dd>Mark timecode on a notes PDF and return during review.</dd></div>
+  <div><dt>Review sharing:</dt><dd>Keep direction notes in the PDF for the next stage.</dd></div>
+</dl></section>
+<section class="section appPurchase"> <p>Japan App Store: ¥1,000. Prices vary by country or region; check the amount displayed by the App Store before purchasing.</p><p>If your previous paid Studio Mate subscription can be verified, you do not need to buy access again.</p></section>
       <section class="section" id="setup">
         <details class="sm-details"><summary>Connection and setup</summary>
         <p class="muted">
-          Please set up a <strong>MIDI connection</strong> between your DAW and
-          this app.
+          Please set up a <strong>MIDI connection</strong> between your DAW and this app.
         </p>
 
         <h3 style="margin: 14px 0 6px; font-size: 16px">
@@ -116,8 +76,7 @@ favicon: "/support/img/studiomate_icon.png"
           style="margin: 0; padding-left: 18px; font-size: 13px"
         >
           <li>
-            Make sure your Mac (running the DAW) and iPad are on the same
-            network.
+            Make sure your Mac (running the DAW) and iPad are on the same network.
           </li>
           <li>On your Mac, open <strong>Audio MIDI Setup</strong>.</li>
           <li>
@@ -129,8 +88,7 @@ favicon: "/support/img/studiomate_icon.png"
             <strong>MIDI Network Setup</strong>.
           </li>
           <li>
-            If there’s no <strong>Session</strong>, create one. Then select your
-            iPad and click <strong>Connect</strong>.
+            If there’s no <strong>Session</strong>, create one. Then select your iPad and click <strong>Connect</strong>.
           </li>
         </ol>
 
@@ -141,14 +99,12 @@ favicon: "/support/img/studiomate_icon.png"
         >
           <li>Set <strong>MTC Generate Port</strong> to the iPad.</li>
           <li>
-            Set <strong>MIDI Machine Control Remote</strong> to its default
-            value.
+            Set <strong>MIDI Machine Control Remote</strong> to its default value.
           </li>
           <li>Turn <strong>MTC Generate</strong> <strong>ON</strong>.</li>
         </ul>
         <p class="muted" style="margin-top: 10px; font-size: 12px">
-          Note: wireless MIDI can work, but USB tends to be more stable if your
-          iPad sleeps.
+          Note: wireless MIDI can work, but USB tends to be more stable if your iPad sleeps.
         </p>
       </details></section>
 <section class="section"><details class="sm-details"><summary>More editing tools</summary><div class="section">
@@ -162,8 +118,7 @@ favicon: "/support/img/studiomate_icon.png"
           <li><strong>Double-tap</strong> a timecode marker to edit.</li>
           <li><strong>Long-press</strong> a timecode marker to move it.</li>
           <li>
-            When the DAW is stopped, <strong>tap a marker</strong> to locate
-            your DAW to that position.
+            When the DAW is stopped, <strong>tap a marker</strong> to locate your DAW to that position.
           </li>
         </ul>
       </div><div class="section">
@@ -176,11 +131,10 @@ favicon: "/support/img/studiomate_icon.png"
 
         <h3 style="margin: 14px 0 6px; font-size: 16px">Document switcher</h3>
         <p class="muted" style="margin: 0; font-size: 13px">
-          Tap the PDF title in the toolbar to open the list of recently opened
-          documents.
+          Tap the PDF title in the toolbar to open the list of recently opened documents.
         </p>
 
-        <h3 style="margin: 14px 0 6px; font-size: 16px">Pen & label tools</h3>
+        <h3 style="margin: 14px 0 6px; font-size: 16px">Pen &amp; label tools</h3>
         <ul
           class="muted"
           style="margin: 0; padding-left: 18px; font-size: 13px"
@@ -204,8 +158,7 @@ favicon: "/support/img/studiomate_icon.png"
             Long-press the swatch you want to replace to save the new color.
           </li>
           <li>
-            Tap <strong>Reset</strong> to restore the default swatch set when
-            needed.
+            Tap <strong>Reset</strong> to restore the default swatch set when needed.
           </li>
         </ol>
       </div></details></section>
@@ -251,12 +204,10 @@ favicon: "/support/img/studiomate_icon.png"
             style="margin: 10px 0 0; padding-left: 18px; font-size: 13px"
           >
             <li>
-              Added support for displaying PDFs containing annotations added in
-              other apps.
+              Added support for displaying PDFs containing annotations added in other apps.
             </li>
             <li>
-              External annotations can be viewed but cannot be edited in Studio
-              Mate.
+              External annotations can be viewed but cannot be edited in Studio Mate.
             </li>
           </ul>
 
@@ -328,10 +279,8 @@ favicon: "/support/img/studiomate_icon.png"
             <strong>Nothing happens when I tap a marker.</strong>
           </summary>
           <p class="muted" style="margin: 8px 0 0; font-size: 13px">
-            Make sure your MIDI connection is active and your DAW is configured
-            for MTC/MMC as described above. Also confirm your DAW is
-            <strong>stopped</strong> when tapping a marker (locate is intended
-            for stopped state).
+            Make sure your MIDI connection is active and your DAW is configured for MTC/MMC as described above. Also confirm your DAW is
+            <strong>stopped</strong> when tapping a marker (locate is intended for stopped state).
           </p>
         </details>
 
@@ -340,8 +289,7 @@ favicon: "/support/img/studiomate_icon.png"
             <strong>Network MIDI disconnects sometimes.</strong>
           </summary>
           <p class="muted" style="margin: 8px 0 0; font-size: 13px">
-            Try USB if possible. If you prefer network MIDI, keep the iPad awake
-            and avoid switching Wi‑Fi networks.
+            Try USB if possible. If you prefer network MIDI, keep the iPad awake and avoid switching Wi‑Fi networks.
           </p>
         </details>
 
@@ -359,3 +307,5 @@ favicon: "/support/img/studiomate_icon.png"
           </p>
         </details>
       </section>
+
+</div>

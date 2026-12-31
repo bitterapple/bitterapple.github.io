@@ -185,7 +185,7 @@
   order: 20
   status_label: Live
   status_class: progress
-  summary: "Use one Apple device as a camera and another as a viewer, without a subscription."
+  summary: "Use Apple devices you own to watch your pet and review motion and sound events, without a subscription."
   icon: /support/img/pocketcamviewer_icon.png
   url: /support/pocketcamviewer/
 

@@ -1,167 +1,79 @@
-      <header class="header">
-        <div
-          style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap"
-        >
-          <img
-            src="/support/img/pocketcamviewer_icon.png"
-            alt="{{ full_text[0] | escape }}"
-            style="
-              width: 64px;
-              height: 64px;
-              border-radius: 14px;
-              border: 1px solid rgba(255, 255, 255, 0.12);
-            "
-            loading="lazy"
-          />
-          <div style="display: flex; flex-direction: column; gap: 6px">
-            <div
-              style="
-                display: flex;
-                align-items: baseline;
-                gap: 10px;
-                flex-wrap: wrap;
-              "
-            >
-              <h1 style="margin: 0">{{ full_text[1] | escape }}</h1>
-            </div>
-            <div class="muted" style="font-size: 12px; opacity: 0.85">
-              {{ full_text[2] | escape }} <strong>{{ full_text[3] | escape }}</strong>{{ full_text[4] | escape }}
-            </div>
-          </div>
-        </div>
-
-
-        <p>
-          <strong>{{ full_text[5] | escape }}</strong> {{ full_text[6] | escape }}
-          <strong>{{ full_text[7] | escape }}</strong> {{ full_text[8] | escape }} <strong>{{ full_text[9] | escape }}</strong> {{ full_text[10] | escape }}
-          <span class="muted"
-            ><br />{{ full_text[11] | escape }}
-            <strong>{{ full_text[12] | escape }}</strong
-            >{{ full_text[13] | escape }}</span
-          >
-          <span class="muted"
-            ><br />{{ full_text[14] | escape }}</span
-          >
-        </p>
-
-        <div class="nav">
-          <a class="btn" href="{{ full_prefix | append: '/' | relative_url }}">{{ full_text[15] | escape }}</a>
-          <a
-            class="btn"
-            href="https://apps.apple.com/app/pocketcam-viewer/id6757004711"
-            >{{ full_text[16] | escape }}</a
-          >
-          <a
-            class="btn"
-            href="mailto:kjdevapphelp@gmail.com?subject=PocketCam%20Viewer%20Support"
-            >{{ full_text[17] | escape }}</a
-          >
-        </div>
-      </header>
-
+<div class="appLanding pocketLanding">
+<header class="header appLandingHero pocketHero">
+  <div class="appHeroCopy">
+    <div class="appBrand"><img src="/support/img/pocketcamviewer_icon.png" alt="" width="56" height="56"><h1>{{ full_text[0] | escape }}</h1></div>
+    <h2 class="appHeadline">{{ full_text[1] | escape }}</h2>
+    <p class="appLead">{{ full_text[2] | escape }}</p>
+    <div class="nav"><a class="btn appPrimary" href="https://apps.apple.com/app/pocketcam-viewer/id6757004711">{{ full_text[3] | escape }}</a><a class="btn" href="#quick-start">{{ full_text[4] | escape }}</a></div>
+    <p class="appMeta">{{ full_text[5] | escape }}<br>{{ full_text[6] | escape }}</p>
+    <div class="appLinks"><a href="mailto:kjdevapphelp@gmail.com?subject=PocketCam%20Viewer%20Support">{{ full_text[7] | escape }}</a><a href="{{ full_prefix | append: '/' | relative_url }}">{{ full_text[8] | escape }}</a></div>
+  </div>
+  <figure class="pocketPhoto"><img src="/support/pocketcamviewer/img/pet-at-home.webp" alt="{{ full_text[9] | escape }}" width="1536" height="1024" fetchpriority="high"></figure>
+</header>
+<section class="section appFeatureSection pocketFeatures" id="features">
+  <div class="pocketShowcase">
+    <div class="pocketPhones">
+      <figure><a href="/support/pocketcamviewer/img/appstore-choose.webp"><img src="/support/pocketcamviewer/img/appstore-choose.webp" alt="{{ full_text[10] | escape }}" width="230" height="498" loading="lazy"></a><figcaption>{{ full_text[11] | escape }}</figcaption></figure>
+      <figure><a href="/support/pocketcamviewer/img/appstore-camera.webp"><img src="/support/pocketcamviewer/img/appstore-camera.webp" alt="{{ full_text[12] | escape }}" width="230" height="498" loading="lazy"></a><figcaption>{{ full_text[13] | escape }}</figcaption></figure>
+    </div>
+    <div class="pocketFeatureList">
+      <article><h2>{{ full_text[14] | escape }}</h2><p>{{ full_text[15] | escape }}</p></article>
+      <article><h2>{{ full_text[16] | escape }}</h2><p>{{ full_text[17] | escape }}</p></article>
+      <article><h2>{{ full_text[18] | escape }}</h2><p>{{ full_text[19] | escape }}</p></article>
+    </div>
+  </div>
+</section>
+<section class="section" id="quick-start">
+  <h2>{{ full_text[20] | escape }}</h2>
+  <div class="appRequirements"><h3>{{ full_text[21] | escape }}</h3><p>{{ full_text[22] | escape }}</p><p>{{ full_text[23] | escape }}</p></div>
+  <ol class="appSteps pocketSteps">
+    <li><p>{{ full_text[24] | escape }}</p></li>
+    <li><p>{{ full_text[25] | escape }}</p></li>
+    <li><p>{{ full_text[26] | escape }}</p></li>
+  </ol>
+</section>
       <section class="section">
-        <h2>{{ full_text[18] | escape }}</h2>
-        <div class="card" style="margin: 0">
-          <p style="margin: 0 0 10px">
-            {{ full_text[19] | escape }} <strong>{{ full_text[20] | escape }}</strong> {{ full_text[21] | escape }} <strong>{{ full_text[22] | escape }}</strong>{{ full_text[23] | escape }}
-            <strong>{{ full_text[24] | escape }}</strong>{{ full_text[25] | escape }}
-          </p>
-          <div
-            style="
-              display: flex;
-              gap: 10px;
-              flex-wrap: wrap;
-              align-items: center;
-            "
-          >
-            <a
-              class="btn"
-              href="https://apps.apple.com/app/pocketcam-viewer/id6757004711"
-              style="font-weight: 700"
-              >{{ full_text[26] | escape }}</a
-            >
-            <span class="muted" style="font-size: 12px"
-              >{{ full_text[27] | escape }}</span
-            >
-          </div>
-        </div>
-      </section>
+        <h2>{{ full_text[27] | escape }}</h2>
 
-      <section class="section">
-        <h2>{{ full_text[28] | escape }}</h2>
-        <ol
-          class="muted"
-          style="margin: 0; padding-left: 18px; font-size: 13px"
-        >
-          <li>
-            {{ full_text[29] | escape }} <strong>{{ full_text[30] | escape }}</strong> {{ full_text[31] | escape }}
-          </li>
-          <li>{{ full_text[32] | escape }}</li>
-          <li>{{ full_text[33] | escape }} <strong>{{ full_text[34] | escape }}</strong>{{ full_text[35] | escape }}</li>
-          <li>
-            {{ full_text[36] | escape }} <strong>{{ full_text[37] | escape }}</strong> {{ full_text[38] | escape }}
-          </li>
-        </ol>
-
-        <figure style="margin: 12px 0 0">
-          <img
-            src="/support/pocketcamviewer/img/BE040D2C-FA3C-4133-9272-FCCAF2737AE2.png"
-            alt="{{ full_text[39] | escape }}"
-            style="
-              width: 100%;
-              border-radius: 14px;
-              border: 1px solid rgba(255, 255, 255, 0.12);
-            "
-            loading="lazy"
-          />
-          <figcaption class="muted" style="margin-top: 8px; font-size: 12px">
-            {{ full_text[40] | escape }}
-          </figcaption>
-        </figure>
-      </section>
-
-      <section class="section">
-        <h2>{{ full_text[41] | escape }}</h2>
-
-        <details style="margin: 8px 0">
-          <summary><strong>{{ full_text[42] | escape }}</strong></summary>
+        <details class="appDisclosure">
+          <summary><strong>{{ full_text[28] | escape }}</strong></summary>
           <p class="muted" style="margin: 8px 0 0; font-size: 13px">
-            {{ full_text[43] | escape }}
-            <strong>{{ full_text[44] | escape }}</strong>{{ full_text[45] | escape }}
-            <strong>{{ full_text[46] | escape }}</strong> {{ full_text[47] | escape }}
+            {{ full_text[29] | escape }}
           </p>
         </details>
 
-        <details style="margin: 8px 0">
-          <summary><strong>{{ full_text[48] | escape }}</strong></summary>
+        <details class="appDisclosure">
+          <summary><strong>{{ full_text[30] | escape }}</strong></summary>
           <p class="muted" style="margin: 8px 0 0; font-size: 13px">
-            {{ full_text[49] | escape }}
+            {{ full_text[31] | escape }}
           </p>
         </details>
 
-        <details style="margin: 8px 0">
-          <summary><strong>{{ full_text[50] | escape }}</strong></summary>
+        <details class="appDisclosure">
+          <summary><strong>{{ full_text[32] | escape }}</strong></summary>
           <p class="muted" style="margin: 8px 0 0; font-size: 13px">
-            {{ full_text[51] | escape }}
+            {{ full_text[33] | escape }}
           </p>
         </details>
 
-        <details style="margin: 8px 0">
-          <summary><strong>{{ full_text[52] | escape }}</strong></summary>
+        <details class="appDisclosure">
+          <summary><strong>{{ full_text[34] | escape }}</strong></summary>
           <p class="muted" style="margin: 8px 0 0; font-size: 13px">
-            {{ full_text[53] | escape }}
-            <strong>{{ full_text[54] | escape }}</strong>{{ full_text[55] | escape }}
+            {{ full_text[35] | escape }}
+            <strong>{{ full_text[36] | escape }}</strong>{{ full_text[37] | escape }}
           </p>
         </details>
       </section>
 
       <section class="section">
-        <h2>{{ full_text[56] | escape }}</h2>
+        <h2>{{ full_text[38] | escape }}</h2>
         <p class="muted" style="margin: 0; font-size: 13px">
-          {{ full_text[57] | escape }}
+          {{ full_text[39] | escape }}
           <a
             href="mailto:kjdevapphelp@gmail.com?subject=PocketCam%20Viewer%20Feedback"
-            >{{ full_text[58] | escape }}</a
-          >{{ full_text[59] | escape }}
+            >{{ full_text[40] | escape }}</a
+          >{{ full_text[41] | escape }}
         </p>
       </section>
+
+</div>

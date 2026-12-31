@@ -75,6 +75,9 @@
     {% endif %}
 
     <link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v=20261229-editorial2" />
+    {% if page.product_slug == 'studiomate' or page.product_slug == 'pocketcamviewer' %}
+    <link rel="stylesheet" href="{{ '/app-landing.css' | relative_url }}?v=20261231" />
+    {% endif %}
   </head>
 
   <body>

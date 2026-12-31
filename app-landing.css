@@ -1,0 +1,67 @@
+
+/* Landing pages: Studio Mate and PocketCam Viewer. Scoped to these apps. */
+.appLanding { --app-accent: #b7c8c2; }
+.appLanding .appLandingHero { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:clamp(28px,5vw,76px); padding:clamp(36px,6vw,80px) 0; }
+.appLanding .appHeroCopy, .appLanding figure { min-width:0; margin:0; }
+.appLanding .appBrand { display:flex; align-items:center; gap:14px; margin-bottom:26px; }
+.appLanding .appBrand img { width:56px; height:56px; border-radius:13px; flex:none; box-shadow:none!important; }
+.appLanding .appBrand h1 { margin:0; font-size:clamp(19px,2.2vw,28px); letter-spacing:-.02em; line-height:1.2; }
+.appLanding .appHeadline { font-size:clamp(34px,4.1vw,61px); line-height:1.14; letter-spacing:-.045em; margin:0 0 22px; overflow-wrap:break-word; }
+.appLanding .appLead { font-size:clamp(17px,1.55vw,21px); line-height:1.65; margin:0 0 24px; color:var(--text); max-width:46ch; }
+.appLanding .appPrimary { background:var(--text); color:var(--bg); border-color:var(--text); font-weight:700; }
+.appLanding .appMeta { font-size:13px; line-height:1.8; color:var(--muted); margin:14px 0 0; }
+.appLanding .appLinks { display:flex; flex-wrap:wrap; gap:8px 17px; margin-top:16px; font-size:13px; color:var(--muted); }
+.appLanding .appLinks a:hover { color:var(--text); }
+.appLanding .studioScreen { display:flex; flex-direction:column; align-items:center; padding:clamp(18px,3vw,32px); background:var(--panel); border:1px solid var(--border); border-radius:12px; }
+.appLanding .studioScreen a { display:block; max-width:420px; width:100%; }
+.appLanding .studioScreen img { display:block; width:100%; height:auto; border-radius:9px!important; border:1px solid #fff2; }
+.appLanding figcaption { color:var(--muted); font-size:12px; line-height:1.55; margin:12px 0 0; }
+.appLanding .studioScreen figcaption { text-align:center; }
+.appLanding .pocketPhoto { overflow:hidden; border-radius:12px; border:1px solid var(--border); }
+.appLanding .pocketPhoto img { display:block; width:100%; height:auto; border-radius:0!important; box-shadow:none!important; }
+.appLanding .section { padding-block:clamp(30px,4.5vw,54px); }
+.appLanding .section > h2 { font-size:clamp(24px,2.5vw,34px); margin:0 0 23px; letter-spacing:-.02em; }
+.appLanding .appSteps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); list-style:none; padding:0; margin:0; max-width:none!important; gap:22px; }
+.appLanding .appSteps li { margin:0; border-top:2px solid var(--app-accent); padding-top:16px; }
+.appLanding .appSteps h3 { font-size:19px; margin:0 0 8px; }
+.appLanding .appSteps p { font-size:16px; line-height:1.65; margin:0; color:var(--muted); }
+.appLanding .appFeatureGrid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.appLanding .appFeatureGrid article { min-width:0; background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:24px; }
+.appLanding .appFeatureGrid h3 { margin:0 0 12px; font-size:21px; }
+.appLanding .appFeatureGrid p { margin:0; font-size:15px; line-height:1.75; color:var(--muted); }
+.appLanding .appUseCases dl { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 32px; margin:0; }
+.appLanding .appUseCases dt { font-weight:600; }
+.appLanding .appUseCases dd { margin:5px 0 0; color:var(--muted); }
+.appLanding .appPurchase p { margin:0 0 7px; font-size:14px; color:var(--muted); }
+.appLanding .pocketShowcase { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:clamp(28px,5vw,64px); align-items:center; }
+.appLanding .pocketPhones { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; gap:16px; }
+.appLanding .pocketPhones figure { max-width:230px; margin-inline:auto; }
+.appLanding .pocketPhones a { display:block; }
+.appLanding .pocketPhones img { display:block; width:100%; height:auto; border-radius:12px!important; border:1px solid var(--border); }
+.appLanding .pocketFeatureList article { border-top:1px solid var(--border); padding:22px 0; }
+.appLanding .pocketFeatureList article:first-child { border:0; padding-top:0; }
+.appLanding .pocketFeatureList article:last-child { padding-bottom:0; }
+.appLanding .pocketFeatureList h2 { margin:0 0 9px; font-size:clamp(22px,2.5vw,30px); }
+.appLanding .pocketFeatureList p { margin:0; color:var(--muted); font-size:16px; line-height:1.7; }
+.appLanding .appRequirements { margin:0 0 24px; background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:22px; }
+.appLanding .appRequirements h3 { margin:0 0 12px; }
+.appLanding .appRequirements p { font-size:15px; color:var(--muted); margin:0 0 9px; line-height:1.7; }
+.appLanding .appRequirements p:last-child { margin-bottom:0; }
+.appLanding .sm-details, .appLanding .appDisclosure { border-top:1px solid var(--border); padding:16px 0; margin:0; }
+.appLanding .sm-details > summary, .appLanding .appDisclosure > summary { cursor:pointer; font-size:18px; font-weight:600; }
+.appLanding .sm-details[open] > summary { margin-bottom:14px; }
+.appLanding .sm-details .section { padding:16px 0; border:0; }
+@media(max-width:850px) {
+  .appLanding .appLandingHero, .appLanding .pocketShowcase { grid-template-columns:minmax(0,1fr); }
+  .appLanding .studioScreen { max-width:540px; }
+  .appLanding .pocketPhones { max-width:500px; width:100%; margin:0 auto; }
+  .appLanding .appHeadline { max-width:22ch; }
+}
+@media(max-width:650px) {
+  .appLanding .appSteps, .appLanding .appFeatureGrid, .appLanding .appUseCases dl { grid-template-columns:minmax(0,1fr); }
+  .appLanding .appBrand { margin-bottom:20px; }
+  .appLanding .appBrand img { width:45px; height:45px; }
+  .appLanding .appHeadline { font-size:clamp(31px,8vw,43px); }
+  .appLanding .appFeatureGrid article { padding:20px; }
+  .appLanding .pocketPhones { gap:10px; }
+}
