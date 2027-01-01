@@ -207,4 +207,73 @@ pre { overflow-x: auto; max-width: 100%; }
   .supportDocument .section .grid { grid-template-columns: 1fr !important; }
   .newsEntry { grid-template-columns: 1fr; gap: 5px; }
 }
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+/* Motion is progressive enhancement; never hide content waiting for JavaScript. */
+:root {
+  --motion-fast: 140ms;
+  --motion-normal: 240ms;
+  --motion-ease: cubic-bezier(.2,.75,.25,1);
+}
+.btn, .cardLink, .productEntry, .newsEntry, .screenshotStage,
+.siteMastheadRight > a, .pluginSecondaryLinks a, .languageOptions a,
+.showcaseProduct h3, .showcaseVisual, .sm-quicklinks a, .appLinks a {
+  transition: background-color var(--motion-fast) ease,
+              border-color var(--motion-normal) ease,
+              color var(--motion-fast) ease,
+              transform var(--motion-normal) var(--motion-ease);
+}
+.showcaseVisual img, .screenshotStage img, .appLanding a[data-image-preview] img {
+  transition: transform 360ms var(--motion-ease);
+}
+.screenshotStage { overflow: hidden; }
+.btn:active { transform: scale(.975); transition-duration: 80ms; }
+.showcaseProduct:focus-visible .showcaseVisual,
+.screenshotStage:focus-visible { border-color: var(--accent); }
+@media (hover: hover) and (pointer: fine) {
+  .showcaseProduct:hover .showcaseVisual,
+  .screenshotStage:hover { border-color: var(--accent); }
+  .showcaseProduct:hover .showcaseVisual img { transform: scale(1.025); }
+  .screenshotStage:hover img { transform: scale(1.012); }
+  .productEntry:hover, .newsEntry:hover { transform: translateX(2px); }
+  .appLanding a[data-image-preview]:hover img { transform: scale(1.012); }
+}
+.languageNav summary::after { transition: transform var(--motion-fast) var(--motion-ease); }
+.languageNav details[open] summary::after { transform: rotate(180deg); }
+.languageNav details[open] .languageOptions {
+  animation: menu-enter 160ms var(--motion-ease) both;
+}
+@keyframes menu-enter {
+  from { opacity: .65; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes content-enter {
+  from { opacity: .55; transform: translateY(9px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.motion-enter { animation: content-enter 340ms var(--motion-ease) both; }
+.motion-enter:focus-within, .motion-enter:target { animation: none; }
+
+/* Only existing image links open the full-size viewer. */
+.supportDocument a[data-image-preview] { cursor: zoom-in; }
+.imageViewer {
+  width: fit-content; max-width: calc(100vw - 24px); max-height: calc(100dvh - 24px);
+  margin: auto; padding: 0; overflow: auto; border: 1px solid var(--border);
+  border-radius: 8px; background: var(--panel); color: var(--text);
+}
+.imageViewer::backdrop { background: rgb(5 7 10 / .86); }
+.imageViewer[open] { animation: viewer-enter 190ms var(--motion-ease) both; }
+@keyframes viewer-enter {
+  from { opacity: .6; transform: scale(.985); }
+  to { opacity: 1; transform: scale(1); }
+}
+.imageViewerFrame { display: grid; gap: 12px; padding: 12px; }
+.imageViewerControls { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 12px; }
+.imageViewerControls .btn { cursor: pointer; font: inherit; font-size: 13px; }
+.imageViewerImage { display: block; width: auto; height: auto; max-width: min(calc(100vw - 52px), 1600px); max-height: 78vh; max-height: 78dvh; object-fit: contain; margin: auto; }
+html:has(.imageViewer[open]) { overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .btn:active, .productEntry:hover, .newsEntry:hover,
+  .showcaseProduct:hover .showcaseVisual img, .screenshotStage:hover img,
+  .appLanding a[data-image-preview]:hover img { transform: none; }
+}
