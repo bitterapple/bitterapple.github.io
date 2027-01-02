@@ -64,9 +64,9 @@
   summary: "Clean up harsh speech, mouth clicks and unwanted breaths while retaining the natural character of the voice."
   icon: /support/dialoguedoctor/img/icon.jpg
   url: /support/dialoguedoctor/
-  latest_order: -240
-  latest_date: "2026-12-27"
-  latest_summary: "Improved short classification transitions, low-resonance cleanup within sibilance, and Delta Listen selection across transport changes. Refined the header layout. Shared preset handling and platform/format-aware update notifications."
+  latest_order: -999
+  latest_date: "2027-01-02"
+  latest_summary: "Fixed a Windows issue that could produce loud unwanted noise during sibilance processing. Corrected the underlying FFT buffer handling across plug-in formats."
 
 - slug: texturematch
   title: TextureMatch

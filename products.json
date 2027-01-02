@@ -15,15 +15,15 @@
     },
     "dialoguedoctor": {
       "name": "Dialogue Doctor",
-      "latest_version": "2.5.0",
+      "latest_version": "2.5.1",
       "download_url": "https://bitterapple.github.io/support/dialoguedoctor/",
       "release_notes_url": "https://bitterapple.github.io/support/dialoguedoctor/#release-notes",
       "min_supported_version": "1.5.1",
       "critical": false,
-      "windows_latest_version": "2.5.0",
-      "mac_latest_version": "2.5.0",
-      "windows_aax_latest_version": "2.5.0",
-      "windows_vst3_latest_version": "2.5.0"
+      "windows_latest_version": "2.5.1",
+      "mac_latest_version": "2.5.1",
+      "windows_aax_latest_version": "2.5.1",
+      "windows_vst3_latest_version": "2.5.1"
     },
     "spectralleveler": {
       "name": "Spectral Leveler",

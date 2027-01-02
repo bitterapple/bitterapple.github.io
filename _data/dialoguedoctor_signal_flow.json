@@ -40,7 +40,8 @@
     "guide_limit": "Logic, REAPER and Cubase/Nuendo are documented host-side setup candidates, not yet end-to-end verified with Dialogue Doctor; other hosts, unsupported timecode formats and Live Mode are not supported by this Locate implementation. If MIDI: sent appears but the cursor does not move, check the host input, MMC Remote/Slave settings, ID and timecode. No external MIDI hardware or IAC loopback is required on macOS.",
     "nasal_mask_intro": "Enable Show Mask and play a passage to see where processing changed the audio in 5 ms cells. Purple bands show applied changes, not predictions. Changing Sensitivity or Amount clears the mask; replay to refresh it. History covers approximately 43 minutes 41 seconds.",
     "history_23": "Version 2.3.0 improves local ASR so recognized text is preserved, and increases the maximum strength of Nasal Noise Remover. On macOS, Command-click a transcript word to locate in the DAW, and Command-Shift-click to select multiple words. DAW Locate supports 23.976 and 29.97 non-drop-frame timecode.",
-    "history_24": "Version 2.4.0 added per-lane reduction meters, Delta Listen for multiple lanes and the mix, a waveform-first minimap with reduction markers, and Definition for Windows x64. The macOS Universal installer requires macOS 13.4 or later."
+    "history_24": "Version 2.4.0 added per-lane reduction meters, Delta Listen for multiple lanes and the mix, a waveform-first minimap with reduction markers, and Definition for Windows x64. The macOS Universal installer requires macOS 13.4 or later.",
+    "history_25": "Improved short classification transitions, low-resonance cleanup within sibilance, and Delta Listen selection across transport changes. Refined the header layout. Shared preset handling and platform/format-aware update notifications."
   },
   "ja": {
     "title": "信号の流れ",
@@ -83,7 +84,8 @@
     "guide_limit": "Logic、REAPER、Cubase/Nuendoはホスト側の設定例であり、Dialogue Doctorとの実機動作は未検証です。その他のDAW、非対応タイムコード、Live Modeでのロケートは対象外です。MIDI: sentと表示されてもDAWが移動しない場合は、MIDI入力・MMC Remote/Slave・ID・タイムコードを確認してください。macOSでは外部MIDI機器やIACの設定は不要です。",
     "nasal_mask_intro": "Nasal Noise RemoverのShow MaskをONにすると、実際に音声が変化した箇所を5ms単位の紫色の帯で表示します。まず対象箇所を再生してください。予測だけの箇所ではなく実際の処理範囲です。SensitivityやAmountを変更した場合は以前の表示を消去するため、再生し直すと更新されます。履歴は約43分41秒のセルを保持します。",
     "history_23": "バージョン2.3.0ではローカルASRを改善し、認識されたテキストをそのまま保持します。またNasal Noise Removerの最大処理量を引き上げました。macOSでは文字起こしの単語をCommand＋クリックしてDAWへロケート、Command＋Shift＋クリックで複数単語を選択できます。DAWロケートは23.976および29.97ノンドロップフレームにも対応します。",
-    "history_24": "2.4.0では各レーンのリダクションメーター、複数レーンとMixのDelta Listen、リダクション位置を示す波形中心のミニマップ、Windows x64版Definitionを追加しました。Mac Universal版はmacOS 13.4以降に対応します。"
+    "history_24": "2.4.0では各レーンのリダクションメーター、複数レーンとMixのDelta Listen、リダクション位置を示す波形中心のミニマップ、Windows x64版Definitionを追加しました。Mac Universal版はmacOS 13.4以降に対応します。",
+    "history_25": "短い分類の切り替わりを改善し、歯擦音に混じる低い共鳴の抑制を強化。再生・停止をまたいでDelta Listenの選択を維持し、ヘッダーを整理しました。 プリセット管理と、OS・プラグイン形式に応じたアップデート通知を共通化しました。"
   },
   "de": {
     "title": "Signalfluss",
@@ -126,7 +128,8 @@
     "guide_limit": "Weitere Hosts sind dokumentierte Konfigurationsbeispiele, nicht mit Dialogue Doctor praktisch verifiziert. Nicht unterstützte Hosts, Timecodes und Live Mode sind ausgeschlossen. Bei MIDI: sent ohne Bewegung Eingang, MMC Remote/Slave, ID und Timecode prüfen. Keine externe MIDI-Hardware oder IAC-Verbindung erforderlich.",
     "nasal_mask_intro": "Show Mask in Nasal Noise Remover zeigt die tatsächlich veränderten Audiopositionen in 5-ms-Zellen als violette Bereiche. Zuerst abspielen. Änderungen an Sensitivity oder Amount leeren die alte Anzeige; erneut abspielen. Der begrenzte Verlauf umfasst etwa 43 min 41 s.",
     "history_23": "Version 2.3.0 verbessert die lokale Spracherkennung, sodass der erkannte Text erhalten bleibt, und erhöht die maximale Stärke des Nasal Noise Remover. Unter macOS springt Command-Klick auf ein Transkriptwort zur DAW-Position; Command-Umschalt-Klick wählt mehrere Wörter aus. DAW Locate unterstützt 23,976 und 29,97 Non-Drop-Frame-Timecode.",
-    "history_24": "Version 2.4.0 ergänzt Gain-Reduction-Meter pro Lane, Delta Listen für mehrere Lanes und den Mix, eine Wellenform-Minimap mit Reduktionsmarkierungen und Definition für Windows x64. Der macOS-Universal-Installer setzt macOS 13.4 oder neuer voraus."
+    "history_24": "Version 2.4.0 ergänzt Gain-Reduction-Meter pro Lane, Delta Listen für mehrere Lanes und den Mix, eine Wellenform-Minimap mit Reduktionsmarkierungen und Definition für Windows x64. Der macOS-Universal-Installer setzt macOS 13.4 oder neuer voraus.",
+    "history_25": "Verbesserte kurze Klassifikationsübergänge, Tieftonresonanz-Unterdrückung in Zischlauten und Delta-Listen-Auswahl bei Transportwechseln. Überarbeitete Kopfzeile. Vereinheitlichte Preset-Verwaltung und plattform- bzw. formatabhängige Update-Hinweise."
   },
   "fr": {
     "title": "Flux du signal",
@@ -169,7 +172,8 @@
     "guide_limit": "Les autres hôtes sont des exemples de réglage documentés, non vérifiés avec Dialogue Doctor. Les hôtes/timecodes incompatibles et Live Mode sont exclus. Si MIDI: sent apparaît sans déplacement, vérifier l’entrée, MMC Remote/Slave, ID et timecode. Aucun matériel MIDI externe ni IAC requis.",
     "nasal_mask_intro": "Show Mask affiche en violet les positions réellement modifiées, par cellules de 5 ms. Lire d’abord le passage. Toute modification de Sensitivity ou Amount efface l’ancienne trace : relire pour la mettre à jour. L’historique limité couvre environ 43 min 41 s.",
     "history_23": "La version 2.3.0 améliore la reconnaissance vocale locale afin de préserver le texte reconnu et augmente l’intensité maximale de Nasal Noise Remover. Sur macOS, Commande-clic sur un mot du transcript localise la DAW, et Commande-Maj-clic permet de sélectionner plusieurs mots. DAW Locate prend en charge les timecodes 23,976 et 29,97 non-drop-frame.",
-    "history_24": "La version 2.4.0 ajoute des indicateurs de réduction par voie, Delta Listen pour plusieurs voies et le mix, une mini-carte centrée sur la forme d’onde avec repères de réduction, et Definition pour Windows x64. L’installateur universel macOS requiert macOS 13.4 ou ultérieur."
+    "history_24": "La version 2.4.0 ajoute des indicateurs de réduction par voie, Delta Listen pour plusieurs voies et le mix, une mini-carte centrée sur la forme d’onde avec repères de réduction, et Definition pour Windows x64. L’installateur universel macOS requiert macOS 13.4 ou ultérieur.",
+    "history_25": "Transitions de classification brèves améliorées, réduction des résonances graves dans les sifflantes et conservation de la sélection Delta Listen lors des changements de transport. En-tête remanié. Gestion des presets harmonisée et notifications de mise à jour adaptées à la plateforme et au format."
   },
   "es": {
     "title": "Flujo de señal",
@@ -212,7 +216,8 @@
     "guide_limit": "Los otros hosts son ejemplos documentados, no verificados con Dialogue Doctor. No se admiten hosts o códigos incompatibles ni Live Mode. Si aparece MIDI: sent sin movimiento, verifica entrada, MMC Remote/Slave, ID y código de tiempo. No requiere hardware MIDI externo ni IAC.",
     "nasal_mask_intro": "Show Mask muestra en violeta las posiciones realmente modificadas, en celdas de 5 ms. Reproduce primero el pasaje. Cambiar Sensitivity o Amount borra el registro anterior; vuelve a reproducir. El historial limitado abarca unos 43 min 41 s.",
     "history_23": "La versión 2.3.0 mejora el ASR local para conservar el texto reconocido y aumenta la intensidad máxima de Nasal Noise Remover. En macOS, Comando-clic en una palabra de la transcripción localiza la posición en el DAW; Comando-Mayús-clic permite seleccionar varias palabras. DAW Locate admite códigos de tiempo 23,976 y 29,97 sin salto de cuadro.",
-    "history_24": "La versión 2.4.0 añade medidores de reducción por carril, Delta Listen para varios carriles y la mezcla, un minimapa de forma de onda con marcas de reducción y Definition para Windows x64. El instalador universal de macOS requiere macOS 13.4 o posterior."
+    "history_24": "La versión 2.4.0 añade medidores de reducción por carril, Delta Listen para varios carriles y la mezcla, un minimapa de forma de onda con marcas de reducción y Definition para Windows x64. El instalador universal de macOS requiere macOS 13.4 o posterior.",
+    "history_25": "Mejora de las transiciones breves de clasificación, reducción de resonancias graves en sibilantes y conservación de Delta Listen al cambiar el transporte. Cabecera refinada. Gestión de presets unificada y avisos de actualización según la plataforma y el formato."
   },
   "pt": {
     "title": "Fluxo do sinal",
@@ -255,7 +260,8 @@
     "guide_limit": "Os outros anfitriões são exemplos documentados, ainda não verificados com Dialogue Doctor. Anfitriões ou timecodes incompatíveis e Live Mode estão excluídos. Se MIDI: sent aparecer sem deslocação, confirme entrada, MMC Remote/Slave, ID e timecode. Não requer hardware MIDI externo nem IAC.",
     "nasal_mask_intro": "Show Mask mostra a violeta as posições efetivamente alteradas, em células de 5 ms. Reproduza primeiro a passagem. Alterar Sensitivity ou Amount limpa o registo; volte a reproduzir. O histórico limitado cobre cerca de 43 min 41 s.",
     "history_23": "A versão 2.3.0 melhora o ASR local para preservar o texto reconhecido e aumenta a intensidade máxima do Nasal Noise Remover. No macOS, Command-clique numa palavra do transcript localiza a posição na DAW; Command-Shift-clique seleciona várias palavras. O DAW Locate suporta timecode 23,976 e 29,97 non-drop-frame.",
-    "history_24": "A versão 2.4.0 adiciona medidores de redução por faixa, Delta Listen para várias faixas e o mix, um minimapa centrado na forma de onda com marcas de redução e Definition para Windows x64. O instalador universal requer macOS 13.4 ou posterior."
+    "history_24": "A versão 2.4.0 adiciona medidores de redução por faixa, Delta Listen para várias faixas e o mix, um minimapa centrado na forma de onda com marcas de redução e Definition para Windows x64. O instalador universal requer macOS 13.4 ou posterior.",
+    "history_25": "Transições curtas de classificação melhoradas, redução de ressonâncias graves em sibilantes e manutenção da seleção Delta Listen nas mudanças de transporte. Cabeçalho revisto. Gestão de presets unificada e avisos de atualização por plataforma e formato."
   },
   "ru": {
     "title": "Схема прохождения сигнала",
@@ -298,7 +304,8 @@
     "guide_limit": "Другие хосты — документированные примеры, не проверенные с Dialogue Doctor. Неподдерживаемые хосты, таймкоды и Live Mode исключены. При MIDI: sent без перемещения проверьте вход, MMC Remote/Slave, ID и таймкод. Внешнее MIDI-оборудование и IAC не нужны.",
     "nasal_mask_intro": "Show Mask выделяет фиолетовым фактически изменённые участки в ячейках по 5 мс. Сначала воспроизведите фрагмент. Изменение Sensitivity или Amount очищает старую разметку; повторите воспроизведение. История ограничена примерно 43 мин 41 с.",
     "history_23": "Версия 2.3.0 улучшает локальное распознавание речи с сохранением исходного распознанного текста и повышает максимальную интенсивность Nasal Noise Remover. В macOS Command-щелчок по слову переводит курсор DAW, а Command-Shift-щелчок позволяет выбрать несколько слов. DAW Locate поддерживает таймкод 23,976 и 29,97 non-drop-frame.",
-    "history_24": "Версия 2.4.0 добавляет индикаторы подавления для каждой дорожки, Delta Listen для нескольких дорожек и микса, мини-карту с формой сигнала и отметками подавления, а также Definition для Windows x64. Универсальный установщик требует macOS 13.4 или новее."
+    "history_24": "Версия 2.4.0 добавляет индикаторы подавления для каждой дорожки, Delta Listen для нескольких дорожек и микса, мини-карту с формой сигнала и отметками подавления, а также Definition для Windows x64. Универсальный установщик требует macOS 13.4 или новее.",
+    "history_25": "Улучшены короткие переходы классификации, подавление низких резонансов в сибилянтах и сохранение выбора Delta Listen при смене транспорта. Обновлена верхняя панель. Единое управление пресетами и уведомления об обновлениях с учётом платформы и формата."
   },
   "ko": {
     "title": "신호 흐름",
@@ -341,7 +348,8 @@
     "guide_limit": "다른 호스트의 설정은 공식 문서 기반이며 Dialogue Doctor 실기기 검증은 완료되지 않았습니다. 지원하지 않는 호스트/타임코드와 Live Mode는 제외됩니다. MIDI: sent 후 이동하지 않으면 입력, MMC Remote/Slave, ID, 타임코드를 확인하세요. 외부 MIDI 장치나 IAC는 필요 없습니다.",
     "nasal_mask_intro": "Show Mask를 켜면 실제 처리로 변경된 위치가 5ms 단위의 보라색 영역으로 표시됩니다. 먼저 재생하세요. Sensitivity 또는 Amount를 변경하면 이전 표시가 지워지므로 다시 재생합니다. 약 43분 41초의 제한된 이력을 유지합니다.",
     "history_23": "2.3.0은 로컬 ASR을 개선해 인식된 텍스트를 그대로 유지하고 Nasal Noise Remover의 최대 강도를 높였습니다. macOS에서는 전사 단어를 Command-클릭하여 DAW 위치로 이동하고 Command-Shift-클릭하여 여러 단어를 선택할 수 있습니다. DAW Locate는 23.976 및 29.97 논드롭 프레임 타임코드를 지원합니다.",
-    "history_24": "2.4.0에서는 레인별 리덕션 미터, 여러 레인 및 Mix의 Delta Listen, 리덕션 표시가 있는 파형 중심 미니맵, Windows x64용 Definition을 추가했습니다. macOS Universal 설치 프로그램은 macOS 13.4 이상을 요구합니다."
+    "history_24": "2.4.0에서는 레인별 리덕션 미터, 여러 레인 및 Mix의 Delta Listen, 리덕션 표시가 있는 파형 중심 미니맵, Windows x64용 Definition을 추가했습니다. macOS Universal 설치 프로그램은 macOS 13.4 이상을 요구합니다.",
+    "history_25": "짧은 분류 전환과 치찰음 속 저역 공진 억제를 개선하고 재생·정지 시 Delta Listen 선택을 유지합니다. 헤더를 정리했습니다. 프리셋 관리와 운영체제·플러그인 형식별 업데이트 알림을 통합했습니다."
   },
   "zh-Hans": {
     "title": "信号流程",
@@ -384,7 +392,8 @@
     "guide_limit": "其他宿主的设置例子基于官方文档，但尚未与 Dialogue Doctor 实机联测。不支持的宿主、时间码及 Live Mode 不适用。如果出现 MIDI: sent 但未定位，请检查输入、MMC Remote/Slave、ID 和时间码。无需外部 MIDI 硬件或 IAC。",
     "nasal_mask_intro": "启用 Show Mask 后，以紫色的 5 ms 单元显示实际处理改变的位置。请先播放目标片段。调整 Sensitivity 或 Amount 会清除旧记录，重新播放即可刷新。有限历史约为 43 分 41 秒。",
     "history_23": "2.3.0 改进本地 ASR，保留识别出的文本，并提高 Nasal Noise Remover 的最大处理强度。在 macOS 上，按住 Command 点击转录单词可定位至 DAW，按住 Command-Shift 点击可选择多个单词。DAW Locate 支持 23.976 和 29.97 非丢帧时间码。",
-    "history_24": "2.4.0 新增各通道的增益衰减表、多通道及 Mix 的 Delta Listen、带衰减标记的波形迷你地图，以及 Windows x64 版 Definition。macOS 通用安装包要求 macOS 13.4 或更高版本。"
+    "history_24": "2.4.0 新增各通道的增益衰减表、多通道及 Mix 的 Delta Listen、带衰减标记的波形迷你地图，以及 Windows x64 版 Definition。macOS 通用安装包要求 macOS 13.4 或更高版本。",
+    "history_25": "改善短时分类切换和齿音中的低频共振抑制，播放和停止时保留 Delta Listen 选择，并优化顶部布局。 统一预设管理及按平台、插件格式区分的更新通知。"
   },
   "zh-Hant": {
     "title": "訊號流程",
@@ -427,6 +436,7 @@
     "guide_limit": "其他宿主設定範例以官方文件為基礎，尚未與 Dialogue Doctor 實機聯測。不支援的宿主、時間碼及 Live Mode 不適用。若顯示 MIDI: sent 但未定位，請確認輸入、MMC Remote/Slave、ID 及時間碼。不需外部 MIDI 硬體或 IAC。",
     "nasal_mask_intro": "啟用 Show Mask 後，以紫色的 5 ms 單元顯示實際處理改變的位置。請先播放目標片段。調整 Sensitivity 或 Amount 會清除舊紀錄，重新播放即可更新。有限歷史約為 43 分 41 秒。",
     "history_23": "2.3.0 改進本機 ASR，保留辨識出的文字，並提高 Nasal Noise Remover 的最大處理強度。在 macOS 上，按住 Command 點擊轉錄單字可定位至 DAW，按住 Command-Shift 點擊可選取多個單字。DAW Locate 支援 23.976 和 29.97 非丟格時間碼。",
-    "history_24": "2.4.0 新增各通道的增益衰減表、多通道及 Mix 的 Delta Listen、帶衰減標記的波形迷你地圖，以及 Windows x64 版 Definition。macOS 通用安裝程式需要 macOS 13.4 或更新版本。"
+    "history_24": "2.4.0 新增各通道的增益衰減表、多通道及 Mix 的 Delta Listen、帶衰減標記的波形迷你地圖，以及 Windows x64 版 Definition。macOS 通用安裝程式需要 macOS 13.4 或更新版本。",
+    "history_25": "改善短時分類切換和齒音中的低頻共振抑制，播放和停止時保留 Delta Listen 選擇，並最佳化頂部版面。 統一預設管理及依平台、外掛格式區分的更新通知。"
   }
 }
